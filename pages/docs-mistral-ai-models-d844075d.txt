@@ -100,7 +100,6 @@ Mistral Medium 3.1
 Mistral Medium 3.5
 Mistral Moderation
 Mistral Moderation 2
-Mistral Multimodal Embed
 Mistral NeMo
 Mistral Next
 Mistral Saba
@@ -133,6 +132,7 @@ Voxtral Mini Transcribe 2
 Voxtral Mini Transcribe 3
 Voxtral Mini Transcribe Realtime
 Voxtral Mini Transcribe Realtime 3
+Voxtral Small
 Voxtral Small Transcribe 3
 Voxtral TTS
 Models
@@ -602,12 +602,14 @@ Voxtral Mini TTS 3
 v 3.0
 Voxtral Mini TTS 3
 State-of-the-art expressiveness and instruction following across 35+ languages and 50+ dialects
+Voxtral Small
+v 25.07
+Voxtral Small
+Audio and text understanding; transcribes, translates, and answers questions from speech with text output.
 Codestral
 v 25.08
 Codestral
 Low-latency coding model optimized for high-frequency completion, fill-in-the-middle, and code generation tasks.
-Mistral Multimodal Embed
-Mistral Multimodal Embed is an open-weight 1.2B multimodal embedding model for images, videos and multilingual text, leading zero-shot classification and retrieval.
 Codestral Embed
 v 25.05
 Codestral Embed
