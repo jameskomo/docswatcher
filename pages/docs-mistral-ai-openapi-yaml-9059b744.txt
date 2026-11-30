@@ -4376,6 +4376,28 @@ schema:
 type: string
 title: Dataset Id
 description: Dataset UUID or workspace-scoped slug. UUID-shaped values are always interpreted as dataset IDs.
+- name: split
+in: query
+description: 'Only the records of this split: those whose label at `split_path` equals it, as text.'
+required: false
+schema:
+anyOf:
+- type: string
+maxLength: 256
+minLength: 1
+- type: 'null'
+title: Split
+description: 'Only the records of this split: those whose label at `split_path` equals it, as text.'
+- name: split_path
+in: query
+description: 'Where the split label is read in each record: `payload` or `properties`, then the nested keys, separated by dots. Only used with `split`.'
+required: false
+schema:
+type: string
+title: Split Path
+maxLength: 512
+description: 'Where the split label is read in each record: `payload` or `properties`, then the nested keys, separated by dots. Only used with `split`.'
+default: properties.split
 - name: page_size
 in: query
 required: false
@@ -4431,6 +4453,7 @@ application/json:
 schema:
 $ref: '#/components/schemas/ObservabilityError'
 description: List existing records in the dataset
+x-speakeasy-max-method-params: 5
 post:
 operationId: create_dataset_record_v1_observability_datasets__dataset_id__records_post
 summary: Add a record to the dataset
@@ -13992,6 +14015,448 @@ content:
 application/json:
 schema:
 $ref: '#/components/schemas/HTTPValidationError'
+/v1/admin/spending-limits:
+get:
+operationId: admin_list_spending_limits
+summary: List Spending Limits
+description: 'List the organization''s spending limits, each with its usage in the current window.
+These limits count all usage, the included usage too. The monthly cap on what the organization is billed beyond its
+included usage is a different limit: `/v1/admin/spend-limit`.'
+tags:
+- beta.admin.billing
+security:
+- AdminApiKey: []
+parameters:
+- name: scope
+in: query
+description: 'What the limit applies to: the organization, a workspace, a user group, a user or an API key.'
+required: false
+schema:
+anyOf:
+- $ref: '#/components/schemas/LimitScope'
+- type: 'null'
+title: Scope
+description: 'What the limit applies to: the organization, a workspace, a user group, a user or an API key.'
+- name: subject_id
+in: query
+description: Needs a scope.
+required: false
+schema:
+anyOf:
+- type: string
+- type: 'null'
+title: Subject Id
+description: Needs a scope.
+- name: page
+in: query
+description: The page to return.
+required: false
+schema:
+type: integer
+title: Page
+minimum: 1
+description: The page to return.
+default: 1
+- name: page_size
+in: query
+description: The most results on a page.
+required: false
+schema:
+type: integer
+title: Page Size
+maximum: 100
+minimum: 1
+description: The most results on a page.
+default: 25
+responses:
+'200':
+description: Successful Response
+content:
+application/json:
+schema:
+$ref: '#/components/schemas/AdminLimitsOut'
+'400':
+description: Bad Request
+content:
+application/json:
+schema:
+$ref: '#/components/schemas/AdminLimitErrorOut'
+'404':
+description: Not Found
+content:
+application/json:
+schema:
+$ref: '#/components/schemas/AdminLimitErrorOut'
+'422':
+description: Validation Error
+content:
+application/json:
+schema:
+$ref: '#/components/schemas/HTTPValidationError'
+post:
+operationId: admin_create_spending_limit
+summary: Create Spending Limit
+description: 'Create a spending limit. A 409 names the limit the subject already has on that product and window.
+These limits count all usage, the included usage too. The monthly cap on what the organization is billed beyond its
+included usage is a different limit: `/v1/admin/spend-limit`.'
+tags:
+- beta.admin.billing
+security:
+- AdminApiKey: []
+requestBody:
+content:
+application/json:
+schema:
+$ref: '#/components/schemas/AdminLimitIn'
+required: true
+responses:
+'201':
+description: Successful Response
+content:
+application/json:
+schema:
+$ref: '#/components/schemas/AdminLimitOut'
+'400':
+description: Bad Request
+content:
+application/json:
+schema:
+$ref: '#/components/schemas/AdminLimitErrorOut'
+'404':
+description: Not Found
+content:
+application/json:
+schema:
+$ref: '#/components/schemas/AdminLimitErrorOut'
+'409':
+description: Conflict
+content:
+application/json:
+schema:
+$ref: '#/components/schemas/AdminLimitErrorOut'
+'422':
+description: Validation Error
+content:
+application/json:
+schema:
+$ref: '#/components/schemas/HTTPValidationError'
+/v1/admin/spending-limits/applied:
+get:
+operationId: admin_get_applied_spending_limits
+summary: Get Applied Spending Limits
+description: The spending limits that hold a user, as requests are checked against them, with the user's usage.
+tags:
+- beta.admin.billing
+security:
+- AdminApiKey: []
+parameters:
+- name: user_id
+in: query
+description: The user.
+required: true
+schema:
+type: string
+title: User Id
+minLength: 1
+description: The user.
+responses:
+'200':
+description: Successful Response
+content:
+application/json:
+schema:
+$ref: '#/components/schemas/AppliedLimitsOut'
+'400':
+description: Bad Request
+content:
+application/json:
+schema:
+$ref: '#/components/schemas/AdminLimitErrorOut'
+'404':
+description: Not Found
+content:
+application/json:
+schema:
+$ref: '#/components/schemas/AdminLimitErrorOut'
+'422':
+description: Validation Error
+content:
+application/json:
+schema:
+$ref: '#/components/schemas/HTTPValidationError'
+/v1/admin/spending-limits/{limit_id}:
+delete:
+operationId: admin_delete_spending_limit
+summary: Delete Spending Limit
+description: Delete a spending limit.
+tags:
+- beta.admin.billing
+security:
+- AdminApiKey: []
+parameters:
+- name: limit_id
+in: path
+required: true
+schema:
+type: string
+title: Limit Id
+responses:
+'204':
+description: Successful Response
+'400':
+description: Bad Request
+content:
+application/json:
+schema:
+$ref: '#/components/schemas/AdminLimitErrorOut'
+'404':
+description: Not Found
+content:
+application/json:
+schema:
+$ref: '#/components/schemas/AdminLimitErrorOut'
+'422':
+description: Validation Error
+content:
+application/json:
+schema:
+$ref: '#/components/schemas/HTTPValidationError'
+get:
+operationId: admin_get_spending_limit
+summary: Get Spending Limit
+description: Get a spending limit with its usage in the current window.
+tags:
+- beta.admin.billing
+security:
+- AdminApiKey: []
+parameters:
+- name: limit_id
+in: path
+required: true
+schema:
+type: string
+title: Limit Id
+responses:
+'200':
+description: Successful Response
+content:
+application/json:
+schema:
+$ref: '#/components/schemas/AdminLimitOut'
+'400':
+description: Bad Request
+content:
+application/json:
+schema:
+$ref: '#/components/schemas/AdminLimitErrorOut'
+'404':
+description: Not Found
+content:
+application/json:
+schema:
+$ref: '#/components/schemas/AdminLimitErrorOut'
+'422':
+description: Validation Error
+content:
+application/json:
+schema:
+$ref: '#/components/schemas/HTTPValidationError'
+patch:
+operationId: admin_update_spending_limit
+summary: Update Spending Limit
+description: Change a spending limit's amount, or who gets its emails. To change its window, delete it and create another.
+tags:
+- beta.admin.billing
+security:
+- AdminApiKey: []
+parameters:
+- name: limit_id
+in: path
+required: true
+schema:
+type: string
+title: Limit Id
+requestBody:
+content:
+application/json:
+schema:
+$ref: '#/components/schemas/AdminLimitUpdateIn'
+required: true
+responses:
+'200':
+description: Successful Response
+content:
+application/json:
+schema:
+$ref: '#/components/schemas/AdminLimitOut'
+'400':
+description: Bad Request
+content:
+application/json:
+schema:
+$ref: '#/components/schemas/AdminLimitErrorOut'
+'404':
+description: Not Found
+content:
+application/json:
+schema:
+$ref: '#/components/schemas/AdminLimitErrorOut'
+'422':
+description: Validation Error
+content:
+application/json:
+schema:
+$ref: '#/components/schemas/HTTPValidationError'
+/v1/admin/spending-limits/{limit_id}/api-keys:
+get:
+operationId: admin_get_spending_limit_api_keys
+summary: Get Spending Limit Api Keys
+description: Each API key's usage of the default every API key gets, largest first.
+tags:
+- beta.admin.billing
+security:
+- AdminApiKey: []
+parameters:
+- name: limit_id
+in: path
+required: true
+schema:
+type: string
+title: Limit Id
+- name: api_key_id
+in: query
+description: Only these API keys.
+required: false
+schema:
+anyOf:
+- type: array
+items:
+type: string
+maxItems: 100
+- type: 'null'
+title: Api Key Id
+description: Only these API keys.
+- name: page
+in: query
+description: The page to return.
+required: false
+schema:
+type: integer
+title: Page
+minimum: 1
+description: The page to return.
+default: 1
+- name: page_size
+in: query
+description: The most results on a page.
+required: false
+schema:
+type: integer
+title: Page Size
+maximum: 100
+minimum: 1
+description: The most results on a page.
+default: 25
+responses:
+'200':
+description: Successful Response
+content:
+application/json:
+schema:
+$ref: '#/components/schemas/AdminApiKeysUsageOut'
+'400':
+description: Bad Request
+content:
+application/json:
+schema:
+$ref: '#/components/schemas/AdminLimitErrorOut'
+'404':
+description: Not Found
+content:
+application/json:
+schema:
+$ref: '#/components/schemas/AdminLimitErrorOut'
+'422':
+description: Validation Error
+content:
+application/json:
+schema:
+$ref: '#/components/schemas/HTTPValidationError'
+/v1/admin/spending-limits/{limit_id}/users:
+get:
+operationId: admin_get_spending_limit_users
+summary: Get Spending Limit Users
+description: Each user's usage of the default every user gets, or of a group's allowance for each member, largest first.
+tags:
+- beta.admin.billing
+security:
+- AdminApiKey: []
+parameters:
+- name: limit_id
+in: path
+required: true
+schema:
+type: string
+title: Limit Id
+- name: user_id
+in: query
+description: Only these users.
+required: false
+schema:
+anyOf:
+- type: array
+items:
+type: string
+maxItems: 100
+- type: 'null'
+title: User Id
+description: Only these users.
+- name: page
+in: query
+description: The page to return.
+required: false
+schema:
+type: integer
+title: Page
+minimum: 1
+description: The page to return.
+default: 1
+- name: page_size
+in: query
+description: The most results on a page.
+required: false
+schema:
+type: integer
+title: Page Size
+maximum: 100
+minimum: 1
+description: The most results on a page.
+default: 25
+responses:
+'200':
+description: Successful Response
+content:
+application/json:
+schema:
+$ref: '#/components/schemas/AdminUsersUsageOut'
+'400':
+description: Bad Request
+content:
+application/json:
+schema:
+$ref: '#/components/schemas/AdminLimitErrorOut'
+'404':
+description: Not Found
+content:
+application/json:
+schema:
+$ref: '#/components/schemas/AdminLimitErrorOut'
+'422':
+description: Validation Error
+content:
+application/json:
+schema:
+$ref: '#/components/schemas/HTTPValidationError'
 /v1/admin/users:
 get:
 operationId: users_api_admin_users_get_users
@@ -14009,9 +14474,13 @@ required: false
 schema:
 exclusiveMinimum: 0
 type: integer
+examples:
+- 1
 title: Page
+maximum: 1e+06
 description: Page number to return.
 default: 1
+examples: {}
 - name: page_size
 in: query
 description: Maximum number of results per page.
@@ -14019,10 +14488,13 @@ required: false
 schema:
 exclusiveMinimum: 0
 type: integer
+examples:
+- 25
 title: Page Size
 maximum: 100
 description: Maximum number of results per page.
 default: 25
+examples: {}
 - name: email
 in: query
 description: Email address to filter users and invitations.
@@ -14367,6 +14839,34 @@ tags:
 security:
 - AdminApiKey: []
 parameters:
+- name: page
+in: query
+description: Page number to return.
+required: false
+schema:
+exclusiveMinimum: 0
+type: integer
+examples:
+- 1
+title: Page
+maximum: 1e+06
+description: Page number to return.
+default: 1
+examples: {}
+- name: page_size
+in: query
+description: Maximum number of results per page.
+required: false
+schema:
+exclusiveMinimum: 0
+type: integer
+examples:
+- 25
+title: Page Size
+maximum: 100
+description: Maximum number of results per page.
+default: 25
+examples: {}
 - name: is_archived
 in: query
 description: Whether to include archived Workspaces.
@@ -14376,28 +14876,6 @@ type: boolean
 title: Is Archived
 description: Whether to include archived Workspaces.
 default: false
-- name: page
-in: query
-description: Page number to return.
-required: false
-schema:
-exclusiveMinimum: 0
-type: integer
-title: Page
-maximum: 1e+06
-description: Page number to return.
-default: 1
-- name: page_size
-in: query
-description: Maximum number of results per page.
-required: false
-schema:
-exclusiveMinimum: 0
-type: integer
-title: Page Size
-maximum: 100
-description: Maximum number of results per page.
-default: 25
 - name: search
 in: query
 description: Search term to filter Workspaces by name.
@@ -14678,7 +15156,9 @@ description: Get Rate Limits
 get:
 operationId: users_api_admin_spend_limits_get_spend_limits
 summary: Get Spend Limits
-description: Get usage, rate, and job limits for the Organization.
+description: 'Get the organization''s monthly cap on what it is billed beyond its included usage, with this month''s usage.
+The spending limits on all usage (organization, workspace, user group, user, API key) are at
+`/v1/admin/spending-limits`.'
 tags:
 - beta.admin.billing
 security:
@@ -14694,7 +15174,9 @@ $ref: '#/components/schemas/LimitsOUT'
 post:
 operationId: users_api_admin_spend_limits_update_spend_limits
 summary: Update Spend Limits
-description: Update the Organization usage limit.
+description: 'Set or remove the organization''s monthly cap on what it is billed beyond its included usage.
+The spending limits on all usage (organization, workspace, user group, user, API key) are at
+`/v1/admin/spending-limits`.'
 tags:
 - beta.admin.billing
 security:
@@ -14900,9 +15382,13 @@ required: false
 schema:
 exclusiveMinimum: 0
 type: integer
+examples:
+- 1
 title: Page
+maximum: 1e+06
 description: Page number to return.
 default: 1
+examples: {}
 - name: page_size
 in: query
 description: Maximum number of results per page.
@@ -14910,10 +15396,13 @@ required: false
 schema:
 exclusiveMinimum: 0
 type: integer
+examples:
+- 25
 title: Page Size
 maximum: 100
 description: Maximum number of results per page.
 default: 25
+examples: {}
 - name: search
 in: query
 description: Search term used to filter user groups by name.
@@ -15115,9 +15604,13 @@ required: false
 schema:
 exclusiveMinimum: 0
 type: integer
+examples:
+- 1
 title: Page
+maximum: 1e+06
 description: Page number to return.
 default: 1
+examples: {}
 - name: page_size
 in: query
 description: Maximum number of results per page.
@@ -15125,10 +15618,13 @@ required: false
 schema:
 exclusiveMinimum: 0
 type: integer
+examples:
+- 25
 title: Page Size
 maximum: 100
 description: Maximum number of results per page.
 default: 25
+examples: {}
 responses:
 '200':
 description: OK
@@ -16655,6 +17151,10 @@ default: false
 moderation:
 type: boolean
 title: Moderation
+default: false
+embedding:
+type: boolean
+title: Embedding
 default: false
 audio:
 type: boolean
@@ -22431,7 +22931,7 @@ service_tier:
 anyOf:
 - $ref: '#/components/schemas/RequestedServiceTier'
 - type: 'null'
-description: Determines whether to serve the request using priority or standard capacity.
+description: Use auto to request priority capacity with standard fallback. Use priority or fast to require priority capacity. No entitlement returns 403, exhausted priority limits return 429, and unavailable priority service returns 503. Priority requires an enabled model and an available allocation. Use standard_only to request standard capacity. An omitted field selects standard capacity, unless the customer is configured to default to auto.
 safe_prompt:
 type: boolean
 description: Whether to inject a safety prompt before all conversations.
@@ -23893,7 +24393,7 @@ title: Text
 language:
 anyOf:
 - type: string
-pattern: ^\w{2}$
+pattern: ^[A-Za-z]{2,3}(?:[-_][A-Za-z0-9]+)*$
 - type: 'null'
 title: Language
 segments:
@@ -24050,7 +24550,7 @@ default: null
 language:
 anyOf:
 - type: string
-pattern: ^\w{2}$
+pattern: ^[A-Za-z]{2,3}(?:[-_][A-Za-z0-9]+)*$
 - type: 'null'
 title: Language
 description: Language of the audio, e.g. 'en'. Providing the language can boost accuracy.
@@ -24123,7 +24623,7 @@ default: null
 language:
 anyOf:
 - type: string
-pattern: ^\w{2}$
+pattern: ^[A-Za-z]{2,3}(?:[-_][A-Za-z0-9]+)*$
 - type: 'null'
 title: Language
 description: Language of the audio, e.g. 'en'. Providing the language can boost accuracy.
@@ -24175,7 +24675,7 @@ const: transcription.language
 audio_language:
 type: string
 title: Audio Language
-pattern: ^\w{2}$
+pattern: ^[A-Za-z]{2,3}(?:[-_][A-Za-z0-9]+)*$
 title: TranscriptionStreamLanguage
 required:
 - audio_language
@@ -24240,7 +24740,7 @@ title: Text
 language:
 anyOf:
 - type: string
-pattern: ^\w{2}$
+pattern: ^[A-Za-z]{2,3}(?:[-_][A-Za-z0-9]+)*$
 - type: 'null'
 title: Language
 segments:
@@ -24437,6 +24937,8 @@ type: string
 title: RequestedServiceTier
 enum:
 - auto
+- priority
+- fast
 - standard_only
 EmbeddingInput:
 anyOf:
@@ -24623,7 +25125,7 @@ service_tier:
 anyOf:
 - $ref: '#/components/schemas/RequestedServiceTier'
 - type: 'null'
-description: Determines whether to serve the request using priority or standard capacity.
+description: Use auto to request priority capacity with standard fallback. Use priority or fast to require priority capacity. No entitlement returns 403, exhausted priority limits return 429, and unavailable priority service returns 503. Priority requires an enabled model and an available allocation. Use standard_only to request standard capacity. An omitted field selects standard capacity, unless the customer is configured to default to auto.
 agent_id:
 type: string
 description: The ID of the agent to use for this completion.
@@ -24962,6 +25464,21 @@ confusion_matrix:
 anyOf:
 - $ref: '#/components/schemas/ConfusionMatrix'
 - type: 'null'
+expected_count:
+anyOf:
+- type: integer
+- type: 'null'
+title: Expected Count
+task_error_count:
+anyOf:
+- type: integer
+- type: 'null'
+title: Task Error Count
+scorer_error_count:
+anyOf:
+- type: integer
+- type: 'null'
+title: Scorer Error Count
 title: CategoricalStatistics
 required:
 - frequencies
@@ -25330,6 +25847,76 @@ required:
 - description
 - owner_id
 - workspace_id
+DatasetQuery:
+type: object
+properties:
+offset:
+anyOf:
+- type: integer
+minimum: 0
+- type: 'null'
+title: Offset
+description: 'Range selection: index of the first record, in the order the dataset lists its records (within the split when there is one).'
+limit:
+anyOf:
+- type: integer
+minimum: 1
+- type: 'null'
+title: Limit
+description: 'Range selection: most records selected from `offset`. Null means up to the end of the dataset.'
+record_ids:
+anyOf:
+- type: array
+items:
+type: string
+format: uuid
+maxItems: 10000
+minItems: 1
+- type: 'null'
+title: Record Ids
+description: 'Record selection: the dataset records the run evaluated, in the order it evaluated them.'
+split:
+anyOf:
+- $ref: '#/components/schemas/DatasetQuerySplit'
+- type: 'null'
+description: 'Split selection: the records whose label at `split.path` equals `split.key`.'
+dataset_record_count:
+anyOf:
+- type: integer
+minimum: 0
+- type: 'null'
+title: Dataset Record Count
+description: 'Range or split selection: records in the dataset when the run started. Set by the server.'
+title: DatasetQuery
+description: 'The part of its dataset a run evaluated: a `split`, a range (`offset`, `limit`), both (a range
+within the split), or a list of `record_ids`.
+Null on a run that covers the whole dataset, or that has no dataset.'
+DatasetQuerySplit:
+type: object
+properties:
+key:
+type: string
+title: Key
+maxLength: 256
+minLength: 1
+description: The split the selected records carry as their label, e.g. `test`.
+path:
+type: string
+title: Path
+maxLength: 512
+description: 'Where the label is read in each record: `payload` or `properties`, then the nested keys.'
+default: properties.split
+record_count:
+anyOf:
+- type: integer
+minimum: 0
+- type: 'null'
+title: Record Count
+description: Records in the split when the run started. Set by the server.
+title: DatasetQuerySplit
+required:
+- key
+description: 'The split a run evaluated: the records whose label at `path` equals `key`.'
 DatasetRecord:
 type: object
 properties:
@@ -26017,6 +26604,10 @@ anyOf:
 format: uuid
 - type: 'null'
 title: Dataset Id
+dataset_query:
+anyOf:
+- $ref: '#/components/schemas/DatasetQuery'
+- type: 'null'
 evaluators:
 type: array
 items:
@@ -26155,6 +26746,10 @@ anyOf:
 format: uuid
 - type: 'null'
 title: Dataset Id
+dataset_query:
+anyOf:
+- $ref: '#/components/schemas/DatasetQuery'
+- type: 'null'
 evaluators:
 type: array
 items:
@@ -26360,6 +26955,7 @@ oneOf:
 - $ref: '#/components/schemas/SimpleNumericStatisticSpec'
 - $ref: '#/components/schemas/PercentileStatisticSpec'
 - $ref: '#/components/schemas/ClassificationStatisticSpec'
+- $ref: '#/components/schemas/PassStatisticSpec'
 discriminator:
 propertyName: kind
 mapping:
@@ -26368,6 +26964,8 @@ count: '#/components/schemas/SimpleNumericStatisticSpec'
 f1: '#/components/schemas/ClassificationStatisticSpec'
 max: '#/components/schemas/SimpleNumericStatisticSpec'
 min: '#/components/schemas/SimpleNumericStatisticSpec'
+pass_at: '#/components/schemas/PassStatisticSpec'
+pass_k: '#/components/schemas/PassStatisticSpec'
 percentile: '#/components/schemas/PercentileStatisticSpec'
 precision: '#/components/schemas/ClassificationStatisticSpec'
 recall: '#/components/schemas/ClassificationStatisticSpec'
@@ -27283,6 +27881,16 @@ enum:
 - lower_is_better
 - type: 'null'
 title: Direction
+coverage:
+anyOf:
+- type: number
+- type: 'null'
+title: Coverage
+min_coverage:
+anyOf:
+- type: number
+- type: 'null'
+title: Min Coverage
 title: GoalResultItem
 required:
 - metric
@@ -27323,6 +27931,11 @@ anyOf:
 - type: string
 - type: 'null'
 title: Metric
+min_coverage:
+anyOf:
+- type: number
+- type: 'null'
+title: Min Coverage
 title: GoalSpec
 GoalStatus:
 type: string
@@ -27633,7 +28246,8 @@ required:
 - metric
 - operator
 - message
-description: 'A run evaluator goal on a metric the scorer did not return: it fails, with no number to show.
+description: 'A goal that fails with no number to show: a run evaluator goal on a metric the scorer did not return,
+or a goal whose statistic has no value and whose coverage is below its ``min_coverage``.
 Kept out of ``results`` so ``GoalResultItem.actual`` stays a number for clients that require one.'
 ModerationDefinitionV1:
 type: object
@@ -27706,6 +28320,26 @@ count:
 type: integer
 title: Count
 default: 0
+expected_count:
+anyOf:
+- type: integer
+- type: 'null'
+title: Expected Count
+task_error_count:
+anyOf:
+- type: integer
+- type: 'null'
+title: Task Error Count
+scorer_error_count:
+anyOf:
+- type: integer
+- type: 'null'
+title: Scorer Error Count
+std_error:
+anyOf:
+- type: number
+- type: 'null'
+title: Std Error
 title: NumericStatistics
 OTLPDestination:
 type: object
@@ -27782,6 +28416,8 @@ enum:
 - PROJECT_NAME_ALREADY_EXISTS
 - PIPELINE_CONFIG_NOT_FOUND
 - PIPELINE_CONFIG_ALREADY_EXISTS
+- DESTINATION_NOT_FOUND
+- DESTINATION_ALREADY_EXISTS
 - PIPELINE_NOT_FOUND
 - PIPELINE_ALREADY_EXISTS
 - SCORER_NOT_FOUND
@@ -27901,6 +28537,13 @@ additionalProperties:
 $ref: '#/components/schemas/JsonValue'
 - type: 'null'
 title: Objective Spec
+config:
+anyOf:
+- type: object
+additionalProperties:
+$ref: '#/components/schemas/JsonValue'
+- type: 'null'
+title: Config
 outcome:
 anyOf:
 - type: object
@@ -28011,6 +28654,13 @@ additionalProperties:
 $ref: '#/components/schemas/JsonValue'
 - type: 'null'
 title: Objective Spec
+config:
+anyOf:
+- type: object
+additionalProperties:
+$ref: '#/components/schemas/JsonValue'
+- type: 'null'
+title: Config
 outcome:
 anyOf:
 - type: object
@@ -28358,6 +29008,46 @@ required:
 - label
 - supported_operators
 - supported_aggregations
+PassStatisticSpec:
+type: object
+properties:
+kind:
+type: string
+title: Kind
+enum:
+- pass_at
+- pass_k
+k:
+anyOf:
+- type: integer
+- type: 'null'
+title: K
+threshold:
+anyOf:
+- type: number
+- type: integer
+title: Threshold
+goal:
+anyOf:
+- $ref: '#/components/schemas/GoalSpec'
+- type: 'null'
+title: PassStatisticSpec
+required:
+- kind
+- threshold
+description: 'A pass statistic over the generations of each output record (``pass_at`` = pass@k,
+``pass_k`` = pass^k).
+A pass statistic counts GENERATIONS, not scores (the recompute path carries each score''s
+``output_record_id`` and its generation id). A generation scored several times
+(``num_scores > 1``) takes the mean of its successful numeric scores and passes when that mean is
+``>= threshold``. With ``n`` generations that have a successful score and ``c`` passing ones on
+one record, ``pass_at`` contributes ``1 - C(n-c, k)/C(n, k)`` and ``pass_k`` contributes
+``C(c, k)/C(n, k)`` (the unbiased Codex / tau-bench estimators; with ``n = k`` they reduce to
+"any passed" / "all passed"). Records with ``n < k`` are excluded, so a record with an errored
+generation (no successful score) drops out when ``k = num_generations``. The value is the mean
+over the included records, with ``sample_count`` = their number (``None`` when none).
+``k`` must be an explicit integer >= 1: the SDKs resolve ``k=None`` (the run''s
+``num_generations``) before the declaration reaches the backend.'
 PercentileStatisticSpec:
 type: object
 properties:
@@ -29189,6 +29879,21 @@ const: unsupported
 count:
 type: integer
 title: Count
+expected_count:
+anyOf:
+- type: integer
+- type: 'null'
+title: Expected Count
+task_error_count:
+anyOf:
+- type: integer
+- type: 'null'
+title: Task Error Count
+scorer_error_count:
+anyOf:
+- type: integer
+- type: 'null'
+title: Scorer Error Count
 title: UnsupportedStatistics
 required:
 - count
@@ -29609,6 +30314,8 @@ enum:
 - credentials_rejected
 - server_unreachable
 - custom_connectors_disabled
+- connector_in_another_workspace
+- connection_in_another_workspace
 ConnectorErrorResponse:
 type: object
 properties:
@@ -30936,6 +31643,15 @@ anyOf:
 - $ref: '#/components/schemas/ExtendedOAuthServerMetadata'
 - type: 'null'
 description: OAuth2 authorization server metadata (endpoints, scopes_supported, ...).
+token_endpoint_auth_method:
+anyOf:
+- type: string
+enum:
+- client_secret_post
+- client_secret_basic
+- type: 'null'
+title: Token Endpoint Auth Method
+description: 'How the client secret is sent to the token endpoint: in the request body (client_secret_post) or in an HTTP Basic header (client_secret_basic). Defaults to client_secret_post.'
 title: OAuth2AuthorizationCodeAuthMethod
 required:
 - auth_data
@@ -32441,6 +33157,13 @@ anyOf:
 - type: integer
 - type: 'null'
 title: Agent Version
+worker_name:
+anyOf:
+- type: string
+pattern: ^[A-Za-z0-9_-]{0,64}$
+- type: 'null'
+title: Worker Name
+description: 'Custom worker to dispatch to: omit it for the managed worker, send an empty string for the workspace''s default custom worker, or the name a worker registered with. Custom workers must be enabled for the workspace.'
 title: AudioSessionCreateRequest
 AudioSessionCreateResponse:
 type: object
@@ -40791,6 +41514,7 @@ enum:
 - SUBMISSION_FAILED
 - TRIGGERED
 - TRIGGER_FAILED
+- SKIPPED
 TriggersOwnerType:
 type: string
 title: TriggersOwnerType
@@ -40809,6 +41533,7 @@ enum:
 - microsoft
 - ashby
 - whatsapp
+- rootly
 - custom
 WebhookSignatureEncoding:
 type: string
@@ -42018,6 +42743,612 @@ x-speakeasy-enums:
 - VIBE_OCR
 - VIBE_AUDIO_SECONDS
 - VIBE_AUDIO_CHARACTERS
+ActorType:
+type: string
+title: ActorType
+enum:
+- HUMAN
+- API_KEY
+- ADMIN_API_KEY
+- SERVICE_ACCOUNT
+- OTHER
+AdminApiKeyUsageOut:
+type: object
+properties:
+api_key_id:
+type: string
+examples:
+- 3fa85f64-5717-4562-b3fc-2c963f66afa6
+title: Api Key Id
+description: The API key.
+held_by:
+anyOf:
+- $ref: '#/components/schemas/AdminHeldByOut'
+- type: 'null'
+examples:
+- null
+description: 'For the default: the limit that holds this user or key instead of it, when one does.'
+products:
+type: array
+examples:
+- - api
+- vibe_code
+items:
+type: string
+title: Products
+description: The products `used` counts.
+resets_at:
+anyOf:
+- type: string
+format: date-time
+- type: 'null'
+examples:
+- null
+title: Resets At
+description: When this window ends, for windows from first use.
+used:
+type: number
+examples:
+- 12.5
+title: Used
+description: Spent in the current window, in the limit's currency.
+title: AdminApiKeyUsageOut
+required:
+- used
+- products
+- resets_at
+- held_by
+- api_key_id
+AdminApiKeysUsageOut:
+type: object
+properties:
+api_keys:
+type: array
+items:
+$ref: '#/components/schemas/AdminApiKeyUsageOut'
+title: Api Keys
+description: This page, largest spend first.
+page:
+type: integer
+examples:
+- 1
+title: Page
+description: The page returned.
+page_size:
+type: integer
+examples:
+- 25
+title: Page Size
+description: The most API keys on a page.
+total:
+type: integer
+examples:
+- 1
+title: Total
+description: How many API keys spent in the window.
+title: AdminApiKeysUsageOut
+required:
+- api_keys
+- total
+- page
+- page_size
+AdminHeldByOut:
+type: object
+properties:
+amount:
+anyOf:
+- type: integer
+- type: 'null'
+examples:
+- 500
+title: Amount
+description: '`null` for an exemption.'
+limit_id:
+type: string
+examples:
+- 3fa85f64-5717-4562-b3fc-2c963f66afa6
+title: Limit Id
+description: The limit that holds the user or key instead.
+scope:
+$ref: '#/components/schemas/LimitScope'
+examples:
+- user
+description: '`user`, `api_key` or `user_group`.'
+used:
+anyOf:
+- type: number
+- type: 'null'
+examples:
+- 12.5
+title: Used
+description: What it counts for the user or key in its window, in its currency.
+title: AdminHeldByOut
+required:
+- limit_id
+- scope
+- amount
+- used
+AdminLimitErrorOut:
+type: object
+properties:
+detail:
+type: string
+title: Detail
+description: 'What went wrong. The wording may change: rely on `error_code`.'
+error_code:
+$ref: '#/components/schemas/LimitErrorCode'
+examples:
+- 40006
+description: What went wrong, as a stable code.
+limit_id:
+anyOf:
+- type: string
+- type: 'null'
+title: Limit Id
+description: 'On a 409: the limit the subject already has on that product and window.'
+title: AdminLimitErrorOut
+required:
+- detail
+- error_code
+AdminLimitIn:
+type: object
+properties:
+amount:
+anyOf:
+- type: integer
+- type: 'null'
+examples:
+- 100
+title: Amount
+description: The limit, a whole amount in the organization's currency. `null` exempts a user from the default and their groups' allowances, an API key from the default, or a group's members (`per_member`) from the default; an exemption is on `all` usage with period `none`.
+anchor:
+anyOf:
+- $ref: '#/components/schemas/LimitAnchor'
+- type: 'null'
+examples:
+- calendar
+description: 'Where windows start: `calendar` (on the hour, at midnight, on Monday, on the 1st, on January 1, in UTC), `start` (from `anchor_at`), or `first_use` (each subject''s first spend after its last window ended). Left out: `calendar`.'
+anchor_at:
+anyOf:
+- type: string
+format: date-time
+- type: 'null'
+examples:
+- '2026-12-01T00:00:00Z'
+title: Anchor At
+description: 'With anchor `start` only: when the first window starts. Left out: when the limit is saved.'
+email_admins:
+anyOf:
+- type: boolean
+- type: 'null'
+examples:
+- true
+title: Email Admins
+description: 'Whether the organization''s admins (a workspace''s admins, for a workspace limit) get an email at 90% and 100% of the limit. Left out: false for a user''s limit and a group''s allowance for each member, true for the others.'
+email_user:
+anyOf:
+- type: boolean
+- type: 'null'
+examples:
+- true
+title: Email User
+description: 'Whether the user gets an email at 90% and 100% of the limit. A user''s limit and a group''s allowance for each member only. Left out: true for those.'
+group_kind:
+anyOf:
+- $ref: '#/components/schemas/GroupLimitKind'
+- type: 'null'
+examples:
+- per_member
+description: 'User group limits only: `pool` when the members share the limit, `per_member` when each member gets it.'
+period:
+$ref: '#/components/schemas/LimitPeriod'
+examples:
+- month
+description: The unit of the limit's window. `none` is a fixed amount, counted from when it's saved and never reset.
+period_count:
+anyOf:
+- type: integer
+- type: 'null'
+examples:
+- 1
+title: Period Count
+description: 'How many periods a window lasts, for example 6 with `hour` for six hours. Left out: 1. A fixed amount takes none.'
+product:
+$ref: '#/components/schemas/LimitProduct'
+examples:
+- all
+description: 'The usage the limit counts: `api`, `vibe_code`, or `all` of it. The default every API key gets is on `api` only.'
+default: all
+scope:
+$ref: '#/components/schemas/LimitScope'
+examples:
+- user
+description: 'What the limit applies to: the organization, a workspace, a user group, a user or an API key.'
+subject_id:
+anyOf:
+- type: string
+- type: 'null'
+examples:
+- 3fa85f64-5717-4562-b3fc-2c963f66afa6
+title: Subject Id
+description: The workspace, user group, user or API key the limit applies to. Left out for the organization, and for the default every user (scope `user`), or every API key (scope `api_key`), without a limit of their own gets.
+title: AdminLimitIn
+required:
+- scope
+- period
+- amount
+AdminLimitOut:
+type: object
+properties:
+amount:
+anyOf:
+- type: integer
+- type: 'null'
+examples:
+- 100
+title: Amount
+description: The limit, in `currency`. `null` for an exemption.
+anchor:
+$ref: '#/components/schemas/LimitAnchor'
+examples:
+- calendar
+description: Where windows start.
+anchor_at:
+anyOf:
+- type: string
+format: date-time
+- type: 'null'
+examples:
+- null
+title: Anchor At
+description: 'With anchor `start`: when windows start.'
+currency:
+$ref: '#/components/schemas/Currency'
+examples:
+- EUR
+description: The limit's currency.
+email_admins:
+type: boolean
+examples:
+- true
+title: Email Admins
+description: Whether the admins get the limit's emails.
+email_user:
+type: boolean
+examples:
+- false
+title: Email User
+description: Whether the user gets the limit's emails.
+group_kind:
+anyOf:
+- $ref: '#/components/schemas/GroupLimitKind'
+- type: 'null'
+examples:
+- null
+description: User group limits only.
+id:
+type: string
+examples:
+- 3fa85f64-5717-4562-b3fc-2c963f66afa6
+title: Id
+description: The limit's ID.
+period:
+$ref: '#/components/schemas/LimitPeriod'
+examples:
+- month
+description: The unit of the limit's window.
+period_count:
+type: integer
+examples:
+- 1
+title: Period Count
+description: How many periods a window lasts.
+product:
+$ref: '#/components/schemas/LimitProduct'
+examples:
+- api
+description: The usage the limit counts.
+resets_at:
+anyOf:
+- type: string
+format: date-time
+- type: 'null'
+examples:
+- '2026-12-01T00:00:00Z'
+title: Resets At
+description: When the current window ends. `null` for a fixed amount, which never resets, and for windows from first use that aren't one subject's.
+scope:
+$ref: '#/components/schemas/LimitScope'
+examples:
+- workspace
+description: 'What the limit applies to: the organization, a workspace, a user group, a user or an API key.'
+set_by_actor_metadata:
+type: object
+examples:
+- user_uuid: 3fa85f64-5717-4562-b3fc-2c963f66afa6
+title: Set By Actor Metadata
+additionalProperties:
+type: string
+description: 'Who last saved the limit: their IDs.'
+set_by_actor_type:
+$ref: '#/components/schemas/ActorType'
+examples:
+- HUMAN
+description: Who last saved the limit.
+starts_at:
+type: string
+examples:
+- '2026-11-19T10:00:00Z'
+title: Starts At
+format: date-time
+description: 'When the limit was saved: spend from before may not count toward it.'
+subject_id:
+anyOf:
+- type: string
+- type: 'null'
+examples:
+- 3fa85f64-5717-4562-b3fc-2c963f66afa6
+title: Subject Id
+description: The workspace, user group, user or API key the limit applies to. Left out for the organization, and for the default every user (scope `user`), or every API key (scope `api_key`), without a limit of their own gets.
+updated_at:
+type: string
+examples:
+- '2026-11-19T10:00:00Z'
+title: Updated At
+format: date-time
+description: When the limit was last saved.
+used:
+anyOf:
+- type: number
+- type: 'null'
+examples:
+- 42.17
+title: Used
+description: Spent in the current window, in `currency`. `null` when each user or key is counted on their own (the defaults, a group's allowance for each member) and for an exemption.
+title: AdminLimitOut
+required:
+- id
+- scope
+- subject_id
+- group_kind
+- product
+- period
+- period_count
+- anchor
+- anchor_at
+- amount
+- currency
+- email_user
+- email_admins
+- used
+- resets_at
+- starts_at
+- set_by_actor_type
+- set_by_actor_metadata
+- updated_at
+AdminLimitUpdateIn:
+type: object
+properties:
+amount:
+anyOf:
+- type: integer
+- type: 'null'
+examples:
+- 200
+title: Amount
+description: 'The new limit, a whole amount in the limit''s currency. Left out: unchanged. An exemption has no amount to change: delete it, then create a limit.'
+email_admins:
+anyOf:
+- type: boolean
+- type: 'null'
+examples:
+- true
+title: Email Admins
+description: 'Left out: unchanged.'
+email_user:
+anyOf:
+- type: boolean
+- type: 'null'
+examples:
+- false
+title: Email User
+description: 'Left out: unchanged.'
+title: AdminLimitUpdateIn
+AdminLimitsOut:
+type: object
+properties:
+limits:
+type: array
+items:
+$ref: '#/components/schemas/AdminLimitOut'
+title: Limits
+description: The limits on this page.
+page:
+type: integer
+examples:
+- 1
+title: Page
+description: The page returned.
+page_size:
+type: integer
+examples:
+- 25
+title: Page Size
+description: The most limits on a page.
+total:
+type: integer
+examples:
+- 1
+title: Total
+description: How many limits match the request.
+title: AdminLimitsOut
+required:
+- limits
+- total
+- page
+- page_size
+AdminUserUsageOut:
+type: object
+properties:
+held_by:
+anyOf:
+- $ref: '#/components/schemas/AdminHeldByOut'
+- type: 'null'
+examples:
+- null
+description: 'For the default: the limit that holds this user or key instead of it, when one does.'
+products:
+type: array
+examples:
+- - api
+- vibe_code
+items:
+type: string
+title: Products
+description: The products `used` counts.
+resets_at:
+anyOf:
+- type: string
+format: date-time
+- type: 'null'
+examples:
+- null
+title: Resets At
+description: When this window ends, for windows from first use.
+used:
+type: number
+examples:
+- 12.5
+title: Used
+description: Spent in the current window, in the limit's currency.
+user_id:
+type: string
+examples:
+- 3fa85f64-5717-4562-b3fc-2c963f66afa6
+title: User Id
+description: The user.
+title: AdminUserUsageOut
+required:
+- used
+- products
+- resets_at
+- held_by
+- user_id
+AdminUsersUsageOut:
+type: object
+properties:
+page:
+type: integer
+examples:
+- 1
+title: Page
+description: The page returned.
+page_size:
+type: integer
+examples:
+- 25
+title: Page Size
+description: The most users on a page.
+total:
+type: integer
+examples:
+- 1
+title: Total
+description: How many users spent in the window.
+users:
+type: array
+items:
+$ref: '#/components/schemas/AdminUserUsageOut'
+title: Users
+description: This page, largest spend first.
+title: AdminUsersUsageOut
+required:
+- users
+- total
+- page
+- page_size
+AppliedLimitsOut:
+type: object
+properties:
+limits:
+type: array
+items:
+$ref: '#/components/schemas/AdminLimitOut'
+title: Limits
+description: 'The limits that hold the user, with the user''s own usage: their own limits (or exemption), else their groups'' allowances for each member, else the default every user gets, window by window.'
+title: AppliedLimitsOut
+required:
+- limits
+Currency:
+type: string
+title: Currency
+enum:
+- EUR
+- USD
+GroupLimitKind:
+type: string
+title: GroupLimitKind
+enum:
+- pool
+- per_member
+LimitAnchor:
+type: string
+title: LimitAnchor
+enum:
+- calendar
+- start
+- first_use
+description: Where a limit's windows are counted from.
+LimitErrorCode:
+type: integer
+title: LimitErrorCode
+enum:
+- 40001
+- 40002
+- 40003
+- 40004
+- 40005
+- 40006
+- 40007
+- 40008
+- 40009
+- 40010
+- 40011
+- 40012
+- 40020
+- 40021
+- 40030
+- 40031
+description: 'What the Admin API''s `error_code` says went wrong, so a script can rely on it when the message changes.
+Billing''s own range on `/v1/admin`, apart from Dashboard''s `ErrorCode`. Never reuse or renumber one.'
+LimitPeriod:
+type: string
+title: LimitPeriod
+enum:
+- hour
+- day
+- week
+- month
+- year
+- none
+description: 'The unit of a limit''s window, in UTC: the window is period_count of them (six hours are hour×6, a quarter
+month×3).'
+LimitProduct:
+type: string
+title: LimitProduct
+enum:
+- all
+- api
+- vibe_code
+LimitScope:
+type: string
+title: LimitScope
+enum:
+- org
+- workspace
+- user_group
+- user
+- api_key
 APIPlan:
 type: string
 title: APIPlan
@@ -43741,11 +45072,11 @@ properties:
 amount:
 type: integer
 title: Amount
-description: New monthly usage limit amount.
+description: The monthly cap on what the organization is billed beyond its included usage.
 no_monthly_limit:
 type: boolean
 title: No Monthly Limit
-description: Whether to remove the monthly usage limit.
+description: Whether to remove the monthly cap.
 default: false
 title: NewUsageLimitIN
 required:
@@ -44011,15 +45342,6 @@ required:
 - connectors
 - audio
 - audio_characters
-ActorType:
-type: string
-title: ActorType
-enum:
-- HUMAN
-- API_KEY
-- ADMIN_API_KEY
-- SERVICE_ACCOUNT
-- OTHER
 TargetType:
 type: string
 title: TargetType
@@ -44027,6 +45349,7 @@ enum:
 - USER
 - USER_GROUP
 - ORGANIZATION
+- ENTERPRISE_ACCOUNT
 - WORKSPACE
 - API_KEY
 - ADMIN_API_KEY
@@ -44080,6 +45403,7 @@ enum:
 - TRUSTED_ISSUER
 - WORKFLOW
 - SCHEDULE
+- OBSERVABILITY_DESTINATION
 AuditLogOut:
 type: object
 properties:
@@ -45317,6 +46641,8 @@ enum:
 - user_group.workspace.provision
 - user_group.workspace.deprovision
 - user_group.workspace.update
+- enterprise_account.user.added
+- enterprise_account.user.removed
 - billing.information.updated
 - billing.payment_method.added
 - billing.payment_method.removed
@@ -45364,6 +46690,7 @@ enum:
 - api_key.create
 - api_key.rotate
 - api_key.delete
+- api_key.expiration.update
 - api_key_policy.update
 - secret_store.entry.create
 - secret_store.entry.update
@@ -45550,6 +46877,9 @@ enum:
 - workflow.managed_deployment.credential.provisioned
 - workflow.managed_deployment.credential.revoked
 - workflow.managed_deployment.status.changed
+- observability.destination.created
+- observability.destination.updated
+- observability.destination.deleted
 VibeActiveUsersStat:
 type: object
 properties:

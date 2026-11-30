@@ -54,8 +54,9 @@ Model lifecycle policy
 Labs
 API reference
 All models
+Clipstral
 Codestral
-Codestral 25.01
+Codestral 24.05
 Codestral Embed
 Codestral Mamba 7B
 DeepSeek V4.1 Flash 1017
@@ -159,13 +160,13 @@ Deprecated
 Retirement announced. Still accessible until the retirement date.
 No
 Retired
-No longer accessible.
+No longer served as itself. Requests go to its replacement model or are rejected.
 No
 Labs
 Copy section link
 Labs models are experimental releases intended to collect feedback before we commit to a production model. They:
 Are identified by a labs- prefix, for example labs-mistral-model-x-y .
-Are free of charge.
+May be free of charge or priced; check the pricing page before use. After retirement, requests are handled as described in the deprecation policy .
 Allow silent updates at any time.
 Don't support data collection opt-out.
 Don't support Zero Data Retention (ZDR).
@@ -214,7 +215,7 @@ General Availability
 6 months
 Third-party models
 1 month
-During the deprecation period, the model remains accessible. Once retired, requests to its identifiers fail with a 404 error.
+During the deprecation period, the model remains accessible. Once retired, requests to its identifiers either fail with a 400 invalid_model error or go to its replacement model, listed as the Alternative in the Deprecated & retired models table on the Models page. The replacement answers the request, and you're billed at the replacement's price. If your subscription tier doesn't include the replacement, the request fails with a 403 error. Migrate before the retirement date to control which model answers and what you pay.
 Pricing
 Previous
 Labs

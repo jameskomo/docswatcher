@@ -42,320 +42,423 @@ Mistral Events
 Resources
 Release notes
 The latest updates, improvements, and fixes from Mistral AI.
-All Deprecation Improvement Security What's new
-Filter
+all (94)
+type
+tag
 October 2026
-October 30, 2026 What's new Studio
+October 30, 2026
+Studio
 Managed search index: a managed vector index for agents and workflows
-Read release note
-October 22, 2026 What's new Models
+Learn more
+October 22, 2026
+Models
 Z.ai GLM 5.3 Flash available on the API
-Read release note
-October 20, 2026 What's new Models API
-Voxtral 3 audio model family released in Public Preview
-Read release note
-October 20, 2026 What's new Studio API
+Learn more
+October 20, 2026
+Studio API
 Voice Agents released: managed real-time bidirectional voice pipeline
-Read release note
-October 14, 2026 What's new Studio
+Learn more
+October 20, 2026
+Models API
+Voxtral 3 audio model family released in Public Preview
+Learn more
+October 14, 2026
+Studio
 Secrets Manager — store and inject secrets in Studio
-Read release note
-October 14, 2026 What's new Studio
+Learn more
+October 14, 2026
+Studio
 Workflow Visualizer
-Read release note
-October 9, 2026 What's new Studio
+Learn more
+October 9, 2026
+Studio
 Managed Deployments
-Read release note
-October 6, 2026 What's new Models
+Learn more
+October 6, 2026
+Models
 Mistral Large 4 available in Public Preview
-Read release note
+Learn more
 September 2026
-September 29, 2026 Deprecation Models
+September 29, 2026
+Models
 Deprecation notice: Leanstral 1.5 (labs-leanstral-1-5)
-Read release note
-September 29, 2026 Deprecation Models
+Learn more
+September 29, 2026
+Models
 Deprecation notice: OCR 4.0 (mistral-ocr-4-0)
-Read release note
-September 29, 2026 Deprecation Models
+Learn more
+September 29, 2026
+Models
 Deprecation notice: Z.ai GLM 5.2 (zai-glm-5-2)
-Read release note
-September 28, 2026 Improvement Models
+Learn more
+September 28, 2026
+Models
 Z.ai GLM 5.3 is now Generally Available
-Read release note
-September 22, 2026 What's new Vibe Work
-Spreadsheets in Vibe Work
-Read release note
-September 22, 2026 What's new Vibe Work
-Mini App Canvas
-Read release note
-September 22, 2026 What's new Vibe Work
-Agentic Knowledge Base
-Read release note
-September 22, 2026 Improvement Vibe Code
+Learn more
+September 22, 2026
+Vibe Code
 A simpler Vibe experience
-Read release note
-September 14, 2026 Security Vibe Code
+Learn more
+September 22, 2026
+Vibe Work
+Agentic Knowledge Base
+Learn more
+September 22, 2026
+Vibe Work
+Mini App Canvas
+Learn more
+September 22, 2026
+Vibe Work
+Spreadsheets in Vibe Work
+Learn more
+September 14, 2026
+Vibe Code
 MAI-2026-003: Mistral Vibe shell permission vulnerabilities
-Read release note
-September 10, 2026 What's new Studio
+Learn more
+September 10, 2026
+Studio
 User and Permissions Management in the Admin Panel
-Read release note
+Learn more
 August 2026
-August 31, 2026 Improvement Models
+August 31, 2026
+Models
 OCR 4.1 is now Generally Available
-Read release note
-August 20, 2026 Improvement API Cloud
+Learn more
+August 20, 2026
+API Cloud
 API key expiration policies and notifications
-Read release note
+Learn more
 July 2026
-July 31, 2026 Improvement Studio
+July 31, 2026
+Studio
 Enhanced Search and Filtering for Workflows
-Read release note
-July 16, 2026 Improvement API
-OCR API: block-level confidence score granularity
-Read release note
-July 16, 2026 What's new Models
+Learn more
+July 16, 2026
+Models
 Mistral OCR 4.1 released
-Read release note
+Learn more
+July 16, 2026
+API
+OCR API: block-level confidence score granularity
+Learn more
 June 2026
-June 30, 2026 What's new Models
+June 30, 2026
+Models
 Leanstral 1.5 released
-Read release note
-June 23, 2026 What's new Models API
+Learn more
+June 23, 2026
+Models API
 Mistral OCR 4 released with block extraction and flexible page ranges
-Read release note
+Learn more
 May 2026
-May 28, 2026 What's new Vibe Work Vibe Code
-Launching Vibe: our unified agent across Work, Code, and Chat
-Read release note
-May 28, 2026 Improvement Vibe Work Vibe Code
+May 28, 2026
+Vibe Work Vibe Code
 Documentation restructured under /vibe/*
-Read release note
-May 12, 2026 Security API
+Learn more
+May 28, 2026
+Vibe Work Vibe Code
+Launching Vibe: our unified agent across Work, Code, and Chat
+Learn more
+May 12, 2026
+API
 MAI-2026-002: TanStack supply chain attack affecting Mistral SDK packages
-Read release note
+Learn more
 April 2026
-April 28, 2026 What's new Models
+April 28, 2026
+Models
 Mistral Medium 3.5 released
-Read release note
+Learn more
 March 2026
-March 23, 2026 What's new Models API
+March 23, 2026
+Models API
 Voxtral TTS released
-Read release note
-March 16, 2026 Security Studio API
-MAI-2026-001: Mistral AI Studio API files input filtering and access restriction
-Read release note
-March 16, 2026 What's new Models
+Learn more
+March 16, 2026
+Models
 Leanstral released for Lean 4 formal proof engineering
-Read release note
-March 16, 2026 What's new Models
+Learn more
+March 16, 2026
+Studio API
+MAI-2026-001: Mistral AI Studio API files input filtering and access restriction
+Learn more
+March 16, 2026
+Models
 Mistral Small 4 released
-Read release note
-March 12, 2026 What's new API Studio
+Learn more
+March 12, 2026
+API Studio
 Custom Guardrails support for Agents, Conversations, and Chat Completions
-Read release note
-March 12, 2026 What's new Models
+Learn more
+March 12, 2026
+Models
 Mistral Moderation 2 (26.03) released
-Read release note
+Learn more
 February 2026
-February 4, 2026 What's new Models API
+February 4, 2026
+Models API
 Voxtral Mini Transcribe 2, Voxtral Mini Transcribe Realtime, context biasing, and diarization
-Read release note
+Learn more
 January 2026
-January 27, 2026 What's new Vibe Code Models
-Vibe 2.0 released and Devstral 2.0 moves to paid API access
-Read release note
-January 27, 2026 Improvement API
+January 27, 2026
+API
 Document Annotations update: 8-page limit removed
-Read release note
-January 19, 2026 What's new API
+Learn more
+January 27, 2026
+Vibe Code Models
+Vibe 2.0 released and Devstral 2.0 moves to paid API access
+Learn more
+January 19, 2026
+API
 Inline batching available in the Batch API
-Read release note
+Learn more
 December 2025
-December 18, 2025 What's new Models API
+December 18, 2025
+Models API
 Mistral OCR 3 and new OCR API formatting options
-Read release note
-December 16, 2025 What's new Models
+Learn more
+December 16, 2025
+Models
 Mistral Small Creative released in Labs
-Read release note
-December 9, 2025 What's new Vibe Code
-Mistral Vibe released
-Read release note
-December 9, 2025 What's new Models
+Learn more
+December 9, 2025
+Models
 Devstral 2 and Devstral Small 2 released
-Read release note
-December 2, 2025 What's new Models
+Learn more
+December 9, 2025
+Vibe Code
+Mistral Vibe released
+Learn more
+December 2, 2025
+Models
 Mistral Large 3 and Ministral 3 family released
-Read release note
+Learn more
 September 2025
-September 17, 2025 What's new Models
+September 17, 2025
+Models
 Magistral Medium 1.2 and Magistral Small 1.2 released
-Read release note
+Learn more
 August 2025
-August 27, 2025 Security API
+August 27, 2025
+API
 Security update: padding parameter p added to Completion API stream chunks
-Read release note
-August 12, 2025 What's new Models
+Learn more
+August 12, 2025
+Models
 Mistral Medium 3.1 released
-Read release note
+Learn more
 July 2025
-July 30, 2025 What's new Models
+July 30, 2025
+Models
 Codestral 25.08 released
-Read release note
-July 24, 2025 What's new API Studio
+Learn more
+July 24, 2025
+API Studio
 Document Library API and SDK audio/transcription support
-Read release note
-July 24, 2025 What's new Models
+Learn more
+July 24, 2025
+Models
 Magistral Medium 1.1 and Magistral Small 1.1 released
-Read release note
-July 15, 2025 What's new Models API
+Learn more
+July 15, 2025
+Models API
 Voxtral audio models and Transcription API released
-Read release note
-July 10, 2025 What's new Models
+Learn more
+July 10, 2025
+Models
 Devstral Small 1.1 and Devstral Medium released
-Read release note
+Learn more
 June 2025
-June 23, 2025 What's new API Models
+June 23, 2025
+API Models
 Mistral Small 3.2 available on the API
-Read release note
-June 20, 2025 What's new Models
+Learn more
+June 20, 2025
+Models
 Mistral Small 3.2 released
-Read release note
-June 10, 2025 What's new Models
+Learn more
+June 10, 2025
+Models
 Magistral Medium and Magistral Small reasoning models released
-Read release note
+Learn more
 May 2025
-May 28, 2025 What's new Models
+May 28, 2025
+Models
 Codestral Embed released
-Read release note
-May 27, 2025 What's new API Studio
+Learn more
+May 27, 2025
+API Studio
 New Agents API with built-in tools and conversations
-Read release note
-May 22, 2025 What's new Models API
+Learn more
+May 22, 2025
+Models API
 Mistral OCR 2 and Document Annotations released
-Read release note
-May 21, 2025 What's new Models
+Learn more
+May 21, 2025
+Models
 Devstral Small 1.0 released
-Read release note
-May 7, 2025 What's new Models
+Learn more
+May 7, 2025
+Models
 Mistral Medium 3 released
-Read release note
+Learn more
 April 2025
-April 16, 2025 What's new API Studio
+April 16, 2025
+API Studio
 Classifier Factory released
-Read release note
+Learn more
 March 2025
-March 17, 2025 What's new Models
+March 17, 2025
+Models
 Mistral Small 3.1 released
-Read release note
-March 6, 2025 What's new Models API
+Learn more
+March 6, 2025
+Models API
 Mistral OCR and document understanding API released
-Read release note
+Learn more
 February 2025
-February 17, 2025 What's new Models
+February 17, 2025
+Models
 Mistral Saba released
-Read release note
+Learn more
 January 2025
-January 30, 2025 What's new Models
+January 30, 2025
+Models
 Mistral Small 3 released
-Read release note
-January 28, 2025 What's new API
+Learn more
+January 28, 2025
+API
 Custom structured outputs available for all models
-Read release note
-January 13, 2025 What's new Models
+Learn more
+January 13, 2025
+Models
 Codestral 25.01 released
-Read release note
+Learn more
 November 2024
-November 18, 2024 What's new Vibe Work
+November 18, 2024
+Vibe Work
 Major Le Chat update: web search, Canvas, vision, and image generation
-Read release note
-November 18, 2024 What's new Models
+Learn more
+November 18, 2024
+Models
 Mistral Large 2.1 and Pixtral Large released
-Read release note
-November 6, 2024 Improvement API
-New sampling parameters (presence_penalty, frequency_penalty, n) and temperature scaling
-Read release note
-November 6, 2024 What's new Models API
+Learn more
+November 6, 2024
+Models API
 Moderation API and Batch API released
-Read release note
+Learn more
+November 6, 2024
+API
+New sampling parameters (presence_penalty, frequency_penalty, n) and temperature scaling
+Learn more
 October 2024
-October 9, 2024 What's new Models
+October 9, 2024
+Models
 Ministral 3B and Ministral 8B released
-Read release note
+Learn more
 September 2024
-September 17, 2024 Improvement API Cloud
+September 17, 2024
+API Cloud
 Mistral Large 2 price reduction and new Free API tier
-Read release note
-September 17, 2024 What's new Models
+Learn more
+September 17, 2024
+Models
 Pixtral 12B and Mistral Small 24.09 released
-Read release note
-September 13, 2024 Security Vibe Work
+Learn more
+September 13, 2024
+Vibe Work
 Security mitigation in Le Chat against obfuscated prompt data exfiltration
-Read release note
+Learn more
 July 2024
-July 29, 2024 What's new API
-Python and JavaScript SDKs v1.0 released
-Read release note
-July 29, 2024 What's new API Studio
+July 29, 2024
+API Studio
 Agents API released
-Read release note
-July 24, 2024 What's new Models
-Mistral Large 2 released
-Read release note
-July 24, 2024 Improvement API Models
+Learn more
+July 29, 2024
+API
+Python and JavaScript SDKs v1.0 released
+Learn more
+July 24, 2024
+API Models
 Fine-tuning support expanded to Codestral, Mistral NeMo, and Mistral Large 2
-Read release note
-July 18, 2024 What's new Models
+Learn more
+July 24, 2024
+Models
+Mistral Large 2 released
+Learn more
+July 18, 2024
+Models
 Mistral NeMo 12B released
-Read release note
-July 16, 2024 What's new Models
+Learn more
+July 16, 2024
+Models
 Codestral Mamba and Mathstral released
-Read release note
+Learn more
 June 2024
-June 5, 2024 What's new API Studio
+June 5, 2024
+API Studio
 Fine-tuning API released
-Read release note
+Learn more
 May 2024
-May 29, 2024 What's new Models API
+May 29, 2024
+Models API
 Codestral 24.05 available for code generation and FIM
-Read release note
-May 23, 2024 Improvement API
+Learn more
+May 23, 2024
+API
 Function calling: tool_call_id is now mandatory for tool messages
-Read release note
+Learn more
 April 2024
-April 17, 2024 What's new Models API
+April 17, 2024
+Models API
 Mixtral 8x22B available on the API
-Read release note
-April 17, 2024 What's new Models API
+Learn more
+April 17, 2024
+Models API
 Open-source tokenizers released in mistral-common
-Read release note
+Learn more
 March 2024
-March 28, 2024 Improvement API
+March 28, 2024
+API
 JSON mode now available for all models
-Read release note
+Learn more
 February 2024
-February 26, 2024 What's new Models API
-Mistral Large, Mistral Small, and updated API model endpoints
-Read release note
-February 26, 2024 What's new Vibe Work
-Introducing Le Chat
-Read release note
-February 26, 2024 What's new Cloud Studio
-La Plateforme: multi-currency billing and enterprise admin management
-Read release note
-February 26, 2024 What's new API
+February 26, 2024
+API
 Function calling and JSON mode in the API
-Read release note
+Learn more
+February 26, 2024
+Vibe Work
+Introducing Le Chat
+Learn more
+February 26, 2024
+Cloud Studio
+La Plateforme: multi-currency billing and enterprise admin management
+Learn more
+February 26, 2024
+Models API
+Mistral Large, Mistral Small, and updated API model endpoints
+Learn more
 January 2024
-January 16, 2024 Improvement API
+January 16, 2024
+API
 Token usage information in streaming responses
-Read release note
-January 11, 2024 Improvement API
+Learn more
+January 11, 2024
+API
 Guardrailing documentation fix: safe_prompt parameter
-Read release note
-January 11, 2024 Improvement API
+Learn more
+January 11, 2024
+API
 Strict API parameter validation
-Read release note
+Learn more
+On this page
+2026
+2025
+2024
+Migration guides
+Previous
+Glossary
+Next
 Why Mistral
 About us
 Our Customers
