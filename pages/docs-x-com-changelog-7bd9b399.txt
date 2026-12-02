@@ -28,6 +28,18 @@ Copy page Copy page
 Release notes and version history for the X API v2, Enterprise APIs, Ads API, SDKs, streaming, webhooks, and the developer platform.
 Copy page Copy page
 To subscribe to updates, please “Turn on notifications” for @API . You can also follow this changelog in your feed reader via the RSS feed .
+Dec 1, 2026
+Developer Console
+Zero-downtime OAuth 2.0 credential rotation
+The Developer Console now supports grace-period credential rotation for long-lived OAuth 2.0 credentials so you can roll out replacement credentials across your services without downtime:
+Supported credentials: OAuth 2.0 App-only Bearer Tokens, OAuth 2.0 Client Secrets (including webhook CRC validation during the grace window), and OAuth 2.0 Bot Tokens.
+Grace windows: Choose In 1 hour , In 24 hours , In 3 days , or In 7 days to keep the previous credential active alongside the new one while you update your deployments, or choose Now to revoke immediately.
+Early expiration: Use Expire now to revoke a retiring credential as soon as your rollout is complete. At most one grace-period rotation can be active per credential at a time.
+See Rotating OAuth 2.0 credentials with a grace period .
+Nov 30, 2026
+X API v2
+X Activity API: real-time trend events ( trends.new )
+The X Activity API now supports trends.new , which fires when a new trend surfaces in a location and delivers over webhooks or GET /2/activity/stream . Subscribe with POST /2/activity/subscriptions using a filter.keyword (4 to 150 characters, matched against trend_name as whole words without regard to case) and an optional woeid filter qualifier from GET /2/trends/locations . When woeid is omitted, the subscription matches Worldwide ( woeid = 1 ) trends. You can create separate subscriptions for the same keyword across multiple WOEIDs. Each delivery includes trend_name , location ( woeid , name , and when known country , country_code , place_type , and parent_id ), and tweet_count when at least 1,000 Posts match the trend in the last 24 hours. Both trends.new and news.new are available on self-serve (Pay-Per-Use at $0.005 per delivered event, and Pro), Enterprise, and Partner tiers. See Trend events , Event payloads , and Event pricing .
 Nov 19, 2026
 X API v2
 X Activity API: wider reply and mention coverage
@@ -1010,6 +1022,8 @@ profile_locality:
 ⌘ I
 On this page
 Back to top
+Dec 1, 2026
+Nov 30, 2026
 Nov 19, 2026
 Nov 18, 2026
 Nov 17, 2026

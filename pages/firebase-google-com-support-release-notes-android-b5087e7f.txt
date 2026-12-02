@@ -260,11 +260,11 @@ com.google.firebase:firebase-crashlytics-gradle
 Dynamic feature module support
 com.google.firebase:firebase-dynamic-module-support
 16.0.0-beta05
-In-App Messaging
+In‑App Messaging
 com.google.firebase:firebase-inappmessaging
 23.0.0
 (required)
-In-App Messaging Display
+In‑App Messaging Display
 com.google.firebase:firebase-inappmessaging-display
 23.0.0
 (required)
@@ -342,12 +342,12 @@ Dynamic Links
 Do not use; KTX module libraries are no longer supported.
 com.google.firebase:firebase-dynamic-links-ktx
 22.1.0
-In-App Messaging
+In‑App Messaging
 Do not use; KTX module libraries are no longer supported.
 com.google.firebase:firebase-inappmessaging-ktx
 21.0.2
 (required)
-In-App Messaging Display
+In‑App Messaging Display
 Do not use; KTX module libraries are no longer supported.
 com.google.firebase:firebase-inappmessaging-display-ktx
 21.0.2
@@ -917,7 +917,7 @@ com.google.firebase:firebase-pnv
 com.google.firebase:firebase-storage
 22.0.2
 23.0.0
-A/B Testing version 24.0.0
+A/⁠B Testing version 24.0.0
 Breaking Change : Updated minSdkVersion to API level 24.
 (GitHub #8638 )
 Firebase AI Logic version 18.0.0
@@ -1037,13 +1037,13 @@ Breaking Change : Updated minSdkVersion to API level 24.
 Dynamic feature modules support version 16.0.0-beta05
 Breaking Change : Updated minSdkVersion to API level 24.
 (GitHub #8638 )
-In-App Messaging version 23.0.0
+In‑App Messaging version 23.0.0
 Breaking Change : Updated minSdkVersion to API level 24.
 (GitHub #8638 )
 Breaking change: Updated gRPC dependency to 1.84.0 and
 Protocol Buffers to 4.36.1 .
 (GitHub #8580 )
-In-App Messaging Display version 23.0.0
+In‑App Messaging Display version 23.0.0
 Breaking Change : Updated minSdkVersion to API level 24.
 (GitHub #8638 )
 Firebase installations version 20.0.0
@@ -2217,9 +2217,9 @@ Internal change to use SecureRandom when generating operation IDs.
 (GitHub #7910 )
 Internal refactor to use immutable byte arrays.
 (GitHub #7957 )
-In-App Messaging version 22.0.3
+In‑App Messaging version 22.0.3
 Bumped internal dependencies.
-In-App Messaging Display version 22.0.3
+In‑App Messaging Display version 22.0.3
 Bumped internal dependencies.
 Firebase ML version 26.0.2
 Bumped internal dependencies.
@@ -2854,9 +2854,9 @@ upgrading to OkHttp 4 changelog ).
 SQL Connect version 17.1.1
 Internal refactor for managing Authentication and App Check tokens.
 (GitHub #7184 )
-In-App Messaging version 22.0.2
+In‑App Messaging version 22.0.2
 Bumped internal dependencies.
-In-App Messaging Display version 22.0.2
+In‑App Messaging Display version 22.0.2
 Updated com.github.bumptech.glide:glide dependency to v5.0.5.
 (GitHub #7469 )
 Performance Monitoring version 22.0.3
@@ -3058,7 +3058,7 @@ com.google.firebase:firebase-perf
 com.google.firebase:firebase-storage
 22.0.0
 22.0.1
-A/B Testing version 23.0.1
+A/⁠B Testing version 23.0.1
 Bumped internal dependencies.
 Firebase AI Logic version 17.3.0
 Bumped internal dependencies.
@@ -3115,9 +3115,9 @@ Changed to ignore unknown fields in response data instead of
 throwing a DataConnectOperationException with message decoding data from
 the server's response failed: An unknown field for index -3 .
 (GitHub #7314 )
-In-App Messaging version 22.0.1
+In‑App Messaging version 22.0.1
 Bumped internal dependencies.
-In-App Messaging Display version 22.0.1
+In‑App Messaging Display version 22.0.1
 Bumped internal dependencies.
 Firebase installations version 19.0.1
 Bumped internal dependencies.
@@ -3395,7 +3395,7 @@ com.google.firebase:firebase-perf
 com.google.firebase:firebase-storage
 21.0.2
 22.0.0
-A/B Testing version 23.0.0
+A/⁠B Testing version 23.0.0
 Breaking Change : Updated minSdkVersion to API level 23 or
 higher.
 Firebase AI Logic version 17.0.0
@@ -3517,14 +3517,14 @@ higher.
 Dynamic feature modules support version 16.0.0-beta04
 Breaking Change : Updated minSdkVersion to API level 23 or
 higher.
-In-App Messaging version 22.0.0
+In‑App Messaging version 22.0.0
 Breaking Change : Updated minSdkVersion to API level 23 or
 higher.
 Breaking Change : Stopped releasing the deprecated Kotlin
 extensions (KTX) module and removed it from the Firebase Android BoM. Instead,
 use the KTX APIs from the main module. For details, see the
 FAQ about this initiative .
-In-App Messaging Display version 22.0.0
+In‑App Messaging Display version 22.0.0
 Breaking Change : Updated minSdkVersion to API level 23 or
 higher.
 Breaking Change : Stopped releasing the deprecated Kotlin
@@ -4504,23 +4504,23 @@ Changed gRPC proto package to v1 (it was v1beta).
 The firebase-data-connect artifacts are now published with
 accompanying .asc signature files to ensure authenticity. Optionally, you can
 verify the signature and set up automatic dependency verification via Gradle .
-In-App Messaging version 21.0.2
+In‑App Messaging version 21.0.2
 Updated protolite-well-known-types dependency to v18.0.1.
 GitHub #6716
 The firebase-inappmessaging artifacts are now published with
 accompanying .asc signature files to ensure authenticity. Optionally, you can
 verify the signature and set up automatic dependency verification via Gradle .
-In-App Messaging Kotlin extensions version 21.0.2
+In‑App Messaging Kotlin extensions version 21.0.2
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging library. The Kotlin extensions library has no additional
 updates.
-In-App Messaging Display version 21.0.2
+In‑App Messaging Display version 21.0.2
 Updated protolite-well-known-types dependency to v18.0.1.
 GitHub #6716
 The firebase-inappmessaging artifacts are now published with
 accompanying .asc signature files to ensure authenticity. Optionally, you can
 verify the signature and set up automatic dependency verification via Gradle .
-In-App Messaging Display Kotlin extensions version 21.0.2
+In‑App Messaging Display Kotlin extensions version 21.0.2
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging-display library. The Kotlin extensions library has no additional
 updates.
@@ -5504,17 +5504,17 @@ Firebase ML Kotlin extensions version 25.0.1
 The Kotlin extensions library transitively includes the updated
 firebase-ml-modeldownloader library. The Kotlin extensions library has no additional
 updates.
-In-App Messaging version 21.0.1
+In‑App Messaging version 21.0.1
 Updated protobuf dependency to 3.25.5 to fix
 CVE-2024-7254 .
-In-App Messaging Kotlin extensions version 21.0.1
+In‑App Messaging Kotlin extensions version 21.0.1
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging library. The Kotlin extensions library has no additional
 updates.
-In-App Messaging Display version 21.0.1
+In‑App Messaging Display version 21.0.1
 Updated protobuf dependency to 3.25.5 to fix
 CVE-2024-7254 .
-In-App Messaging Display Kotlin extensions version 21.0.1
+In‑App Messaging Display Kotlin extensions version 21.0.1
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging-display library. The Kotlin extensions library has no additional
 updates.
@@ -6532,7 +6532,7 @@ com.google.firebase:firebase-storage-ktx
 com.google.firebase:firebase-storage
 20.3.0
 21.0.0
-A/B Testing version 22.0.0
+A/⁠B Testing version 22.0.0
 Breaking change: Changed the required minimum
 compileSdkVersion to be 34 or higher.
 Breaking change: Updated minSdkVersion to API level 21 or
@@ -6686,21 +6686,21 @@ Dynamic Links Kotlin extensions version 22.0.0
 The Kotlin extensions library transitively includes the updated
 firebase-dynamic-links library. The Kotlin extensions library has no additional
 updates.
-In-App Messaging version 21.0.0
+In‑App Messaging version 21.0.0
 Breaking change: Changed the required minimum
 compileSdkVersion to be 34 or higher.
 Breaking change: Updated minSdkVersion to API level 21 or
 higher.
-In-App Messaging Kotlin extensions version 21.0.0
+In‑App Messaging Kotlin extensions version 21.0.0
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging library. The Kotlin extensions library has no additional
 updates.
-In-App Messaging Display version 21.0.0
+In‑App Messaging Display version 21.0.0
 Breaking change: Changed the required minimum
 compileSdkVersion to be 34 or higher.
 Breaking change: Updated minSdkVersion to API level 21 or
 higher.
-In-App Messaging Display Kotlin extensions version 21.0.0
+In‑App Messaging Display Kotlin extensions version 21.0.0
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging-display library. The Kotlin extensions library has no additional
 updates.
@@ -6874,19 +6874,19 @@ firebase-crashlytics library. The Kotlin extensions library has no additional
 updates.
 Crashlytics NDK version 18.6.4
 Updated firebase-crashlytics dependency to v18.6.4
-In-App Messaging version 20.4.2
+In‑App Messaging version 20.4.2
 Fixed bad token exception while showing in-app message.
 (GitHub #5567
 and GitHub #5780 )
-In-App Messaging Kotlin extensions version 20.4.2
+In‑App Messaging Kotlin extensions version 20.4.2
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging library. The Kotlin extensions library has no additional
 updates.
-In-App Messaging Display version 20.4.2
+In‑App Messaging Display version 20.4.2
 Fixed bad token exception while showing in-app message.
 (GitHub #5567
 and GitHub #5780 )
-In-App Messaging Display Kotlin extensions version 20.4.2
+In‑App Messaging Display Kotlin extensions version 20.4.2
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging-display library. The Kotlin extensions library has no additional
 updates.
@@ -7020,17 +7020,17 @@ firebase-crashlytics library. The Kotlin extensions library has no additional
 updates.
 Crashlytics NDK version 18.6.3
 Updated firebase-crashlytics dependency to v18.6.3
-In-App Messaging version 20.4.1
+In‑App Messaging version 20.4.1
 Fixed FirebaseInAppMessagingDisplayErrorListener not being called.
 (GitHub #5644 )
-In-App Messaging Kotlin extensions version 20.4.1
+In‑App Messaging Kotlin extensions version 20.4.1
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging library. The Kotlin extensions library has no additional
 updates.
-In-App Messaging Display version 20.4.1
+In‑App Messaging Display version 20.4.1
 Fixed FirebaseInAppMessagingDisplayErrorListener not being called.
 (GitHub #5644 )
-In-App Messaging Display Kotlin extensions version 20.4.1
+In‑App Messaging Display Kotlin extensions version 20.4.1
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging-display library. The Kotlin extensions library has no additional
 updates.
@@ -7373,7 +7373,7 @@ com.google.firebase:firebase-storage-ktx
 20.3.0
 com.google.firebase:firebase-storage
 20.3.0
-A/B Testing version 21.1.2
+A/⁠B Testing version 21.1.2
 Bumped the versions of some internal dependencies.
 Analytics version 21.5.1
 Increased parameter value character limit for
@@ -8471,14 +8471,14 @@ Instead, access KTX APIs directly from the main module
 com.google.firebase.dynamic-links package).
 For details, see the
 FAQ about this initiative .
-In-App Messaging version 20.4.0
+In‑App Messaging version 20.4.0
 Added Kotlin extensions (KTX) APIs from
 com.google.firebase:firebase-inappmessaging-ktx to
 com.google.firebase:firebase-inappmessaging under the
 com.google.firebase.inappmessaging package.
 This means KTX APIs are accessible from this main module (for details, see the
 FAQ about this initiative ).
-In-App Messaging Kotlin extensions version 20.4.0
+In‑App Messaging Kotlin extensions version 20.4.0
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging library.
 The Kotlin extensions library has the following additional updates:
@@ -8490,14 +8490,14 @@ Instead, access KTX APIs directly from the main module
 com.google.firebase.inappmessaging package).
 For details, see the
 FAQ about this initiative .
-In-App Messaging Display version 20.4.0
+In‑App Messaging Display version 20.4.0
 Added Kotlin extensions (KTX) APIs from
 com.google.firebase:firebase-inappmessaging-display-ktx to
 com.google.firebase:firebase-inappmessaging-display under the
 com.google.firebase.inappmessaging.display package.
 This means KTX APIs are accessible from this main module (for details, see the
 FAQ about this initiative ).
-In-App Messaging Display Kotlin extensions version 20.4.0
+In‑App Messaging Display Kotlin extensions version 20.4.0
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging-display library.
 The Kotlin extensions library has the following additional updates:
@@ -8737,19 +8737,19 @@ Cloud Firestore Kotlin extensions version 24.8.1
 The Kotlin extensions library transitively includes the updated
 firebase-firestore library. The Kotlin extensions library has no additional
 updates.
-In-App Messaging version 20.3.5
+In‑App Messaging version 20.3.5
 Disabled GradleMetadataPublishing to fix breakage of the
 Kotlin extensions library.
 GitHub #5337
-In-App Messaging Kotlin extensions version 20.3.5
+In‑App Messaging Kotlin extensions version 20.3.5
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging library. The Kotlin extensions library has no additional
 updates.
-In-App Messaging Display version 20.3.5
+In‑App Messaging Display version 20.3.5
 Disabled GradleMetadataPublishing to fix breakage of the
 Kotlin extensions library.
 GitHub #5337
-In-App Messaging Display Kotlin extensions version 20.3.5
+In‑App Messaging Display Kotlin extensions version 20.3.5
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging-display library. The Kotlin extensions library has no additional
 updates.
@@ -8893,25 +8893,25 @@ Cloud Firestore Kotlin extensions version 24.8.0
 The Kotlin extensions library transitively includes the updated
 firebase-firestore library. The Kotlin extensions library has no additional
 updates.
-In-App Messaging version 20.3.4
-This version of the In-App Messaging SDK
+In‑App Messaging version 20.3.4
+This version of the In‑App Messaging SDK
 (and its Kotlin extensions library) incorrectly declares its dependencies,
 causing build time errors. For more information, see
 GitHub Issue #5339 . We recommend updating to the
 latest version (v20.3.5+) which contains a fix.
 Updated internal logging backend.
-In-App Messaging Kotlin extensions version 20.3.4
+In‑App Messaging Kotlin extensions version 20.3.4
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging library. The Kotlin extensions library has no additional
 updates.
-In-App Messaging Display version 20.3.4
-This version of the In-App Messaging Display SDK
+In‑App Messaging Display version 20.3.4
+This version of the In‑App Messaging Display SDK
 (and its Kotlin extensions library) incorrectly declares its dependencies,
 causing build time errors. For more information, see
 GitHub Issue #5339 . We recommend updating to the
 latest version (v20.3.5+) which contains a fix.
 Updated internal logging backend.
-In-App Messaging Display Kotlin extensions version 20.3.4
+In‑App Messaging Display Kotlin extensions version 20.3.4
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging-display library. The Kotlin extensions library has no additional
 updates.
@@ -9273,15 +9273,15 @@ Crashlytics Gradle plugin version 2.9.8
 Fixed an issue with implicit dependencies so that customized build
 configurations are easier to set up.
 Internal changes to use modern Gradle APIs in the plugin.
-In-App Messaging version 20.3.3
+In‑App Messaging version 20.3.3
 Updated internal Dagger dependency.
-In-App Messaging Kotlin extensions version 20.3.3
+In‑App Messaging Kotlin extensions version 20.3.3
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging library. The Kotlin extensions library has no additional
 updates.
-In-App Messaging Display version 20.3.3
+In‑App Messaging Display version 20.3.3
 Updated internal Dagger dependency.
-In-App Messaging Display Kotlin extensions version 20.3.3
+In‑App Messaging Display Kotlin extensions version 20.3.3
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging-display library. The Kotlin extensions library has no additional
 updates.
@@ -9948,17 +9948,17 @@ firebase-crashlytics library. The Kotlin extensions library has no additional
 updates.
 Crashlytics NDK version 18.3.7
 Updated firebase-crashlytics dependency to v18.3.7
-In-App Messaging version 20.3.2
+In‑App Messaging version 20.3.2
 Fixed nullpointer crash when using experiments
 (GitHub #4716 )
-In-App Messaging Kotlin extensions version 20.3.2
+In‑App Messaging Kotlin extensions version 20.3.2
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging library. The Kotlin extensions library has no additional
 updates.
-In-App Messaging Display version 20.3.2
+In‑App Messaging Display version 20.3.2
 Fixed nullpointer crash when using experiments
 (GitHub #4716 )
-In-App Messaging Display Kotlin extensions version 20.3.2
+In‑App Messaging Display Kotlin extensions version 20.3.2
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging-display library. The Kotlin extensions library has no additional
 updates.
@@ -10563,21 +10563,21 @@ Cloud Messaging Kotlin extensions version 23.1.2
 The Kotlin extensions library transitively includes the updated
 firebase-messaging library. The Kotlin extensions library has no additional
 updates.
-In-App Messaging version 20.3.1
+In‑App Messaging version 20.3.1
 Fixed nullpointer crash
 ( GitHub Issue #4214 )
 Updated gRPC to 1.52.1, and updated JavaLite, protoc,
 protobuf-java-util to 3.21.11.
-In-App Messaging Kotlin extensions version 20.3.1
+In‑App Messaging Kotlin extensions version 20.3.1
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging library. The Kotlin extensions library has no additional
 updates.
-In-App Messaging Display version 20.3.1
+In‑App Messaging Display version 20.3.1
 Fixed nullpointer crash
 ( GitHub Issue #4214 )
 Updated gRPC to 1.52.1, and updated JavaLite, protoc,
 protobuf-java-util to 3.21.11.
-In-App Messaging Display Kotlin extensions version 20.3.1
+In‑App Messaging Display Kotlin extensions version 20.3.1
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging-display library. The Kotlin extensions library has no additional
 updates.
@@ -10806,7 +10806,7 @@ com.google.firebase:firebase-storage-ktx
 20.1.0
 com.google.firebase:firebase-storage
 20.1.0
-A/B Testing version 21.1.1
+A/⁠B Testing version 21.1.1
 Internal changes to improve experiment reporting.
 Cloud Firestore version 24.4.3
 Fixed a potential high-memory usage issue.
@@ -11045,26 +11045,26 @@ firebase-crashlytics library. The Kotlin extensions library has no additional
 updates.
 Crashlytics NDK version 18.3.3
 Updated internal Crashpad version to commit c902f6 .
-In-App Messaging version 20.3.0
-Migrated In-App Messaging to use standard Firebase executors.
+In‑App Messaging version 20.3.0
+Migrated In‑App Messaging to use standard Firebase executors.
 Moved Task continuations off the main thread.
 Added a new API for
 removing a dismiss listener .
 (GitHub
 #4492 )
-In-App Messaging Kotlin extensions version 20.3.0
+In‑App Messaging Kotlin extensions version 20.3.0
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging library. The Kotlin extensions library has no additional
 updates.
-In-App Messaging Display version 20.3.0
-Migrated In-App Messaging Display to use standard Firebase
+In‑App Messaging Display version 20.3.0
+Migrated In‑App Messaging Display to use standard Firebase
 executors.
 Moved Task continuations off the main thread.
 Added a new API for
 removing a dismiss listener .
 (GitHub
 #4492 )
-In-App Messaging Display Kotlin extensions version 20.3.0
+In‑App Messaging Display Kotlin extensions version 20.3.0
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging-display library. The Kotlin extensions library has no additional
 updates.
@@ -11817,7 +11817,7 @@ com.google.firebase:firebase-storage-ktx
 com.google.firebase:firebase-storage
 20.0.2
 20.1.0
-A/B Testing version 21.1.0
+A/⁠B Testing version 21.1.0
 Internal changes to ensure functionality alignment with other
 SDK releases.
 Analytics version 21.2.0
@@ -12001,10 +12001,10 @@ to firebase-dynamic-links-ktx as a transitive dependency, which exposes the
 Task<T>.await() suspend function to convert a
 Task into a Kotlin
 coroutine.
-In-App Messaging version 20.2.0
+In‑App Messaging version 20.2.0
 Fixed a bug that prevented marking more than one message as
 impressed.
-In-App Messaging Kotlin extensions version 20.2.0
+In‑App Messaging Kotlin extensions version 20.2.0
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging library. The Kotlin extensions library has the
 following additional updates:
@@ -12015,10 +12015,10 @@ to firebase-inappmessaging-ktx as a transitive dependency, which exposes
 the Task<T>.await() suspend function to convert a
 Task into a Kotlin
 coroutine.
-In-App Messaging Display version 20.2.0
+In‑App Messaging Display version 20.2.0
 Fixed a bug that prevented marking more than one message as
 impressed.
-In-App Messaging Display Kotlin extensions version 20.2.0
+In‑App Messaging Display Kotlin extensions version 20.2.0
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging-display library. The Kotlin extensions library has
 the following additional updates:
@@ -12502,7 +12502,7 @@ com.google.firebase:firebase-storage-ktx
 com.google.firebase:firebase-storage
 20.0.1
 20.0.2
-A/B Testing version 21.0.2
+A/⁠B Testing version 21.0.2
 Updated dependency of play-services-basement to its latest
 version (v18.1.0).
 Analytics version 21.1.1
@@ -12572,17 +12572,17 @@ additional updates.
 Dynamic feature modules support version 16.0.0-beta03
 Updated dependency of play-services-basement to its latest
 version (v18.1.0).
-In-App Messaging version 20.1.3
+In‑App Messaging version 20.1.3
 Updated dependency of play-services-basement to its latest
 version (v18.1.0).
-In-App Messaging Kotlin extensions version 20.1.3
+In‑App Messaging Kotlin extensions version 20.1.3
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging library. The Kotlin extensions library has no
 additional updates.
-In-App Messaging Display version 20.1.3
+In‑App Messaging Display version 20.1.3
 Updated dependency of play-services-basement to its latest
 version (v18.1.0).
-In-App Messaging Display Kotlin extensions version 20.1.3
+In‑App Messaging Display Kotlin extensions version 20.1.3
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging-display library. The Kotlin extensions library has no
 additional updates.
@@ -14294,7 +14294,7 @@ com.google.firebase:firebase-storage-ktx
 com.google.firebase:firebase-storage
 20.0.0
 20.0.1
-A/B Testing version 21.0.1
+A/⁠B Testing version 21.0.1
 Updated dependencies of play-services-basement ,
 play-services-base , and play-services-tasks to their latest versions
 (v18.0.0, v18.0.1, and v18.0.1, respectively). For more information, see the
@@ -14410,23 +14410,23 @@ Dynamic Links Kotlin extensions version 21.0.1
 The Kotlin extensions library transitively includes the updated
 firebase-dynamic-links library. The Kotlin extensions library has no
 additional updates.
-In-App Messaging version 20.1.2
+In‑App Messaging version 20.1.2
 Updated dependencies of play-services-basement ,
 play-services-base , and play-services-tasks to their latest versions
 (v18.0.0, v18.0.1, and v18.0.1, respectively). For more information, see the
 note at the top of this release
 entry.
-In-App Messaging Kotlin extensions version 20.1.2
+In‑App Messaging Kotlin extensions version 20.1.2
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging library. The Kotlin extensions library has no
 additional updates.
-In-App Messaging Display version 20.1.2
+In‑App Messaging Display version 20.1.2
 Updated dependencies of play-services-basement ,
 play-services-base , and play-services-tasks to their latest versions
 (v18.0.0, v18.0.1, and v18.0.1, respectively). For more information, see the
 note at the top of this release
 entry.
-In-App Messaging Display Kotlin extensions version 20.1.2
+In‑App Messaging Display Kotlin extensions version 20.1.2
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging-display library. The Kotlin extensions library has no
 additional updates.
@@ -15317,15 +15317,15 @@ Dynamic Links Kotlin extensions version 21.0.0
 The Kotlin extensions library transitively includes the updated
 firebase-dynamic-links library. The Kotlin extensions library has no
 additional updates.
-In-App Messaging version 20.1.1
+In‑App Messaging version 20.1.1
 Updated the gRPC dependency version.
-In-App Messaging Kotlin extensions version 20.1.1
+In‑App Messaging Kotlin extensions version 20.1.1
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging library. The Kotlin extensions library has no
 additional updates.
-In-App Messaging Display version 20.1.1
+In‑App Messaging Display version 20.1.1
 Updated the gRPC dependency version.
-In-App Messaging Display Kotlin extensions version 20.1.1
+In‑App Messaging Display Kotlin extensions version 20.1.1
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging-display library. The Kotlin extensions library has no
 additional updates.
@@ -15686,15 +15686,15 @@ Analytics Kotlin extensions version 19.0.1
 The Kotlin extensions library transitively includes the updated
 firebase-analytics library. The Kotlin extensions library has no
 additional updates.
-In-App Messaging version 20.1.0
+In‑App Messaging version 20.1.0
 Migrated to Glide library for image downloading.
-In-App Messaging Kotlin extensions version 20.1.0
+In‑App Messaging Kotlin extensions version 20.1.0
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging library. The Kotlin extensions library has no
 additional updates.
-In-App Messaging Display version 20.1.0
+In‑App Messaging Display version 20.1.0
 Migrated to Glide library for image downloading.
-In-App Messaging Display Kotlin extensions version 20.1.0
+In‑App Messaging Display Kotlin extensions version 20.1.0
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging-display library. The Kotlin extensions library has no
 additional updates.
@@ -16624,7 +16624,7 @@ For an alternative to firebase-ml-vision , see
 the Text Recognition ,
 Image Labeling , and
 Landmark Recognition docs.
-A/B Testing version 21.0.0
+A/⁠B Testing version 21.0.0
 Internal infrastructure improvements.
 Internal changes to support dynamic feature modules.
 Analytics version 19.0.0
@@ -16742,15 +16742,15 @@ Support for
 dynamic feature modules
 is now available for all Firebase libraries. By using feature modules, you
 can reduce download size for most users of your app.
-In-App Messaging version 20.0.0
+In‑App Messaging version 20.0.0
 Internal infrastructure improvements.
-In-App Messaging Kotlin extensions version 20.0.0
+In‑App Messaging Kotlin extensions version 20.0.0
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging library. The Kotlin extensions library has no
 additional updates.
-In-App Messaging Display version 20.0.0
+In‑App Messaging Display version 20.0.0
 Internal infrastructure improvements.
-In-App Messaging Display Kotlin extensions version 20.0.0
+In‑App Messaging Display Kotlin extensions version 20.0.0
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging-display library. The Kotlin extensions library has no
 additional updates.
@@ -17447,17 +17447,17 @@ Cloud Firestore Kotlin extensions version 22.1.1
 The Kotlin extensions library transitively includes the updated
 firebase-firestore library. The Kotlin extensions library has no additional
 updates.
-In-App Messaging version 19.1.5
+In‑App Messaging version 19.1.5
 Fixed WindowManager$BadTokenException when showing an in-app
 message.
-In-App Messaging Kotlin extensions version 19.1.5
+In‑App Messaging Kotlin extensions version 19.1.5
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging library. The Kotlin extensions library has no
 additional updates.
-In-App Messaging Display version 19.1.5
+In‑App Messaging Display version 19.1.5
 Fixed WindowManager$BadTokenException when showing an in-app
 message.
-In-App Messaging Display Kotlin extensions version 19.1.5
+In‑App Messaging Display Kotlin extensions version 19.1.5
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging-display library. The Kotlin extensions library has no
 additional updates.
@@ -17770,17 +17770,17 @@ firebase-crashlytics library. The Kotlin extensions library has no additional
 updates.
 Crashlytics NDK version 17.3.1
 Updated firebase-crashlytics dependency to v17.3.1.
-In-App Messaging version 19.1.4
+In‑App Messaging version 19.1.4
 Fixed in-app message button click not working in Android 11
 because of package visibility changes.
-In-App Messaging Kotlin extensions version 19.1.4
+In‑App Messaging Kotlin extensions version 19.1.4
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging library. The Kotlin extensions library has no
 additional updates.
-In-App Messaging Display version 19.1.4
+In‑App Messaging Display version 19.1.4
 Fixed in-app message button click not working in Android 11
 because of package visibility changes.
-In-App Messaging Display Kotlin extensions version 19.1.4
+In‑App Messaging Display Kotlin extensions version 19.1.4
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging-display library. The Kotlin extensions library has no
 additional updates.
@@ -18083,17 +18083,17 @@ Cloud Storage for Firebase Kotlin extensions version 19.2.1
 The Kotlin extensions library transitively includes the updated
 firebase-storage library. The Kotlin extensions library has no additional
 updates.
-In-App Messaging version 19.1.3
+In‑App Messaging version 19.1.3
 Internal changes to maintain compatibility with other Firebase
 SDKs.
-In-App Messaging Kotlin extensions version 19.1.3
+In‑App Messaging Kotlin extensions version 19.1.3
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging library. The Kotlin extensions library has no
 additional updates.
-In-App Messaging Display version 19.1.3
+In‑App Messaging Display version 19.1.3
 Internal changes to maintain compatibility with other Firebase
 SDKs.
-In-App Messaging Display Kotlin extensions version 19.1.3
+In‑App Messaging Display Kotlin extensions version 19.1.3
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging-display library. The Kotlin extensions library has no
 additional updates.
@@ -18536,11 +18536,11 @@ com.google.firebase:firebase-storage-ktx
 19.2.0
 com.google.firebase:firebase-storage
 19.2.0
-A/B Testing version 20.0.0
+A/⁠B Testing version 20.0.0
 Removed the protocol buffer dependency and moved relevant protocol
-buffer definitions to Firebase In-App Messaging . If you use A/B Testing
-with In-App Messaging , you'll need to update to
-In-App Messaging v19.1.2 or later.
+buffer definitions to Firebase In‑App Messaging . If you use A/⁠B Testing
+with In‑App Messaging , you'll need to update to
+In‑App Messaging v19.1.2 or later.
 Analytics version 18.0.0
 Added support for consent mode. Learn
 more.
@@ -18630,17 +18630,17 @@ Cloud Messaging Direct Boot version 21.0.0
 Internal changes to ensure functionality alignment with other SDK
 releases. For more details, refer to the
 Cloud Messaging v21.0.0 release note .
-In-App Messaging version 19.1.2
+In‑App Messaging version 19.1.2
 Internal changes to maintain compatibility with other Firebase
 SDKs.
-In-App Messaging Kotlin extensions version 19.1.2
+In‑App Messaging Kotlin extensions version 19.1.2
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging library. The Kotlin extensions library has no
 additional updates.
-In-App Messaging Display version 19.1.2
+In‑App Messaging Display version 19.1.2
 Internal changes to maintain compatibility with other Firebase
 SDKs.
-In-App Messaging Display Kotlin extensions version 19.1.2
+In‑App Messaging Display Kotlin extensions version 19.1.2
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging-display library. The Kotlin extensions library has no
 additional updates.
@@ -19169,21 +19169,21 @@ Crashlytics Gradle plugin version 2.2.1
 Fixed an issue causing "Could not set unknown property
 'obfuscatorVersion' for extension 'firebaseCrashlytics'" error when building
 with DexGuard.
-In-App Messaging version 19.1.1
+In‑App Messaging version 19.1.1
 Improved link handling on devices without any browser installed
 or without Chrome installed.
 Added the ability to register a dismiss listener that reacts to
 message dismissal.
-In-App Messaging Kotlin extensions version 19.1.1
+In‑App Messaging Kotlin extensions version 19.1.1
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging library. The Kotlin extensions library has no
 additional updates.
-In-App Messaging Display version 19.1.1
+In‑App Messaging Display version 19.1.1
 Improved link handling on devices without any browser installed
 or without Chrome installed.
 Added the ability to register a dismiss listener that reacts to
 message dismissal.
-In-App Messaging Display Kotlin extensions version 19.1.1
+In‑App Messaging Display Kotlin extensions version 19.1.1
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging-display library. The Kotlin extensions library has no
 additional updates.
@@ -19670,21 +19670,21 @@ firebase-crashlytics library. The Kotlin extensions library has no additional
 updates.
 Crashlytics NDK version 17.1.1
 Updated firebase-crashlytics dependency to v17.1.1.
-In-App Messaging version 19.1.0
+In‑App Messaging version 19.1.0
 Updated the protocol buffer dependency to the newer
 protobuf-javalite artifact. The new artifact is incompatible with the old
 one, so this library needed to be upgraded to avoid conflicts.
 No developer action is necessary.
-In-App Messaging Kotlin extensions version 19.1.0
+In‑App Messaging Kotlin extensions version 19.1.0
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging library. The Kotlin extensions library has no
 additional updates.
-In-App Messaging Display version 19.1.0
+In‑App Messaging Display version 19.1.0
 Updated the protocol buffer dependency to the newer
 protobuf-javalite artifact. The new artifact is incompatible with the old
 one, so this library needed to be upgraded to avoid conflicts.
 No developer action is necessary.
-In-App Messaging Display Kotlin extensions version 19.1.0
+In‑App Messaging Display Kotlin extensions version 19.1.0
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging-display library. The Kotlin extensions library has no
 additional updates.
@@ -19924,7 +19924,7 @@ The Firebase Cloud Messaging Direct Boot SDK is now available
 and supports receiving FCM messages in Direct Boot mode. See
 Receive FCM messages in direct boot mode
 for more information.
-In-App Messaging version 19.0.7
+In‑App Messaging version 19.0.7
 Improved handling of activity transitions.
 (GitHub Issue #1410
 and Issue #1092 )
@@ -19939,11 +19939,11 @@ Use the new
 Firebase installations SDK to
 access client identifiers, which include Firebase installation IDs or
 installation auth tokens.
-In-App Messaging Kotlin extensions version 19.0.7
+In‑App Messaging Kotlin extensions version 19.0.7
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging library. The Kotlin extensions library has no
 additional updates.
-In-App Messaging Display version 19.0.7
+In‑App Messaging Display version 19.0.7
 Improved handling of activity transitions.
 (GitHub Issue #1410
 and Issue #1092 )
@@ -19958,7 +19958,7 @@ Use the new
 Firebase installations SDK to
 access client identifiers, which include Firebase installation IDs or
 installation auth tokens.
-In-App Messaging Display Kotlin extensions version 19.0.7
+In‑App Messaging Display Kotlin extensions version 19.0.7
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging-display library. The Kotlin extensions library has no
 additional updates.
@@ -20176,17 +20176,17 @@ updates.
 Cloud Messaging version 20.1.6
 Fixed a bug in topic syncing that was causing increased usage of
 shared system resources when waiting for a working network connection.
-In-App Messaging version 19.0.6
+In‑App Messaging version 19.0.6
 Fixed issue causing apps to become unresponsive in limited network
 conditions. GitHub Issue #1430
-In-App Messaging Kotlin extensions version 19.0.6
+In‑App Messaging Kotlin extensions version 19.0.6
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging library. The Kotlin extensions library has no
 additional updates.
-In-App Messaging Display version 19.0.6
+In‑App Messaging Display version 19.0.6
 Fixed issue causing apps to become unresponsive in limited network
 conditions. GitHub Issue #1430
-In-App Messaging Display Kotlin extensions version 19.0.6
+In‑App Messaging Display Kotlin extensions version 19.0.6
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging-display library. The Kotlin extensions library has no
 additional updates.
@@ -20311,17 +20311,17 @@ Imposed a limit on the maximum crash report payload size.
 Reduced crash report payload size.
 Crashlytics NDK version 17.0.0-beta04
 Updated firebase-crashlytics dependency to v17.0.0-beta-04.
-In-App Messaging version 19.0.5
+In‑App Messaging version 19.0.5
 Fixed issue where campaigns with frequency limits were not properly
 displaying multiple times.
-In-App Messaging Kotlin extensions version 19.0.5
+In‑App Messaging Kotlin extensions version 19.0.5
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging library. The Kotlin extensions library has no
 additional updates.
-In-App Messaging Display version 19.0.5
+In‑App Messaging Display version 19.0.5
 Fixed issue where campaigns with frequency limits were not properly
 displaying multiple times.
-In-App Messaging Display Kotlin extensions version 19.0.5
+In‑App Messaging Display Kotlin extensions version 19.0.5
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging-display library. The Kotlin extensions library has no
 additional updates.
@@ -20633,18 +20633,18 @@ version of Firebase Crashlytics .
 Crashlytics Gradle plugin version 2.0.0-beta03
 Updated the Gradle plugin to use new Crashlytics backend
 endpoints when uploading deobfuscation files and NDK symbol information.
-In-App Messaging version 19.0.4
+In‑App Messaging version 19.0.4
 Fixed issue with messages not being fetched on app first open.
 Fixed issue with first foreground trigger not being picked up.
 Internal migration to use the Firebase installations service.
-In-App Messaging Kotlin extensions version 19.0.4
+In‑App Messaging Kotlin extensions version 19.0.4
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging library. The Kotlin extensions library has no
 additional updates.
-In-App Messaging Display version 19.0.4
+In‑App Messaging Display version 19.0.4
 Fixed issue with messages not being fetched on app first open.
 Fixed issue with first foreground trigger not being picked up.
-In-App Messaging Display Kotlin extensions version 19.0.4
+In‑App Messaging Display Kotlin extensions version 19.0.4
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging-display library. The Kotlin extensions library has no
 additional updates.
@@ -21074,7 +21074,7 @@ Updated the third-party license file to ensure compliance with all
 redistribution terms. For license declarations of all dependencies, refer to
 the version-specific
 firebase-crashlytics-gradle-x.y.z-third_party_licences.txt Maven artifact.
-A/B Testing version 19.0.1
+A/⁠B Testing version 19.0.1
 Internal changes to ensure functionality alignment with other SDK releases.
 App Indexing version 19.1.0
 Internal changes to ensure functionality alignment with other SDK releases.
@@ -21163,15 +21163,15 @@ Update - January 14, 2020
 Analytics version 17.2.2
 Bug fixes, including a fix for engagement time calculations, a fix
 related to first open attribution, and a fix for enhanced audience timestamps.
-In-App Messaging version 19.0.3
+In‑App Messaging version 19.0.3
 Internal changes to enable future SDK improvements.
-In-App Messaging Kotlin extensions version 19.0.3
+In‑App Messaging Kotlin extensions version 19.0.3
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging library. The Kotlin extensions library has no
 additional updates.
-In-App Messaging Display version 19.0.3
+In‑App Messaging Display version 19.0.3
 Internal changes to enable future SDK improvements.
-In-App Messaging Display Kotlin extensions version 19.0.3
+In‑App Messaging Display Kotlin extensions version 19.0.3
 The Kotlin extensions library transitively includes the updated
 firebase-inappmessaging-display library. The Kotlin extensions library has no
 additional updates.
@@ -21507,25 +21507,25 @@ updates.
 Cloud Messaging version 20.0.1
 Fixed notifications on API level 24 and later to display the event
 time when event_time is set.
-In-App Messaging version 19.0.2
+In‑App Messaging version 19.0.2
 Updated version of Dagger to 2.24.
 Made info messages more clear in logcat.
-In-App Messaging Kotlin extensions version 19.0.2
-The beta release of a In-App Messaging Android library
+In‑App Messaging Kotlin extensions version 19.0.2
+The beta release of a In‑App Messaging Android library
 with Kotlin extensions is now available. The Kotlin extensions library
 transitively includes the base firebase-inappmessaging
 library. To learn more, visit the
-In-App Messaging KTX documentation .
-In-App Messaging Display version 19.0.2
+In‑App Messaging KTX documentation .
+In‑App Messaging Display version 19.0.2
 Updated version of Dagger to 2.24.
 Bug fixes to improve SDK stability.
 Fixed memory leak.
-In-App Messaging Display Kotlin extensions version 19.0.2
-The beta release of a In-App Messaging Display Android library
+In‑App Messaging Display Kotlin extensions version 19.0.2
+The beta release of a In‑App Messaging Display Android library
 with Kotlin extensions is now available. The Kotlin extensions library
 transitively includes the base firebase-inappmessaging-display library.
 To learn more, visit the
-In-App Messaging Display KTX documentation .
+In‑App Messaging Display KTX documentation .
 Firebase Instance ID version 20.0.1
 Internal improvements and refactored code.
 ML Kit for Firebase Common version 22.0.1
@@ -21965,10 +21965,10 @@ with Kotlin extensions is now available. The Kotlin extensions library
 transitively includes the base firebase-storage library. To learn more,
 visit the
 Cloud Storage for Firebase KTX documentation .
-In-App Messaging version 19.0.1
+In‑App Messaging version 19.0.1
 Internal changes to accommodate open-sourcing of the library and
 to ensure functionality alignment with other SDK releases.
-In-App Messaging Display version 19.0.1
+In‑App Messaging Display version 19.0.1
 Internal changes to accommodate open-sourcing of the library and
 to ensure functionality alignment with other SDK releases.
 ML Kit for Firebase Natural Language version 21.0.3
@@ -22278,10 +22278,10 @@ developer experience. No other changes.
 Dynamic Links version 19.0.0
 Versioned to add nullability annotations to improve the Kotlin
 developer experience. No other changes.
-In-App Messaging version 19.0.0
+In‑App Messaging version 19.0.0
 Versioned to add nullability annotations to improve the Kotlin
 developer experience. No other changes.
-In-App Messaging Display version 19.0.0
+In‑App Messaging Display version 19.0.0
 Versioned to add nullability annotations to improve the Kotlin
 developer experience. No other changes.
 ML Kit for Firebase Common version 21.0.0
@@ -22464,10 +22464,10 @@ Added validation to
 StorageReference.getDownloadUrl()
 and StorageReference.getMetadata()
 to return an error if the reference is the root of the bucket.
-In-App Messaging version 18.0.2
+In‑App Messaging version 18.0.2
 Updated to send engagement metrics via Analytics .
 Fixed issue with callbacks triggering for Card templates.
-In-App Messaging Display version 18.0.2
+In‑App Messaging Display version 18.0.2
 Updated to support Picasso version 2.71828.
 Updated to send engagement metrics via Analytics .
 Fixed issue with callbacks triggering for Card templates.
@@ -22604,10 +22604,10 @@ com.google.firebase:firebase-database:18.0.0
 com.google.firebase:firebase-config:18.0.0
 com.crashlytics.sdk.android:crashlytics:2.10.1
 Update - June 20, 2019
-In-App Messaging version 18.0.1
+In‑App Messaging version 18.0.1
 Fixed an issue that prevented impressions from getting recorded in
 certain scenarios when the device is offline.
-In-App Messaging Display version 18.0.1
+In‑App Messaging Display version 18.0.1
 Fixed an issue that prevented impressions from getting recorded in
 certain scenarios when the device is offline.
 Firebase Android BoM version 20.0.1
@@ -22662,8 +22662,8 @@ Cloud Functions (client) version 18.0.0
 Cloud Messaging version 19.0.0
 Cloud Storage version 18.0.0
 Dynamic Links version 18.0.0
-In-App Messaging version 18.0.0
-In-App Messaging Display version 18.0.0
+In‑App Messaging version 18.0.0
+In‑App Messaging Display version 18.0.0
 Instance IDs version 19.0.0
 ML Kit for Firebase: Common version 20.0.0
 ML Kit for Firebase: Vision version 21.0.0
@@ -22679,7 +22679,7 @@ ML Kit for Firebase: Model Interpreter version 20.0.0
 Realtime Database version 18.0.0
 Performance Monitoring version 18.0.0
 Remote Config version 18.0.0
-A/B Testing version 18.0.0
+A/⁠B Testing version 18.0.0
 Firebase Android BoM version 20.0.0
 Firebase Android SDKs mapped to this BoM version:
 com.google.firebase:firebase-core:17.0.0
@@ -22755,13 +22755,13 @@ Cloud Firestore Kotlin extensions version 19.0.1
 The Kotlin extensions library transitively includes the updated
 firebase-firestore library. The Kotlin extensions library has no additional
 updates.
-In-App Messaging version 17.2.0
+In‑App Messaging version 17.2.0
 Adds support for card in-app messages.
-Adds direct triggering (via In-App Messaging SDK) of in-app
+Adds direct triggering (via In‑App Messaging SDK) of in-app
 messages.
-In-App Messaging Display version 17.2.0
+In‑App Messaging Display version 17.2.0
 Adds support for card in-app messages.
-Adds direct triggering (via In-App Messaging SDK) of in-app
+Adds direct triggering (via In‑App Messaging SDK) of in-app
 messages.
 ML Kit for Firebase Natural Language version 19.0.1
 Fixed a bug where, under some circumstances, the scheduled timing of
@@ -22893,7 +22893,7 @@ Deprecated FirebaseRemoteConfigFetchException . Use the more granular FirebaseRe
 Removed all namespace methods.
 Removed all default constructors for Exception classes.
 Updated minSdkVersion to API level 16.
-A/B Testing version 17.1.1
+A/⁠B Testing version 17.1.1
 Updated API to support the latest Remote Config update.
 Updated minSdkVersion to API level 16.
 Firebase Instance ID version 18.0.0
@@ -23041,15 +23041,15 @@ com.crashlytics.sdk.android:crashlytics:2.9.9
 Update - March 27, 2019
 Firebase Instance ID version 17.1.1
 Added internal improvements and refactored code.
-In-App Messaging version 17.1.1
-Fixed Cloud Firestore and In-App Messaging compatibility on Android
+In‑App Messaging version 17.1.1
+Fixed Cloud Firestore and In‑App Messaging compatibility on Android
 API level 19 (KitKat). The underlying issue was that Cloud Firestore and
 Cloud Functions couldn't agree on which ciphers to use; this update fixes
 this issue by overriding the set of ciphers that they use. Refer to
 GitHub issue 244
 for more information.
-In-App Messaging -display version 17.1.1
-Fixed Cloud Firestore and In-App Messaging compatibility on Android
+In‑App Messaging -display version 17.1.1
+Fixed Cloud Firestore and In‑App Messaging compatibility on Android
 API level 19 (KitKat). The underlying issue was that Cloud Firestore and
 Cloud Functions couldn't agree on which ciphers to use; this update fixes
 this issue by overriding the set of ciphers that they use. Refer to
@@ -23183,13 +23183,13 @@ On these devices, the previous method sometimes incorrectly calculated the
 size by a few MBs, potentially delaying garbage collection.
 Firebase Instance ID version 17.1.0
 Internal changes to ensure functionality alignment with other SDK releases.
-In-App Messaging version 17.1.0
+In‑App Messaging version 17.1.0
 Adds functionality to programmatically register listeners for
 updates on in-app engagement (for example, impression, click, display errors).
 See
 FirebaseInAppMessaging.addClickListener()
 for more details.
-In-App Messaging -display version 17.1.0
+In‑App Messaging -display version 17.1.0
 Adds functionality to programmatically register listeners for
 updates on in-app engagement (for example, impression, click, display errors). See
 FirebaseInAppMessaging.addClickListener()
@@ -23211,7 +23211,7 @@ Improved logging output when Crashlytics fails to initialize due
 to missing build tools.
 Updated Fabric dependency to 1.4.8
 Update - February 7, 2019
-A/B Testing version 17.1.0
+A/⁠B Testing version 17.1.0
 Updated API to support the latest Remote Config update.
 Invites version 16.1.0
 Firebase Invites is now deprecated. For more details and
@@ -23297,9 +23297,9 @@ objects (POJOs) by passing a Class<T> instance, e.g.,
 snapshot.get("field", CustomType.class) .
 Fixed an issue where if an app sent a write to the server, but the
 app was shut down before a listener received the write, the app could crash.
-In-App Messaging version 17.0.5
+In‑App Messaging version 17.0.5
 Users with restricted API keys can now use the SDK as expected.
-In-App Messaging -display version 17.0.5
+In‑App Messaging -display version 17.0.5
 Users with restricted API keys can now use the SDK as expected.
 Update - January 09, 2019
 Remote Config version 16.1.3
@@ -23391,9 +23391,9 @@ https://github.com/google/play-services-plugins
 Cloud Firestore version 17.1.2
 Changed how the SDK handles locally-updated documents while syncing those updates with Cloud Firestore servers. This can lead to slight behavior changes and may affect the SnapshotMetadata.hasPendingWrites() metadata flag.
 Eliminated superfluous update events for locally cached documents that are known to lag behind the server version. Instead, the SDK buffers these events until the client has caught up with the server.
-In-App Messaging version 17.0.3
-Improved caching logic, added safeguards for cache expiration, and cleaned up API surface to prepare for open sourcing the In-App Messaging -display SDK.
-In-App Messaging -display version 17.0.3
+In‑App Messaging version 17.0.3
+Improved caching logic, added safeguards for cache expiration, and cleaned up API surface to prepare for open sourcing the In‑App Messaging -display SDK.
+In‑App Messaging -display version 17.0.3
 Improved caching logic, added safeguards for cache expiration, and cleaned up API surface to prepare for open sourcing.
 Performance Monitoring version 16.2.0
 Introduces the Sessions feature, which gives developers access to actionable insights about data captured using Performance Monitoring .
@@ -23444,17 +23444,17 @@ firebase-analytics
 firebase-dynamic-links
 firebase-invites
 Update - August 22, 2018
-In-App Messaging -display version 17.0.1
-Fixed an issue where Firebase In-App Messaging and Firestore could not be included/built into the same app, because of an obfuscation collision.
-In-App Messaging version 17.0.1
-Fixed an issue where Firebase In-App Messaging and Firestore could not be included/built into the same app, because of an obfuscation collision.
+In‑App Messaging -display version 17.0.1
+Fixed an issue where Firebase In‑App Messaging and Firestore could not be included/built into the same app, because of an obfuscation collision.
+In‑App Messaging version 17.0.1
+Fixed an issue where Firebase In‑App Messaging and Firestore could not be included/built into the same app, because of an obfuscation collision.
 Update - August 21, 2018
 Cloud Messaging version 17.3.0
 Incremented the version number to 17.3.0 due to internal SDK
 changes. These changes do not affect client functionality, and developers
 do not need to take any action.
 Update - August 16, 2018
-In-App Messaging version 17.0.0
+In‑App Messaging version 17.0.0
 The initial public beta release of the Firebase In-App Messaging SDK for Android is now available. To learn more, see the Firebase In-App Messaging documentation .
 Correction - August 13, 2018
 Cloud Firestore version 17.1.0
@@ -24129,7 +24129,7 @@ Google Analytics now logs all app open events driven
 from user clicks on Dynamic Links .
 Send feedback
 Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License , and code samples are licensed under the Apache 2.0 License . For details, see the Google Developers Site Policies . Java is a registered trademark of Oracle and/or its affiliates.
-Last updated 2026-11-24 UTC.
+Last updated 2026-12-01 UTC.
 Learn
 Developer guides
 SDK & API reference

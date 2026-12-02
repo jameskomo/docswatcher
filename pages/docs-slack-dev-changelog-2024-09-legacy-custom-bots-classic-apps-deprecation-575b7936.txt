@@ -6,7 +6,12 @@ MANAGE APPS
 Slack developer changelog
 🏷️ View all tags
 2026
+App update notifications for Slack Marketplace apps
+Developer sandboxes now support frontline members
+PR tabs and new view types in code channels
+Slackbot skill sets API methods are here!
 Standardized app authentication
+Release: Slack Skills Plugin v1.9.0
 Introducing the Tasks tab for agents
 Release: Slack Skills Plugin v1.8.0
 Web API GET and HEAD requests with a body will return 400 errors

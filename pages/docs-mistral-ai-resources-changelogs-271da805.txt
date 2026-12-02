@@ -42,6 +42,10 @@ Mistral Events
 Resources
 Release notes
 The latest updates, improvements, and fixes from Mistral AI.
+Deprecation
+Improvement
+Security
+What's new
 all (94)
 type
 tag

@@ -6,8 +6,12 @@ MANAGE APPS
 Slack developer changelog
 🏷️ View all tags
 2026
+App update notifications for Slack Marketplace apps
+Developer sandboxes now support frontline members
 PR tabs and new view types in code channels
+Slackbot skill sets API methods are here!
 Standardized app authentication
+Release: Slack Skills Plugin v1.9.0
 Introducing the Tasks tab for agents
 Release: Slack Skills Plugin v1.8.0
 Web API GET and HEAD requests with a body will return 400 errors
@@ -266,6 +270,18 @@ Subscribe to the changelog!
 Get real-time notifications about new features, improvements, and bug fixes directly in your preferred feed reader.
 RSS (opens in new tab)
 Atom (opens in new tab)
+App update notifications for Slack Marketplace apps
+December 1, 2026
+When you publish a Slack Marketplace app release that asks for more permissions, you can now notify the admins who already approved your app. Slack creates an app request for the added permissions on each workspace that approved your app, and once an admin approves the update, Slack asks someone there to reinstall your app.
+To send a notification, open Published App Settings for your app and click Send Update Notification . Refer to the app update notifications guide to get started.
+Tags:
+New feature
+Developer sandboxes now support frontline members
+December 1, 2026
+Sandboxes created after November 26th, 2026 can now have up to two frontline members , on top of the eight full members and two guests they already allow. Existing sandboxes and basic sandboxes don't support frontline members.
+See sandbox limits for details.
+Tags:
+New feature
 PR tabs and new view types in code channels
 November 30, 2026
 Your agent can now show the GitHub pull requests it opens as tabs in a code channel, give each diff its own tab, and pin Slack Lists. A few of these changes affect existing calls, so read the breaking changes before you update your app.
@@ -297,6 +313,14 @@ Code channel properties
 Tags:
 New Feature
 Breaking change
+Slackbot skill sets API methods are here!
+November 30, 2026
+You can now group Slackbot skills into skill sets with the Web API. People can add skill sets to their libraries and get the skills viewable to them, including skills added to the set later.
+With the slackbot.skillSets.* API methods, you can create skill sets, choose the skills in them, and manage the skill sets in your library.
+Read more in the Slackbot skills guide .
+Tags:
+Announcement
+New Feature
 Standardized app authentication
 November 30, 2026
 Standardized app authentication gives apps and third-party agents a consistent way to connect accounts, check connection status, and manage access, while allowing each app to keep its own authentication experience.
@@ -312,6 +336,22 @@ Check out standardized app authentication to get started!
 Tags:
 New Feature
 Announcement
+Release: Slack Skills Plugin v1.9.0
+November 27, 2026
+You can now use the Slack skills in the Antigravity CLI and your agent can test and deploy Deno Slack SDK apps.
+We've added Antigravity CLI support . The plugin installs the Slack skills into Antigravity with one command. The plugin's commands and the Slack MCP server aren't available in Antigravity yet, so only the skills install.
+agy plugin install https://github.com/slackapi/slack-skills-plugin
+The test-slack-app skill now tests Deno Slack SDK apps. It runs the project's deno task test , creates the app's triggers for the local app, and gives a test step for each link, event, scheduled, and webhook trigger.
+The deploy-slack-app skill now deploys Deno Slack SDK apps with slack deploy , then creates the app's triggers for the deployed app.
+When the Slack CLI isn't installed, the slack-cli skill now offers to show the install command so you can run it yourself. Once it's installed, your agent picks up where it left off.
+Your agent now picks the right skill more often:
+Starting an existing app to try a code change loads the slack-cli skill for slack run , instead of the test-slack-app skill.
+A pasted Web API method reference link, like docs.slack.dev/reference/methods/conversations.history , loads the slack-api skill, so your agent answers with the method's arguments, scopes, and errors.
+Conceptual questions about how Slack app hosting works load the slack-docs skill instead of the deploy-slack-app skill.
+We fixed an issue where the slack-cli skill could run the Slack CLI install script without asking.
+Tags:
+Release
+Slack Skills Plugin
 Introducing the Tasks tab for agents
 November 18, 2026
 Agents that use the Agent messaging experience now get a Tasks tab in their DM. Users can hand your agent recurring work, like a morning digest or a weekly report, and your agent runs it automatically.

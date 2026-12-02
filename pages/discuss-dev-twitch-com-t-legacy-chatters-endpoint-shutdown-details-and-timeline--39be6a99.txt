@@ -155,12 +155,12 @@ March 31, 2023
 New chatters endpoint
 API
 6
-801
+803
 April 24, 2023
 Legacy Chatters endpoint and detecting bots
 API
 34
-3288
+3289
 April 30, 2023
 Home
 Categories

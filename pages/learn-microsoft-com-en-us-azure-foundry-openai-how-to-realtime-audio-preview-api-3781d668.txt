@@ -29,7 +29,7 @@ Time to migrate : Most migrations take 30-60 minutes.
 Important
 The preview version of the API was deprecated on April 30, 2026. Migrate to the GA version now to avoid service disruption.
 Note
-If you're building a new application, refer to the Realtime API quickstart instead. This guide is only for migrating existing preview applications to GA.
+If you're building a new application, learn how to connect to the Realtime API via WebSockets . This guide is only for migrating existing preview applications to GA.
 Prerequisites
 Before you begin the migration, verify you have:
 An existing Azure OpenAI resource with a Realtime API deployment that uses the Preview (Beta) protocol
@@ -53,11 +53,11 @@ API version / Base URL .
 Use GA endpoint URL format in your applications. This URL should contain /openai/v1 and shouldn't contain any API version like 2025-04-01-preview .
 Example of GA endpoint format:
 https://<your-resource>.openai.azure.com/openai/v1/
-See detailed information on the endpoint format in this article . See example of GA endpoint format usage in Quick start on GPT Realtime API for speech and audio .
+For details and an example of the GA endpoint format, see Connection and authentication .
 Update WebRTC endpoints
 If you're using WebRTC for browser-based realtime audio, you need to update two endpoints to the GA versions.
-Ephemeral keys for WebRTC requests are now created with a POST /openai/v1/realtime/client_secrets request on your Azure OpenAI endpoint (see details in Step-by-step guide ).
-The URL for initializing the WebRTC connection in the browser is now /openai/v1/realtime/calls (see details in Step-by-step guide ).
+Ephemeral keys for WebRTC requests are now created with a POST /openai/v1/realtime/client_secrets request on your Azure OpenAI endpoint (see the ephemeral token example ).
+The URL for initializing the WebRTC connection in the browser is now /openai/v1/realtime/calls (see the ephemeral token example ).
 Protocol changes for custom clients
 If you implement the Realtime API protocol in your own client instead of using the official SDKs, review these detailed protocol changes.
 OpenAI-Beta header
@@ -129,10 +129,9 @@ Performance metrics meet or exceed baseline expectations
 Next steps
 When you migrate to the GA version of the Realtime API, explore these resources to enhance your implementation:
 Realtime API reference - Complete API documentation
-WebSocket implementation guide - Detailed WebSocket configuration
+WebSocket connection and authentication
 WebRTC implementation guide - Browser-based audio implementation
 SIP integration - Enable phone call integration
-Realtime API quickstart - Additional implementation examples
 Azure OpenAI pricing - Cost and billing information
 Feedback
 Was this page helpful?
@@ -144,7 +143,7 @@ Ask Learn
 Suggest a fix?
 Additional resources
 Last updated on
-2026-07-29
+2026-12-01
 In this article
 Was this page helpful?
 Need help with this topic?

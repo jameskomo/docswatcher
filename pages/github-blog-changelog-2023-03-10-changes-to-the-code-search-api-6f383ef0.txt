@@ -1,80 +1,74 @@
 Skip to content
-Skip to sidebar
-/
-Blog
+/ Blog
 Changelog
 Docs
 Customer stories
-Try GitHub Copilot app
-See what's new
-Search
+Try GitHub Copilot app Attend GitHub Universe
+Open menu Close menu
 Changelog
 Docs
 Customer stories
-See what's new
-Try GitHub Copilot app
+Attend GitHub Universe Try GitHub Copilot app
 Back to changelog
 Improvement
-March 10, 2023 •
-1 minute read
+March 10, 2023 • 1 minute read
 Changes to the code search API
 We are preparing to bring powerful new code search capabilities to GitHub. As part of that effort, on April 10, 2023, we will make several changes to the code search API :
 Code search rate limits will be separated from the rate limits for other search types. The separate code search category will have a rate limit of 10 requests per minute.
 We are deprecating support for sorting code search results. Once these changes take effect, all code search results will be sorted by best match.
 All code search API endpoints will require authentication . This change only affects repository scoped queries, because all other query types already require authentication.
-To prepare for these changes, make sure your code handles rate limiting . And if you're using code search to track changes or find security vulnerabilities in your codebase, consider using webhooks or GitHub Advanced Security .
+To prepare for these changes, make sure your code handles rate limiting . And if you’re using code search to track changes or find security vulnerabilities in your codebase, consider using webhooks or GitHub Advanced Security .
 These changes will take effect in 30 days, on April 10, 2023.
-collaboration tools
-ecosystem & accessibility
-Share
-Copied
-Shared
+Collaboration Tools
+Ecosystem and Accessibility
+Share Copied
 Back to changelog
 Related Posts
-Nov.20 Release
+NOV.20 Release
 GitHub Enterprise Server 3.23 release candidate
-collaboration tools
-Nov.20 Improvement
+Collaboration Tools
+NOV.20 Improvement
 Pin your favorite repositories to your dashboard
-collaboration tools
-Nov.19 Improvement
+Collaboration Tools
+NOV.19 Improvement
 Improvements on the pull request overview in public preview
-collaboration tools
-Nov.18 Release
-Wait for pull request events with GitHub CLI
-client apps
-ecosystem & accessibility
-...
-+1
-Nov.17 Release
+Collaboration Tools
+NOV.17 Release
 GitHub Event Streams is now in preview
-collaboration tools
-ecosystem & accessibility
-...
-+1
-Nov.10 Improvement
+×
+Collaboration Tools
+Ecosystem and Accessibility
+… +1
+NOV.10 Improvement
 A more informative GitHub dashboard
-collaboration tools
-Nov.05 Release
+Collaboration Tools
+NOV.5 Release
 New pull request overview page in public preview
-collaboration tools
-Oct.29 Improvement
-Webhook IP ranges added to the Meta API
-ecosystem & accessibility
-Oct.28 Release
+Collaboration Tools
+OCT.28 Release
 Introducing Replica, an open-source AI prototyping tool
-collaboration tools
-community engagement
-universe26
-...
-+2
+×
+Collaboration Tools
+Community Engagement
+Universe ‘26
+… +2
+OCT.28 Release
+Moderate role for GitHub Issues generally available
+×
+Collaboration Tools
+Community Engagement
+Universe ‘26
+… +2
+OCT.28 Release
+Pull request limits: Exempt contributors by age or history
+×
+Collaboration Tools
+Universe ‘26
+… +1
 Subscribe to our developer newsletter
 Discover tips, technical guides, and best practices in our biweekly newsletter just for devs.
-Enter your email *
-Subscribe
+Enter your email * Subscribe
 By submitting, I agree to let GitHub and its affiliates use my information for personalized communications, targeted advertising, and campaign effectiveness. See the GitHub Privacy Statement for more details.
-Back to top
-Site-wide Links
 Product
 Features
 Security
@@ -105,10 +99,4 @@ Terms
 Privacy
 Manage Cookies
 Do not share my personal information
-GitHub on LinkedIn
-GitHub on Instagram
-GitHub on YouTube
-GitHub on X
-GitHub on TikTok
-GitHub on Twitch
-GitHub’s organization on GitHub
+Back to top

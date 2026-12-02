@@ -726,7 +726,7 @@ add SDKs to your app using the Firebase BoM .
 The Firebase SDK for Flutter
 (v5.0.0) is now available.
 This release includes changes in Cloud Functions ,
-Firebase AI Logic , Core, Firebase In-App Messaging and Cloud Messaging ,
+Firebase AI Logic , Core, Firebase In‑App Messaging and Cloud Messaging ,
 and bug fixes in several products.
 The Firebase SDK for Unity
 (v14.0.0) is now available. This
@@ -854,10 +854,10 @@ is now available. For more details, see the
 Firebase Apple SDK release notes .
 To install this SDK, see Add Firebase to your app .
 The Firebase Android SDKs for
-A/B Testing , Firebase AI Logic , Analytics , App Check ,
+A/⁠B Testing , Firebase AI Logic , Analytics , App Check ,
 App Distribution , Authentication, Cloud Firestore , Cloud Functions (client),
 Cloud Messaging , Cloud Storage , Crashlytics ,
-Crashlytics NDK, Dynamic feature modules support, In-App Messaging ,
+Crashlytics NDK, Dynamic feature modules support, In‑App Messaging ,
 Firebase installations, Performance Monitoring , Firebase Phone Number Verification , Realtime Database ,
 Remote Config , and SQL Connect
 have been updated.
@@ -1173,13 +1173,13 @@ Testing integration) remain included across both Spark and Blaze plans at
 no additional cost.
 To learn more about pricing plans, grace periods, and usage monitoring, see
 Pricing for Remote Config .
-A/B Testing
-A/B Testing is now integrated directly into Remote Config
+A/⁠B Testing
+A/⁠B Testing is now integrated directly into Remote Config
 as a native feature, bringing experiments into the core Remote Config
 template lifecycle. To learn more, see
-Create Firebase Remote Config experiments with A/B Testing
+Create Firebase Remote Config experiments with A/⁠B Testing
 and the
-A/B Testing troubleshooting and FAQ guide .
+A/⁠B Testing troubleshooting and FAQ guide .
 August 31, 2026
 Firebase AI Logic
 Firebase AI Logic now supports the us and eu locations.
@@ -2177,7 +2177,7 @@ SDK Releases
 The Firebase Android SDKs for
 Firebase AI Logic , App Distribution , Cloud Firestore ,
 Cloud Functions (client), Crashlytics , Crashlytics NDK,
-In-App Messaging , Firebase ML , Performance Monitoring , and SQL Connect
+In‑App Messaging , Firebase ML , Performance Monitoring , and SQL Connect
 have been updated.
 The Crashlytics Gradle plugin
 has also been updated.
@@ -2583,10 +2583,10 @@ is now available. For more details, see the
 Firebase Apple SDK release notes .
 To install this SDK, see Add Firebase to your app .
 February 02, 2026
-A/B Testing
+A/⁠B Testing
 You can now create experiments on the web for Firebase
 Remote Config . To learn more about creating experiments on the web, see
-Create Firebase Remote Config experiments with A/B Testing .
+Create Firebase Remote Config experiments with A/⁠B Testing .
 January 30, 2026
 Firebase AI Logic
 Firebase AI Logic now supports the
@@ -3070,7 +3070,7 @@ PREFER_ON_DEVICE or PREFER_IN_CLOUD mode, you can now
 determine which inference mode was used for a request .
 SDK Releases
 The Firebase Android SDKs for
-Firebase AI Logic , Cloud Functions (client), In-App Messaging ,
+Firebase AI Logic , Cloud Functions (client), In‑App Messaging ,
 Performance Monitoring , and SQL Connect
 have been updated.
 The App Distribution Gradle plugin and Performance Monitoring Gradle plugin
@@ -3316,10 +3316,10 @@ SDK to fall back to the on-device model if the cloud-hosted model isn't
 available (for example, if the device is offline).
 SDK Releases
 The Firebase Android SDKs for
-A/B Testing , Firebase AI Logic , App Check , App Distribution ,
+A/⁠B Testing , Firebase AI Logic , App Check , App Distribution ,
 Cloud Firestore , Cloud Functions (client), Cloud Messaging ,
 Cloud Storage , Crashlytics , Crashlytics NDK,
-In-App Messaging , Firebase installations, Firebase ML , Performance Monitoring ,
+In‑App Messaging , Firebase installations, Firebase ML , Performance Monitoring ,
 Realtime Database , Remote Config , and SQL Connect
 have been updated.
 For more details, check out the latest
@@ -3682,10 +3682,10 @@ July 21, 2025
 SDK Releases
 Breaking Changes:
 The Firebase Android SDKs for
-A/B Testing , Firebase AI Logic , Analytics , App Check ,
+A/⁠B Testing , Firebase AI Logic , Analytics , App Check ,
 App Distribution , Authentication, Cloud Firestore , Cloud Functions (client),
 Cloud Messaging , Cloud Storage , Crashlytics ,
-Crashlytics NDK, Dynamic feature modules support, In-App Messaging ,
+Crashlytics NDK, Dynamic feature modules support, In‑App Messaging ,
 Firebase installations, Firebase ML , Performance Monitoring , Realtime Database ,
 Remote Config , and SQL Connect
 have been updated.
@@ -4388,7 +4388,7 @@ SDK Releases
 The Firebase Android SDKs for
 Analytics , App Distribution , Cloud Firestore ,
 Cloud Functions (client), Cloud Messaging , Crashlytics ,
-Crashlytics NDK, In-App Messaging , Performance Monitoring , and
+Crashlytics NDK, In‑App Messaging , Performance Monitoring , and
 SQL Connect .
 have been updated.
 For more details, check out the latest
@@ -5148,7 +5148,7 @@ Firebase Apple SDK release notes .
 To install this SDK, see Add Firebase to your app .
 The Firebase Android SDKs for
 Authentication, Cloud Firestore , Cloud Messaging , Crashlytics ,
-Crashlytics NDK, In-App Messaging , Firebase ML , Performance Monitoring ,
+Crashlytics NDK, In‑App Messaging , Firebase ML , Performance Monitoring ,
 Remote Config , SQL Connect , and Vertex AI in Firebase
 have been updated.
 For more details, check out the latest
@@ -5203,7 +5203,7 @@ October 14, 2024
 Firebase console
 Gemini in Firebase now provides messaging campaign
 summarization and analysis for Firebase Cloud Messaging and
-In-App Messaging campaigns. Learn more at
+In‑App Messaging campaigns. Learn more at
 Get AI insights for messaging campaigns with Gemini in Firebase .
 October 10, 2024
 SDK Releases
@@ -6052,9 +6052,9 @@ and updated Android and iOS minimums.
 May 02, 2024
 SDK Releases
 The Firebase Android SDKs for
-A/B Testing , Analytics , App Check , Authentication, Cloud Firestore ,
+A/⁠B Testing , Analytics , App Check , Authentication, Cloud Firestore ,
 Cloud Functions (client), Cloud Messaging , Cloud Storage ,
-Crashlytics , Crashlytics NDK, Dynamic Links , In-App Messaging ,
+Crashlytics , Crashlytics NDK, Dynamic Links , In‑App Messaging ,
 Firebase installations, Firebase ML , Performance Monitoring , Realtime Database , and
 Remote Config
 have been updated.
@@ -6177,7 +6177,7 @@ April 11, 2024
 SDK Releases
 The Firebase Android SDKs for
 Analytics , Cloud Firestore , Crashlytics , Crashlytics NDK, and
-In-App Messaging
+In‑App Messaging
 have been updated.
 For more details, check out the latest
 Android Release Notes .
@@ -6331,7 +6331,7 @@ March 21, 2024
 SDK Releases
 The Firebase Android SDKs for
 Analytics , Cloud Firestore , Crashlytics , Crashlytics NDK, and
-In-App Messaging
+In‑App Messaging
 have been updated.
 For more details, check out the latest
 Android Release Notes .
@@ -6516,7 +6516,7 @@ other changes.
 February 08, 2024
 SDK Releases
 The Firebase Android SDKs for
-A/B Testing , Analytics , App Check , App Distribution ,
+A/⁠B Testing , Analytics , App Check , App Distribution ,
 Cloud Firestore , Cloud Messaging , Crashlytics , Crashlytics NDK,
 Firebase ML , Performance Monitoring , and Remote Config
 have been updated.
@@ -6887,7 +6887,7 @@ July 28, 2022
 July 26, 2022 : Firebase CLI v11.4.0
 July 25, 2022 : Crashlytics
 July 22, 2022
-July 20, 2022 : A/B Testing , Authentication
+July 20, 2022 : A/⁠B Testing , Authentication
 July 15, 2022
 July 14, 2022
 July 12, 2022
@@ -7617,7 +7617,7 @@ May 24, 2016
 May 18, 2016
 Send feedback
 Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License , and code samples are licensed under the Apache 2.0 License . For details, see the Google Developers Site Policies . Java is a registered trademark of Oracle and/or its affiliates.
-Last updated 2026-11-19 UTC.
+Last updated 2026-12-01 UTC.
 Learn
 Developer guides
 SDK & API reference

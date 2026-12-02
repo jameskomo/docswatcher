@@ -10,11 +10,16 @@ metadata: {}
 ---
 [![Editions: Fall 2026](https://shopify-assets.shopifycdn.com/b/documentation-changelog-production/posts/a0b93a8e-783d-450d-a681-c95194c6c837/HelpCenter_LandingPageBanner_1960x400_EN_1x_png_4x.png)![Editions: Fall 2026](https://shopify-assets.shopifycdn.com/b/documentation-changelog-production/posts/e83dd0c8-5dc2-4e2b-9a5e-02e5cfc7b827/HelpCenter_LandingPageBanner_1960x400_EN_1x_png_4x.png)](https://www.shopify.com/editions/fall2026)
 [Latest 2026-10](https://shopify.dev/changelog/release-notes/2026-10)[Release candidate 2027-01](https://shopify.dev/changelog/release-notes/2027-01)
-1. ## November 2026
+1. ## December 2026
 Surface
-1. [11.23](https://shopify.dev/changelog/posts/query-your-app-s-logs-in-shopify-cli-with-shopify-app-logs)
-[Access app logs in Shopify CLI](https://shopify.dev/changelog/posts/query-your-app-s-logs-in-shopify-cli-with-shopify-app-logs)
-[Shopify CLI](https://shopify.dev/changelog/posts/query-your-app-s-logs-in-shopify-cli-with-shopify-app-logs)
+1. [12.01](https://shopify.dev/changelog/posts/displayname-no-longer-exposes-unapproved-email-or-phone)
+[`displayName` no longer exposes unapproved email or phone](https://shopify.dev/changelog/posts/displayname-no-longer-exposes-unapproved-email-or-phone)
+[Action requiredCustomer Account API](https://shopify.dev/changelog/posts/displayname-no-longer-exposes-unapproved-email-or-phone)
+2. ## November 2026
+Surface
+1. [11.27](https://shopify.dev/changelog/posts/storefront-api-2027-01-ask-storeavailability-for-physical-storefronts-with-physicalstorefront-true)
+[Storefront API 2027-01: ask `storeAvailability` for physical storefronts with `physicalStorefront: true`](https://shopify.dev/changelog/posts/storefront-api-2027-01-ask-storeavailability-for-physical-storefronts-with-physicalstorefront-true)
+[Storefront API](https://shopify.dev/changelog/posts/storefront-api-2027-01-ask-storeavailability-for-physical-storefronts-with-physicalstorefront-true)
 2. [11.20](https://shopify.dev/changelog/posts/eventbridgeserverpixelupdate-and-pubsubserverpixelupdate-now-require-user-access-to-the-app)
 [`eventBridgeServerPixelUpdate` and `pubSubServerPixelUpdate` now require user access to the app](https://shopify.dev/changelog/posts/eventbridgeserverpixelupdate-and-pubsubserverpixelupdate-now-require-user-access-to-the-app)
 [Breaking changesGraphQL Admin API](https://shopify.dev/changelog/posts/eventbridgeserverpixelupdate-and-pubsubserverpixelupdate-now-require-user-access-to-the-app)
@@ -42,7 +47,7 @@ Surface
 [`abandonedCheckoutUrl` now requires level 2 protected customer data access](https://shopify.dev/changelog/posts/abandonedcheckouturl-now-requires-level-2-protected-customer-data-access)
 [Breaking changesAdmin REST API](https://shopify.dev/changelog/posts/abandonedcheckouturl-now-requires-level-2-protected-customer-data-access)
 10. [11.19](https://shopify.dev/changelog/posts/subscriptions-now-support-store-credit-with-allowstorecredit)
-[Subscriptions now support store credit with allowStoreCredit](https://shopify.dev/changelog/posts/subscriptions-now-support-store-credit-with-allowstorecredit)
+[Subscriptions now support store credit with `allowStoreCredit`](https://shopify.dev/changelog/posts/subscriptions-now-support-store-credit-with-allowstorecredit)
 [Customer Account API](https://shopify.dev/changelog/posts/subscriptions-now-support-store-credit-with-allowstorecredit)
 11. [11.19](https://shopify.dev/changelog/posts/rolloutchange-now-includes-applyresult)
 [RolloutChange now includes applyResult](https://shopify.dev/changelog/posts/rolloutchange-now-includes-applyresult)
@@ -51,7 +56,7 @@ Surface
 [App Events: Send events from Admin UI extensions and embedded apps](https://shopify.dev/changelog/posts/app-events-send-events-from-admin-ui-extensions-and-embedded-apps)
 [Admin Extensions](https://shopify.dev/changelog/posts/app-events-send-events-from-admin-ui-extensions-and-embedded-apps)
 13. [11.18](https://shopify.dev/changelog/posts/draft-order-discount-permission)
-[draftOrderCreate and draftOrderUpdate require the apply\_discounts\_to\_draft\_orders permission to add discounts](https://shopify.dev/changelog/posts/draft-order-discount-permission)
+[`draftOrderCreate` and `draftOrderUpdate` require the `apply_discounts_to_draft_orders` permission to add discounts](https://shopify.dev/changelog/posts/draft-order-discount-permission)
 [Breaking changesGraphQL Admin API](https://shopify.dev/changelog/posts/draft-order-discount-permission)
 14. [11.17](https://shopify.dev/changelog/posts/admin-created-custom-apps-are-now-built-and-managed-in-the-dev-dashboard)
 [Admin-created custom apps now appear in the Dev Dashboard](https://shopify.dev/changelog/posts/admin-created-custom-apps-are-now-built-and-managed-in-the-dev-dashboard)
@@ -132,7 +137,7 @@ Surface
 38. [11.04](https://shopify.dev/changelog/posts/retry_declined-added-to-customerpaymentmethodrevocationreason)
 [RETRY\_DECLINED added to CustomerPaymentMethodRevocationReason](https://shopify.dev/changelog/posts/retry_declined-added-to-customerpaymentmethodrevocationreason)
 [GraphQL Admin API](https://shopify.dev/changelog/posts/retry_declined-added-to-customerpaymentmethodrevocationreason)
-2. ## October 2026
+3. ## October 2026
 Surface
 1. [10.31](https://shopify.dev/changelog/posts/currententrychange-now-returns-the-previous-page-in-event-from-for-customer-account-full-page-extensions)
 [currententrychange now returns the previous page in event.from for customer account full-page extensions](https://shopify.dev/changelog/posts/currententrychange-now-returns-the-previous-page-in-event-from-for-customer-account-full-page-extensions)
@@ -324,6 +329,3 @@ Surface
 60. [10.01](https://shopify.dev/changelog/posts/new-fiscaldeviceidentifier-field-on-pointofsaledevice)
 [New fiscalDeviceIdentifier field on PointOfSaleDevice](https://shopify.dev/changelog/posts/new-fiscaldeviceidentifier-field-on-pointofsaledevice)
 [GraphQL Admin API](https://shopify.dev/changelog/posts/new-fiscaldeviceidentifier-field-on-pointofsaledevice)
-61. [10.01](https://shopify.dev/changelog/posts/metafieldinteger-collection-condition-removed-in-api-version-2027-01)
-[`metafieldInteger` collection condition removed in API version 2027-01](https://shopify.dev/changelog/posts/metafieldinteger-collection-condition-removed-in-api-version-2027-01)
-[Breaking changesGraphQL Admin API](https://shopify.dev/changelog/posts/metafieldinteger-collection-condition-removed-in-api-version-2027-01)
