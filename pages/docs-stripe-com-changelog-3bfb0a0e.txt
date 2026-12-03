@@ -54,8 +54,8 @@ Build extensions
 Custom objects
 Security and privacy
 Security
-Activity logs Stripebot web crawler
-Privacy
+Activity logs Stripebot web crawler Handling customer deletion requests
+Redact personal data
 Partners
 Partner ecosystem
 Partner certification

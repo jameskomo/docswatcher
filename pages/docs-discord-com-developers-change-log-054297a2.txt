@@ -23,11 +23,15 @@ Developer Community
 Change Log
 close
 Filters Clear
-Discord Social SDK HTTP API Breaking Change Interactions Activities Embedded App SDK Premium Apps Gateway Components Voice Docs User Apps Documentation RPC Events
+Discord Social SDK HTTP API Breaking Change Interactions Activities Gateway Embedded App SDK Premium Apps Components Voice Docs User Apps Documentation RPC Events
 Change Log
 Copy page Copy page
 Discover the latest updates, new features, and bug fixes on the Discord Developer Platform. To join in on the conversation, join the Discord Developers Server .
 Copy page Copy page
+November 30, 2026
+HTTP API Gateway
+Message Actor Field for Bot Join Messages
+When a bot is added to a server, the USER_JOIN system message now has a new actor field containing the user who added the bot. This field might be used in other contexts in the future.
 November 23, 2026
 HTTP API
 Audio Link Previews

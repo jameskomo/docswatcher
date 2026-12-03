@@ -42,6 +42,7 @@ Text Embeddings
 Code Embeddings
 Prompting
 Sampling
+Output marking
 Optimize cost and latency
 Batch Processing
 Prompt caching
@@ -68,6 +69,7 @@ Devstral Small 2
 GLM 5.2
 GLM 5.3
 GLM 5.3 Flash
+GLM-5.4
 Leanstral
 Leanstral 1.5
 Magistral Medium
@@ -538,6 +540,10 @@ Mistral Small 4
 v 26.03
 Mistral Small 4
 Hybrid instruct and reasoning MoE; unifies Instruct, Magistral, and Devstral into one model with multimodal input.
+GLM-5.4
+v 5.4
+GLM-5.4
+GLM-5.4 is the first model built on Z.ai's Loop Transformer architecture, which adds reasoning depth without adding parameters. GLM 5.4 also takes images, so your agents can work from UI screenshots and architecture diagrams.
 Clipstral
 v 1.0
 Clipstral

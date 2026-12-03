@@ -24,6 +24,7 @@ Knowledge base
 Glossary
 Error glossary
 Known limitations
+Output marking and detection
 Observability integrations
 Deprecated features
 Fine-tuning API (legacy)

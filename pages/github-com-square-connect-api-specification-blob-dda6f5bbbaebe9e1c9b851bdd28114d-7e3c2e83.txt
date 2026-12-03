@@ -81,7 +81,7 @@ square
 connect-api-specification
 Repository navigation
 Code
-Issues 15 ( 15 )
+Issues 16 ( 16 )
 Pull requests 3 ( 3 )
 Actions
 Projects
