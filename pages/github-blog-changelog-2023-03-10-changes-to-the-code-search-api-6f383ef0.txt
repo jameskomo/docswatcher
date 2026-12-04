@@ -3,12 +3,12 @@ Skip to content
 Changelog
 Docs
 Customer stories
-Try GitHub Copilot app Attend GitHub Universe
+Try GitHub Copilot app See what's new
 Open menu Close menu
 Changelog
 Docs
 Customer stories
-Attend GitHub Universe Try GitHub Copilot app
+See what's new Try GitHub Copilot app
 Back to changelog
 Improvement
 March 10, 2023 • 1 minute read
@@ -24,6 +24,12 @@ Ecosystem and Accessibility
 Share Copied
 Back to changelog
 Related Posts
+DEC.3 Improvement
+Pull request Overview updates for comments and reviews
+Collaboration Tools
+DEC.3 Release
+SHA-256 Git repositories are now in public preview
+Collaboration Tools
 NOV.20 Release
 GitHub Enterprise Server 3.23 release candidate
 Collaboration Tools
@@ -52,19 +58,6 @@ Collaboration Tools
 Community Engagement
 Universe ‘26
 … +2
-OCT.28 Release
-Moderate role for GitHub Issues generally available
-×
-Collaboration Tools
-Community Engagement
-Universe ‘26
-… +2
-OCT.28 Release
-Pull request limits: Exempt contributors by age or history
-×
-Collaboration Tools
-Universe ‘26
-… +1
 Subscribe to our developer newsletter
 Discover tips, technical guides, and best practices in our biweekly newsletter just for devs.
 Enter your email * Subscribe

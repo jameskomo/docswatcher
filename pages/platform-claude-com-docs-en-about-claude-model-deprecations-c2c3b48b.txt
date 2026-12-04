@@ -21,7 +21,7 @@ For specific instructions on migrating to the latest Claude models, see [Migrati
 Before a model retires, Anthropic announces the retirement on this page. Anthropic also emails customers with active deployments of that model on the Claude API. If you use a cloud platform, even one that Anthropic operates, check [which retirement dates apply to you](https://platform.claude.com/docs/en/about-claude/model-deprecations#overview) instead of relying on an email. For publicly released models, Anthropic gives at least 60 days’ notice before retirement.
 ## Auditing model usage
 To help identify usage of deprecated models, you can access an audit of your API usage. Follow these steps:
-1. Go to the [Usage](https://platform.claude.com/usage) page in Claude Console.
+1. Go to the [Usage](https://platform.claude.com/spending/api-usage) page in Claude Console.
 2. Click **Export**.
 3. Review the downloaded CSV to see usage broken down by API key and model.
 This audit helps you locate any instances where your application is still using deprecated models, allowing you to prioritize updates to newer models before the retirement date.

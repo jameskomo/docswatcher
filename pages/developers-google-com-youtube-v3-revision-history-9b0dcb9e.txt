@@ -15,9 +15,7 @@ YouTube Playables
 Data and reporting APIs
 YouTube Data API
 YouTube Analytics & Reporting APIs
-YouTube Live Streaming API
 YouTube Content ID API
-YouTube Video Third-Party Trainability API
 Devices and integrations
 Cobalt
 Resources
@@ -83,113 +81,155 @@ Resources
 More
 YouTube Studio
 Overview
-Activities
+Standard query parameters
+YouTube Data API errors
+Overview
+Global domain errors
+Live stream configuration issues
+Beta testing program
+REST Resources
+activities
 Overview
 list
-Captions
+captions
 Overview
-list
-insert
-update
+delete
 download
+insert
+list
+update
+channelBanners
+Overview
+insert
+channelSections
+Overview
 delete
-ChannelBanners
-Overview
 insert
-Channels
+list
+update
+channels
 Overview
 list
 update
-ChannelSections
+commentThreads
 Overview
-list
 insert
-update
+list
+comments
+Overview
 delete
-Comments
-Overview
-list
 insert
-update
+list
 setModerationStatus
-delete
-CommentThreads
-Overview
-list
-insert
+update
 i18nLanguages
 Overview
 list
 i18nRegions
 Overview
 list
-Members
+liveBroadcasts
 Overview
-list
-MembershipsLevels
-Overview
-list
-PlaylistImages
-Overview
-list
-insert
-update
+bind
 delete
-PlaylistItems
-Overview
-list
 insert
+insertCuepoint
+list
+transition
 update
+liveChatBans
+Overview
 delete
-Playlists
-Overview
-list
 insert
-update
+liveChatMessages
+Overview
 delete
-Posts
+insert
+list
+streamList
+transition
+liveChatModerators
+Overview
+delete
+insert
+list
+liveStreams
+Overview
+delete
+insert
+list
+update
+members
 Overview
 list
+membershipsLevels
+Overview
+list
+playlistImages
+Overview
+delete
 insert
+list
 update
+playlistItems
+Overview
+delete
+insert
+list
+update
+playlists
+Overview
+delete
+insert
+list
+update
+posts
+Overview
 delete
 imageUpload
-Search
-Overview
-list
-Subscriptions
-Overview
-list
 insert
+list
+update
+search
+Overview
+list
+subscriptions
+Overview
 delete
-Thumbnails
+insert
+list
+superChatEvents
+Overview
+list
+thumbnails
 Overview
 set
-VideoAbuseReportReasons
+videoAbuseReportReasons
 Overview
 list
-VideoCategories
+videoCategories
 Overview
 list
-Videos
+videoTrainability
 Overview
-list
-insert
-update
-rate
-getRating
-reportAbuse
-delete
+get
+videos
+Overview
 batchGetStats
-Watermarks
+delete
+getRating
+insert
+list
+rate
+reportAbuse
+update
+watermarks
 Overview
 set
 unset
-Standard Query Parameters
-YouTube Data API Errors
-Overview
-Global Domain Errors
-Revision History
+Revision history
+Data API
+Live Streaming API
 Overview
 All APIs and services
 Authentication
@@ -202,9 +242,7 @@ YouTube Playables
 Data and reporting APIs
 YouTube Data API
 YouTube Analytics & Reporting APIs
-YouTube Live Streaming API
 YouTube Content ID API
-YouTube Video Third-Party Trainability API
 Devices and integrations
 Cobalt
 Overview
@@ -236,7 +274,7 @@ Reference
 Revision History
 Stay organized with collections
 Save and categorize content based on your preferences.
-This page lists YouTube Data API (v3) changes and documentation updates.
+This page lists YouTube Data API changes and documentation updates.
 November 16, 2026
 Starting November 16, 2026, YouTube will include co-views (multiple people
 watching together on a television screen) in public view counts across all
@@ -3282,7 +3320,7 @@ notFound
 videoCategoryNotFound
 The video category identified by the id parameter cannot be found. Use the videoCategories.list method to retrieve a list of valid values.
 Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License , and code samples are licensed under the Apache 2.0 License . For details, see the Google Developers Site Policies . Java is a registered trademark of Oracle and/or its affiliates.
-Last updated 2026-11-24 UTC.
+Last updated 2026-12-04 UTC.
 Blog
 The latest news on the YouTube blog
 Issue Tracker

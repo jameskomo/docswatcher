@@ -125,6 +125,7 @@ Analytics
 FAQ
 Support and resources
 Customer Care
+Report incorrect map data
 Best practices
 Digital signature guide
 Optimization guide
@@ -696,7 +697,7 @@ The minimum version of the Places SDK for iOS with the
 replacement properties is v3.8.0 .
 Send feedback
 Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License , and code samples are licensed under the Apache 2.0 License . For details, see the Google Developers Site Policies . Java is a registered trademark of Oracle and/or its affiliates.
-Last updated 2026-11-09 UTC.
+Last updated 2026-11-19 UTC.
 Platform Status
 Find out about platform incidents and outages.
 Support

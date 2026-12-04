@@ -158,6 +158,7 @@ Reports
 Webinars
 Podcasts
 Customer stories
+Product Recommender
 State of Customer Engagement
 Events
 Customer data recipes
@@ -358,6 +359,7 @@ Reports
 Webinars
 Podcasts
 Customer stories
+Product Recommender
 State of Customer Engagement
 Events
 Customer data recipes
@@ -487,6 +489,23 @@ WhatsApp Business API
 Clear all filters
 See results
 Clear all filters
+Dec 03, 2026
+GA
+Voice API
+Media Streams now supports sending DTMF tones to a call
+Your WebSocket server can now send DTMF tones into a call over a bidirectional Media Stream. This enables you to programmatically navigate phone menus (IVRs).
+Learn more
+Dec 03, 2026
+Voice API
+Voice JavaScript SDK 2.19.1 fixes a security vulnerability in the edge option
+Twilio released version 2.19.1 of the Voice JavaScript SDK (@twilio/voice-sdk) on December 3, 2026. This release fixes a security vulnerability in how the SDK handles the edge option.
+Learn more
+Dec 03, 2026
+Developer Insights
+Agent Connect
+Updated error logging in Twilio Agent Connect SDKs to limit logged request details
+Twilio released versions 2.7.0 of the Twilio Agent Connect (TAC) SDKs for TypeScript and Python on December 3, 2026. These releases fix how the SDKs log failed requests. Every application using an earlier version should be upgraded.
+Learn more
 Nov 19, 2026
 Messaging
 Programmable Messaging API
@@ -545,36 +564,6 @@ Elastic SIP trunking
 STIR/SHAKEN attestation level now available in real time for outbound Elastic SIP Trunking calls
 Twilio includes the STIR/SHAKEN attestation level assigned to Elastic SIP Trunking outbound calls in the SIP responses sent back to your SIP infrastructure. The attestation level appears in the X-Twilio-VerStat header on 18x and 2xx responses, and on final 4xx, 5xx and 6xx responses.
 Learn more
-Nov 17, 2026
-Beta
-Conversation Intelligence
-Twilio Conversations now supports AI agent supervision
-You can now use Twilio Conversations to supervise your AI agents. This public beta adds two Conversation Intelligence operators that check whether your AI agents resolve customer requests and give accurate information, whichever model or vendor powers them. Conversation Insights shows the results across all your conversations.
-This release includes:
-Task Completion operator : Labels each conversation as resolved, unresolved, escalated, or declined by the agent, and gives a one-sentence reason. It only evaluates the first task.
-Hallucination Detection operator : Checks the agent’s statements against your Enterprise Knowledge and the conversation itself, and returns the ones it flags. Claims it can’t check are listed as context gaps.
-Conversation Insights support : Aggregate the results to spot recurring patterns and track quality over time. You can also send them to a data warehouse, such as Snowflake or Databricks, with Twilio Destinations.
-Both operators run at the end of any conversation routed through Conversation Orchestrator. They use a large language model as a judge to evaluate the interaction.
-Read the blog post for the full story, or get started with our docs .
-Learn more
-Nov 17, 2026
-Programmable Messaging API
-WhatsApp Business API
-Messaging
-GA
-WhatsApp Max Price is now GA
-We are excited to announce General Availability of Max Price for WhatsApp marketing messages. Max Price allows you to bid the highest rate you’re willing to pay for Marketing templates, so Meta charges at or below that rate for each delivered message. You can keep your bid at your current rate, bid lower during quieter periods, or bid higher during peak seasons. Max Price is optional, so you have the flexibility to run it alongside your existing fixed-rate messaging.
-Max Price requires acceptance of Meta’s Marketing Messages API Terms of Service. At launch, Max Price is available for Twilio accounts and WhatsApp Business Accounts billed in USD. Support for additional currencies will follow at a later date. To learn more, see WhatsApp Max Price .
-Learn more
-Nov 17, 2026
-Programmable Messaging API
-WhatsApp Business API
-GA
-Messaging
-Sticky Sender is now supported for WhatsApp in Twilio Messaging Services
-We are excited to announce that Sticky Sender now applies to WhatsApp messages sent through Twilio Messaging Services. If Sticky Sender is turned on for your Messaging Service, it will now apply to WhatsApp. If a sender was previously used to message a recipient on WhatsApp, the same sender will be used for subsequent WhatsApp messages to that recipient.
-Sticky Sender is optional. If you do not want Sticky Sender applied to WhatsApp, you can disable Sticky Sender on the Messaging Service. You can also use a separate Messaging Service dedicated to WhatsApp that does not have Sticky Sender turned on. To learn more, see Sticky Sender .
-Learn more
 Loading
 Error: Unable to load changelog
 1
@@ -619,6 +608,7 @@ User authentication and identity
 Customer Data Platform (CDP)
 AI
 Customer stories
+Product Recommender
 Events
 Contact sales
 Why Twilio

@@ -200,9 +200,29 @@ Admin .NET
 Admin Dart (experimental)
 0.5.0
 Firebase CLI
-15.37.0
+15.38.1
 Firebase Studio
 See notes
+December 03, 2026
+Firebase CLI (v15.38.1)
+The latest
+Firebase CLI (v15.38.1) is now
+available. This version fixes missing standalone binary assets from the
+v15.38.0 release.
+To use the Firebase CLI in your development environment,
+set up or update the CLI .
+December 02, 2026
+Firebase CLI (v15.38.0)
+The latest
+Firebase CLI (v15.38.0) is now
+available. This version adds Python 3.15 runtime support for
+Cloud Functions , adds Unity and Crashlytics auto-detection to the
+Firebase MCP server, updates the Firebase SQL Connect local
+toolkit to v3.4.29 and the Docker image to Node.js 24 and OpenJDK 25, and
+fixes proxy, Cloud Firestore multi-database deploy, and firebase-debug.log
+secret logging issues.
+To use the Firebase CLI in your development environment,
+set up or update the CLI .
 November 19, 2026
 SDK Releases
 The Firebase SDK for Unity
@@ -7617,7 +7637,7 @@ May 24, 2016
 May 18, 2016
 Send feedback
 Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License , and code samples are licensed under the Apache 2.0 License . For details, see the Google Developers Site Policies . Java is a registered trademark of Oracle and/or its affiliates.
-Last updated 2026-12-02 UTC.
+Last updated 2026-12-03 UTC.
 Learn
 Developer guides
 SDK & API reference

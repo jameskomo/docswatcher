@@ -17,7 +17,7 @@ HubSpot Developer Changelog
 ›
 HubSpot v4 APIs Going UnSupported in March 2027
 Announced: May 21, 2026
-Live: Mar 1, 2027
+Live: Mar 30, 2027
 In March 2027, HubSpot v4 APIs will move to an unsupported state. After that date, v4 APIs will no longer receive updates, bug fixes, or stability guarantees from HubSpot.
 What’s changing?
 As part of HubSpot’s transition to date-based versioning (announced in March of 2026) the legacy semantic API version v4 is moving out of support. The legacy semantic API version v4 is being phased out in favor of the current date-based versions.
@@ -42,7 +42,7 @@ A Developer’s Guide to HubSpot’s Date-Based API Versioning
 HubSpot Date-based API Versioning Migration Playbook
 Introducing Date-Based API Versioning
 Questions or comments? If you need help understanding HubSpot’s date-based versioning model or planning your migration, review the resources above and follow future updates in the HubSpot Developer Changelog or join the community forum for a peer-to-peer discussion .
-Last updated on: Oct 15, 2026, 1:48 PM EDT
+Last updated on: Dec 3, 2026, 1:49 PM EST
 svg]:rotate-180 text-left font-semibold text-white hover:text-[var(--cl-color-primary)] no-underline hover:no-underline mobile-footer-first-trigger pt-0" data-radix-collection-item="">For Developers
 svg]:rotate-180 text-left font-semibold text-white hover:text-[var(--cl-color-primary)] no-underline hover:no-underline" data-radix-collection-item="">Company
 For Developers

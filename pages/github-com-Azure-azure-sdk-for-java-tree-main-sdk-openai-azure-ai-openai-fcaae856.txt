@@ -31,7 +31,7 @@ Changelog Your source for the latest features, improvements, and fixes across Gi
 Businesses
 By Stage
 Enterprises
-Team
+Small and medium teams
 Startups
 Nonprofits
 By Industry
@@ -81,8 +81,8 @@ Azure
 azure-sdk-for-java
 Repository navigation
 Code
-Issues 330 ( 330 )
-Pull requests 206 ( 206 )
+Issues 333 ( 333 )
+Pull requests 210 ( 210 )
 Actions
 Projects
 Wiki

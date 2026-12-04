@@ -30,6 +30,18 @@ Integrations (2)
 Upcoming (4)
 Latest Posts
 Announced Upcoming ( 4 )
+Deleting sunset CRM object properties from the API
+Announced: Dec 3, 2026
+HubSpot is deleting CRM object properties that were previously sunset, deprecated, or never launched. Until now, these properties stayed available in the API. After deletion, they no longer appear in API responses, and requests that reference ...
+Read More
+Update for Legacy CTA Editor Sunset
+Live: Nov 30, 2025
+Update (September 2025): Please note that the previously announced sunset timeline for the Legacy CTA editor has been
+Read More
+Update: Legacy CTA Sunset
+Live: Nov 30, 2025
+Attention: We've recently revised our timeline on March 25th, 2025. For the most current details regarding this change,
+Read More
 November 2026 Rollup
 Announced: Nov 30, 2026
 November's developer and builder updates include property comparisons in segment and workflow filters, fixes to the Payment Links API, updated guidance for storing OAuth access tokens, and every delay type in Agent Hub workflows, plus six public ...
@@ -56,18 +68,6 @@ This changelog rounds up the developer and builder updates in HubSpot's Fall Spo
 Read More
 August 2026 Rollup
 Live: Jul 31, 2026
-Read More
-Legacy Private App Creation Being Disabled
-Announced: Aug 27, 2026
-HubSpot is permanently removing the ability to create new legacy, non-Project based, private apps through the account UI. Users needing similar functionality should use Service Keys, available via Developer Platform Projects version 2026.09 ...
-Read More
-Pipelines API V1 Sunset: December 4, 2026
-Announced: Aug 14, 2026
-HubSpot will sunset the Pipelines API V1 on December 4, 2026. After this date, the API will no longer be supported. If your integration relies on V1 endpoints, you'll need to migrate to the 2026-03 or ...
-Read More
-Node 18.x and 20.x Runtimes Deprecated for Chatflow Custom Code Snippets
-Announced: Aug 12, 2026
-Node 18.x and 20.x are being deprecated as supported runtimes for Chatflows custom code snippets. If you have bot code ...
 Read More
 1 2 3 4 5
 Next page

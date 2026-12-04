@@ -47,9 +47,18 @@ Deprecation
 Improvement
 Security
 What's new
-all (94)
+all (96)
 type
 tag
+December 2026
+December 3, 2026
+Vibe Work
+Vibe Slides: generate, refine and deliver PowerPoint decks in Vibe Work
+Learn more
+December 3, 2026
+Studio
+Workflows SDK v4
+Learn more
 October 2026
 October 30, 2026
 Studio
