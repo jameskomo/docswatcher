@@ -122,6 +122,69 @@ Places
 Routes
 Environment
 Analytics
+Product quick references
+Overview
+Maps
+Aerial View API
+Elevation API
+Google Earth
+Map Management API
+Map Tiles API
+Maps 3D SDK for Android
+Maps 3D SDK for iOS
+Maps Embed API
+Maps JavaScript API
+Maps SDK for Android
+Maps SDK for iOS
+Maps Static API
+Maps URLs
+Street View Static API
+Routes
+Consumer SDK for Android
+Consumer SDK for iOS
+Directions API
+Distance Matrix API
+Driver SDK for Android
+Driver SDK for iOS
+Fleet Engine Service
+Google Navigation for Flutter and React Native
+JavaScript Consumer SDK
+Location Selection API
+Navigation Connect API
+Navigation SDK for Android
+Navigation SDK for iOS
+Roads API
+Route Optimization API
+Routes API
+Routes Preferred API
+Places
+Address Validation API
+Geocoding API
+Geolocation API
+Isochrones API
+Places API (Legacy)
+Places API (New)
+Places SDK for Android
+Places SDK for iOS
+Time Zone API
+Environment
+Air Quality API
+Pollen API
+Solar API
+Weather API
+Datasets
+Custom Satellite Embeddings
+Maps Datasets API
+Places Aggregate API
+Places Insights
+Population Dynamics Insights
+Roads Management Insights
+Street View Insights
+Resources for AI
+Agentic UI toolkit (Android)
+Agentic UI toolkit (iOS)
+Agentic UI toolkit (JavaScript)
+Maps Experience agent tools
 FAQ
 Support and resources
 Customer Care

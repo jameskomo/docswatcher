@@ -81,8 +81,8 @@ Azure
 azure-sdk-for-java
 Repository navigation
 Code
-Issues 333 ( 333 )
-Pull requests 210 ( 210 )
+Issues 339 ( 339 )
+Pull requests 211 ( 211 )
 Actions
 Projects
 Wiki

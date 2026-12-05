@@ -6,6 +6,7 @@ MANAGE APPS
 Slack developer changelog
 🏷️ View all tags
 2026
+Manage bookmark folders with the bookmarks API
 App update notifications for Slack Marketplace apps
 Developer sandboxes now support frontline members
 PR tabs and new view types in code channels

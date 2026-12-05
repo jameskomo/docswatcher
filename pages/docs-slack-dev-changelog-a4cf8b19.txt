@@ -6,6 +6,7 @@ MANAGE APPS
 Slack developer changelog
 🏷️ View all tags
 2026
+Manage bookmark folders with the bookmarks API
 App update notifications for Slack Marketplace apps
 Developer sandboxes now support frontline members
 PR tabs and new view types in code channels
@@ -270,6 +271,16 @@ Subscribe to the changelog!
 Get real-time notifications about new features, improvements, and bug fixes directly in your preferred feed reader.
 RSS (opens in new tab)
 Atom (opens in new tab)
+Manage bookmark folders with the bookmarks API
+December 4, 2026
+Apps can now manage bookmark folders in channels, not just links:
+bookmarks.add with type set to local_folder creates a folder and adds a tab for it to the channel. To add a link to the folder, pass the folder's ID as parent_id .
+bookmarks.edit renames a folder.
+bookmarks.remove removes a folder, along with the links in it and its tab.
+bookmarks.list includes folders when you set include_folders to true , and each bookmark includes a parent_id .
+There's no new scope. Apps with bookmarks:write can manage folders, and apps with bookmarks:read can list them. Each folder takes one of the channel's 15 tabs, and the channel's tab permissions apply to your app.
+Tags:
+New feature
 App update notifications for Slack Marketplace apps
 December 1, 2026
 When you publish a Slack Marketplace app release that asks for more permissions, you can now notify the admins who already approved your app. Slack creates an app request for the added permissions on each workspace that approved your app, and once an admin approves the update, Slack asks someone there to reinstall your app.

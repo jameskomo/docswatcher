@@ -86,7 +86,7 @@ YouTube Data API errors
 Overview
 Global domain errors
 Live stream configuration issues
-Beta testing program
+Live streaming beta testing program
 REST Resources
 activities
 Overview

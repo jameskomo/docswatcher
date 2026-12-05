@@ -204,6 +204,68 @@ Firebase CLI
 Firebase Studio
 See notes
 December 03, 2026
+Cloud Functions
+Version 0.7.0 of the Cloud Functions Python SDK ( firebase-functions )
+adds 2nd gen Firebase Authentication triggers and contains breaking changes .
+Review these release notes carefully before upgrading.
+Breaking changes
+options.set_global_options() no longer sets cpu by default.
+Previously, calling it without cpu set cpu="gcf_gen1" .
+Impact: Functions now get the 2nd gen default of 1 vCPU and up to 80
+concurrent requests per instance, instead of a fractional CPU
+handling one request at a time. This changes cost and concurrency
+behavior .
+Action Required: Make sure your code is safe to run concurrently, or
+pass cpu="gcf_gen1" to set_global_options() to keep the previous
+behavior. See
+Override CPU defaults .
+Auth blocking function
+timestamps are now timezone-aware UTC datetime objects. This applies to
+AuthBlockingEvent.timestamp and to metadata.creation_time ,
+metadata.last_sign_in_time , and tokens_valid_after_time on the user
+record.
+Impact: Comparing these values with naive datetime objects raises a
+TypeError .
+Action Required: Compare against timezone-aware values, for example
+datetime.now(timezone.utc) .
+AuthUserMetadata.creation_time is now optional
+( datetime | None , defaulting to None ) because deletion events may omit
+creation metadata.
+Impact: Existing blocking function code using strict type checking
+( mypy or pyright ) may fail type checks when accessing
+event.data.metadata.creation_time without a None check.
+Action Required: Check that event.data.metadata.creation_time is not
+None before reading or comparing it. See
+Auth blocking triggers .
+AuthBlockingEvent now includes two new required fields:
+auth_type and resource . The project ID in resource comes from
+GCLOUD_PROJECT (automatically set by the Firebase CLI on deploy and in
+the emulator).
+Impact: Code that constructs AuthBlockingEvent directly (for example,
+in handler unit tests) fails if auth_type or resource is omitted.
+Action Required: Pass auth_type and resource anywhere you construct
+AuthBlockingEvent directly. See
+Auth blocking triggers .
+pubsub_fn.Message.data can now be None for messages that
+have attributes but no body, and Message.json returns None for them.
+Impact: Code that assumes data is always a string can fail.
+Action Required: Check for None before reading data or json .
+See Pub/Sub triggers .
+Added 2nd gen Authentication triggers on_user_created and
+on_user_deleted in firebase_functions.identity_fn . You can scope them
+to a specific Identity Platform tenant with tenant_id , or to the
+default project only with identity_fn.IS_NOT_TENANT . To learn more, see
+Firebase Authentication triggers .
+Added support for Python 3.14.
+Added support for Python 3.15.
+Python 3.10 is deprecated, but remains deployable until
+April 2027. To update your function's runtime to a supported Python version,
+see Set Python version .
+Fixed https_fn.on_request failing when CorsOptions sets only
+one of cors_origins or cors_methods . Unset fields now use the
+flask-cors defaults.
+Callable functions no longer log request field values when the
+request body is malformed.
 Firebase CLI (v15.38.1)
 The latest
 Firebase CLI (v15.38.1) is now
@@ -7637,7 +7699,7 @@ May 24, 2016
 May 18, 2016
 Send feedback
 Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License , and code samples are licensed under the Apache 2.0 License . For details, see the Google Developers Site Policies . Java is a registered trademark of Oracle and/or its affiliates.
-Last updated 2026-12-03 UTC.
+Last updated 2026-12-04 UTC.
 Learn
 Developer guides
 SDK & API reference

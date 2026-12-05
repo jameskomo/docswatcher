@@ -489,6 +489,33 @@ WhatsApp Business API
 Clear all filters
 See results
 Clear all filters
+Dec 04, 2026
+Programmable Messaging API
+WhatsApp Business API
+Media is now available on WhatsApp Direct Send
+WhatsApp Utility Direct Send now supports media on Twilio! Send images, PDFs, and videos in transactional alerts without waiting for template approvals.
+To learn more about sending WhatsApp messages without requiring preapproval see Direct Send documentation here .
+Learn more
+Dec 04, 2026
+Studio
+Conversation Relay
+Conversation Orchestrator
+Studio's ConversationRelay widget now supports Application Reconnect and Conversation Orchestrator
+The Run ConversationRelay widget in Studio now supports Application Reconnect, Conversation Orchestrator, and Echo Prompt Filtering.
+Learn more
+Dec 03, 2026
+Beta
+Flex
+Conversation Memory
+Surface Customer Profile Traits from Twilio Conversation Memory directly in Twilio Flex
+We’re excited to announce that Profiles in Flex enabled by Conversation Memory is now available in public beta. Flex customers can bring the customer profile traits they keep in Twilio Conversation Memory into Flex for voice and messaging tasks.
+This release includes:
+Profile traits in Flex SDK and Flex UI. Flex UI 2.19.0 and later displays the traits of the profile attached to the task. Customers who build their own agent experience can read the same profile with the Flex SDK GetMemoryProfile action in Flex SDK 4.3.0
+Profile lookup in Studio. Add Studio’s Resolve Profile widget before Send to Flex. When Studio finds exactly one profile, Flex fetches that profile’s traits for the task.
+Channel support. Voice, SMS, WhatsApp, email, and Webchat.
+Flexible data sources. Load profiles by CSV upload, the Profile API, CRM, data warehouse or a one-way sync of traits from Segment CDP. A Conversation Memory store is required although Conversation Orchestrator is optional.
+To learn more about setup, please see the setup guide .
+Learn more
 Dec 03, 2026
 GA
 Voice API
@@ -536,33 +563,6 @@ Conversation Relay
 Voice API
 Conversation Relay now supports speech-to-text and text-to-speech provider failover
 You can now add backup speech-to-text (STT) and text-to-speech (TTS) providers to Conversation Relay. If a provider fails, the call switches to its backup and stays connected.
-Learn more
-Nov 18, 2026
-Programmable Messaging API
-WhatsApp Business API
-GA
-Messaging
-WhatsApp Sender Display Name Updates in Console and API
-You can now update the display name of your WhatsApp sender in the Twilio Console, for the first time, and through the WhatsApp Senders API. You no longer need to contact Twilio Support.
-In the Console, go to the Business profile information tab for your WhatsApp sender and edit the name. Twilio submits it to Meta for review and registers it automatically once approved. Allow at least 30 minutes to see the result. This applies to changing the display name of an existing sender. To create a display name for a new sender, use the existing onboarding process.
-You can track progress in the Console. If the name is rejected or registration fails, the Console shows the error so you can fix it and resubmit. To learn more, see Update a WhatsApp sender display name .
-Learn more
-Nov 18, 2026
-Twilio Notify end of life moves to October 31, 2027
-Twilio Notify’s end-of-life date has moved from January 31, 2027 to October 31, 2027.
-After October 31, 2027, requests to the Notify API will stop working, and push notifications and SMS sent through Notify won’t reach your users.
-For customers using SMS, we recommend moving to the Bulk Messaging API .
-For push notifications, the replacement is the new Push Notifications API, now in private beta, and customers can request access to the Push Notifications API .
-Need a hand?
-These resources have more information:
-How to transition off Notify
-Push Notifications API Private Beta Access
-Learn more
-Nov 18, 2026
-GA
-Elastic SIP trunking
-STIR/SHAKEN attestation level now available in real time for outbound Elastic SIP Trunking calls
-Twilio includes the STIR/SHAKEN attestation level assigned to Elastic SIP Trunking outbound calls in the SIP responses sent back to your SIP infrastructure. The attestation level appears in the X-Twilio-VerStat header on 18x and 2xx responses, and on final 4xx, 5xx and 6xx responses.
 Learn more
 Loading
 Error: Unable to load changelog
