@@ -72,6 +72,9 @@ Latest 2026-10
 Release candidate 2027-01
 December 2026
 Surface
+12.05
+Transfer custom apps to merchant organizations
+Dev Dashboard
 12.04
 First sign-in form redirect and return_to parameter for customer accounts
 Customer Accounts
@@ -378,9 +381,6 @@ Hydrogen
 10.08
 New owner_type field for metafield declarations in Checkout and Customer Account UI extensions, required in 2027-01
 Action required Checkout UI
-10.08
-Shopify Flow: Flow Trigger Lifecycle Callback extensions now support relative url paths
-Tools
 Load more
 Updates
 Developer changelog

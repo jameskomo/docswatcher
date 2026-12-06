@@ -175,12 +175,12 @@ April 14, 2024
 PubSub deprecation feedback: ckohen
 API
 6
-366
+367
 April 14, 2024
 Deprecation of WebSub-based Webhooks
 Announcements
 0
-2451
+2452
 June 16, 2021
 EventSub vs PubSub for subscription events
 API
@@ -190,7 +190,7 @@ January 6, 2021
 Subscriptions Beta Changes
 API
 119
-20853
+20854
 July 9, 2017
 Home
 Categories
