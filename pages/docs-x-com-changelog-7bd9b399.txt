@@ -34,7 +34,7 @@ Send-side CTA buttons ( ctas ) in Chat XDK ( v0.7.13 )
 All Chat XDK bindings (Rust, Python, JavaScript/WASM, Go, .NET, JVM, Ruby, and the C ABI) now support sending web-URL call-to-action buttons ( ctas ) on regular encrypted messages and replies via encrypt_message and encrypt_reply :
 Typed CallToAction buttons: Pass ctas as a list of { label, url } objects matching decrypted content.ctas (and typing TextContent.CTAs in Go and MessageContent.ctas in TypeScript), so received CTAs can be round-tripped unchanged.
 Input validation: Entries with missing, empty, or whitespace-only label or url fail with InvalidInput ; omitting ctas or passing an empty list omits the field on the wire.
-See Chat XDK and Migrate from Legacy DMs .
+See Chat XDK: Sending and receiving and Migrate from Legacy DMs .
 Dec 4, 2026
 X API v2
 Strict x-api-minor-version validation and supported-version hints

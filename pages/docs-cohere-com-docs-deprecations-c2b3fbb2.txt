@@ -235,7 +235,6 @@ Text Watermarking
 Model Vault with North
 An Overview of Cohere's Models
 Cohere Transcribe
-Cohere Transcribe Arabic
 Aya
 Aya Vision
 Aya Expanse

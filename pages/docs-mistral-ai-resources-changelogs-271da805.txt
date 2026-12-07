@@ -43,11 +43,11 @@ Mistral Events
 Resources
 Release notes
 The latest updates, improvements, and fixes from Mistral AI.
-Deprecation
+What's new
 Improvement
 Security
-What's new
-all (96)
+Deprecation
+all (109)
 type
 tag
 December 2026
@@ -59,10 +59,63 @@ December 3, 2026
 Studio
 Workflows SDK v4
 Learn more
+November 2026
+November 17, 2026
+Vibe Work Vibe Code
+Vibe Desktop: Work and Code in one app
+Learn more
+November 5, 2026
+Studio
+Build datasets from production telemetry
+Learn more
+November 5, 2026
+Studio
+HTTP API connectors: connect any web API
+Learn more
+November 5, 2026
+Studio API
+Managed Agents: write an agent once, run it anywhere
+Learn more
+November 5, 2026
+Studio
+Managed datasets for evaluations
+Learn more
+November 5, 2026
+Studio
+Mistral Apps CLI: scaffold, develop, and deploy Studio apps
+Learn more
+November 5, 2026
+Studio
+Offline evaluations with the Evaluation SDK
+Learn more
+November 5, 2026
+Studio
+Online evaluations: catch regressions on live traffic
+Learn more
+November 5, 2026
+Studio
+Studio apps in Vibe Code Web
+Learn more
+November 5, 2026
+Studio
+Tracing for managed agents
+Learn more
+November 5, 2026
+Studio
+Webhooks and triggers: react to events in your tools
+Learn more
+November 5, 2026
+Studio
+Workflow builder: describe your automation in natural language
+Learn more
 October 2026
 October 30, 2026
 Studio
 Managed search index: a managed vector index for agents and workflows
+Learn more
+October 29, 2026
+API Models
+Mistral Large 4 reasoning effort now supports low, medium, and high only
 Learn more
 October 22, 2026
 Models
@@ -494,6 +547,7 @@ Legal
 Terms of service
 Privacy policy
 Legal notice
+Privacy Choices
 Brand
 Community
 Discord
