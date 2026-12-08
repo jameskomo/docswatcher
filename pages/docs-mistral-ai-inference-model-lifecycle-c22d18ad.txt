@@ -58,8 +58,10 @@ All models
 Clipstral
 Codestral
 Codestral 24.05
+Codestral 25.01
 Codestral Embed
 Codestral Mamba 7B
+Crashstral
 DeepSeek V4.1 Flash 1017
 Devstral 2
 Devstral Medium 1.0

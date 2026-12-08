@@ -6,6 +6,7 @@ Documentation
 Get Started
 Get Started with Google Maps Platform
 Capabilities Explorer
+Product quick references
 Pricing & Billing
 Security & Compliance
 Reporting & Monitoring
@@ -221,6 +222,7 @@ WordPress users
 Get Started
 Get Started with Google Maps Platform
 Capabilities Explorer
+Product quick references
 Pricing & Billing
 Security & Compliance
 Reporting & Monitoring

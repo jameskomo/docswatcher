@@ -6,6 +6,7 @@ Documentation
 Get Started
 Get Started with Google Maps Platform
 Capabilities Explorer
+Product quick references
 Pricing & Billing
 Security & Compliance
 Reporting & Monitoring
@@ -153,6 +154,7 @@ Terms of service
 Get Started
 Get Started with Google Maps Platform
 Capabilities Explorer
+Product quick references
 Pricing & Billing
 Security & Compliance
 Reporting & Monitoring

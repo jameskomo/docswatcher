@@ -286,6 +286,50 @@ secret logging issues.
 To use the Firebase CLI in your development environment,
 set up or update the CLI .
 November 19, 2026
+Firebase AI Logic
+Firebase AI Logic supports the latest stable
+Gemini Live API model gemini-3.8-live for
+real-time bidirectional audio and video streaming
+via either the Gemini Developer API (free tier) or the
+Agent Platform Gemini API (formerly Vertex AI) .
+Voice activity signals : Added support for receiving server-detected
+voice activity signals
+( VoiceActivity ) when automatic VAD is enabled.
+Locations ( Agent Platform Gemini API (formerly Vertex AI) ) : gemini-3.8-live is not
+available in the global location. Explicitly set a
+supported location during
+initialization ( us , eu , us-central1 , or asia-south1 ).
+If you're migrating from Gemini Live API 2.5 models, note the following
+required updates and behavioral changes for gemini-3.8-live :
+Update your SDK first : When automatic VAD is enabled,
+gemini-3.8-live emits server-side voiceActivity messages during
+spoken turns. Older versions of the Firebase AI Logic SDKs
+don't recognize this message type and may fail or terminate active Live
+sessions. Update to at least the following SDK versions before switching
+to gemini-3.8-live :
+Apple : v13.2.0+
+Android : firebase-ai v18.2.0+ ( Firebase BoM v35.2.0+)
+Flutter : firebase_ai v5.2.0+
+Unity : v14.2.0+
+Verify your configured location ( Agent Platform Gemini API (formerly Vertex AI) ) :
+gemini-3.8-live is currently available in us , eu , us-central1 ,
+and asia-south1 . If your app previously targeted a different region
+for Live API 2.5 models, update your location before switching.
+Informative function responses : Return structured, informative
+function responses (for example, explicit status and explanation fields
+rather than empty {} or null ) and include retry guidance in your
+system instructions to prevent redundant back-to-back tool calls when a
+query returns no results.
+Shutdown dates for Live API 2.5 models :
+gemini-live-2.5-flash-native-audio ( Agent Platform Gemini API (formerly Vertex AI) )
+shuts down on December 13, 2026 .
+gemini-live-2.5-flash-preview-native-audio-09-2025
+( Agent Platform Gemini API (formerly Vertex AI) ) shut down on August 26, 2026 .
+gemini-2.5-flash-native-audio-preview-12-2025
+( Gemini Developer API ) shuts down on March 31, 2027 .
+See the
+list of older models
+for full lifecycle details.
 SDK Releases
 The Firebase SDK for Unity
 (v14.2.0) is now available. This
@@ -1278,8 +1322,7 @@ Firebase AI Logic
 Firebase AI Logic now supports
 configuring voice activity detection (VAD)
 when using the Gemini Live API . You can customize VAD sensitivity for
-detecting the start and end of speech, handling interruptions, and
-controlling turn context coverage.
+detecting the start and end of speech and configure interruption handling.
 You can also
 disable automatic voice activity detection (VAD)
 to take complete manual control over conversational turns (such as for a
@@ -7699,7 +7742,7 @@ May 24, 2016
 May 18, 2016
 Send feedback
 Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License , and code samples are licensed under the Apache 2.0 License . For details, see the Google Developers Site Policies . Java is a registered trademark of Oracle and/or its affiliates.
-Last updated 2026-12-07 UTC.
+Last updated 2026-12-08 UTC.
 Learn
 Developer guides
 SDK & API reference

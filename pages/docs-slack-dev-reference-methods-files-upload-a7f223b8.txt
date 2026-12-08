@@ -55,6 +55,7 @@ search
 slackbot
 stars
 team
+todos
 tooling
 usergroups
 users

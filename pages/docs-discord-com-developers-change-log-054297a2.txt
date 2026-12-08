@@ -28,6 +28,13 @@ Change Log
 Copy page Copy page
 Discover the latest updates, new features, and bug fixes on the Discord Developer Platform. To join in on the conversation, join the Discord Developers Server .
 Copy page Copy page
+December 4, 2026
+HTTP API
+AVIF Image Output on the CDN
+Images on the CDN, like avatars, icons, banners, and emoji, can now be requested as AVIF by using the .avif file extension, the same way as WebP. Animated images can be requested as animated AVIF by adding the ?animated=true querystring parameter.
+Developer Resources
+Image Formats
+CDN Endpoints
 November 30, 2026
 HTTP API Gateway
 Message Actor Field for Bot Join Messages

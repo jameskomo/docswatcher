@@ -122,6 +122,7 @@ Release Notes
 Changelog
 Mailchimp Marketing API
 Mailchimp Transactional
+Mailchimp MCP
 Tools
 Release Notes
 Blog

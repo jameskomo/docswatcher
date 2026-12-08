@@ -385,7 +385,7 @@ Image Formatting
 Image Base URL
 https://cdn.discordapp.com/
 Discord uses ids and hashes to render images in the client. These hashes can be retrieved through various API requests, like Get User . Below are the formats, size limitations, and CDN endpoints for images in Discord. The returned format can be changed by changing the extension name at the end of the URL. The returned size can be changed by appending a querystring of ?size=desired_size to the URL. Image size can be any power of two between 16 and 4096.
-Animated images uploaded as WebP or AVIF do not convert cleanly to GIF. Apps should request animated images as WebP for maximum compatibility, as this works regardless of the original upload format.
+Animated images uploaded as WebP or AVIF do not convert cleanly to GIF. Apps should request animated images as WebP or AVIF for maximum compatibility, as these work regardless of the original upload format.
 Image Formats
 Name
 Extension
@@ -395,6 +395,8 @@ PNG
 .png
 WebP
 .webp
+AVIF
+.avif
 GIF
 .gif
 Lottie
@@ -405,75 +407,75 @@ Path
 Supports
 Custom Emoji
 emojis/ emoji_id .png *****
-PNG, JPEG, WebP, GIF
+PNG, JPEG, WebP, AVIF, GIF
 Guild Icon
 icons/ guild_id / guild_icon .png *
-PNG, JPEG, WebP, GIF
+PNG, JPEG, WebP, AVIF, GIF
 Guild Splash
 splashes/ guild_id / guild_splash .png
-PNG, JPEG, WebP
+PNG, JPEG, WebP, AVIF
 Guild Discovery Splash
 discovery-splashes/ guild_id / guild_discovery_splash .png
-PNG, JPEG, WebP
+PNG, JPEG, WebP, AVIF
 Guild Banner
 banners/ guild_id / guild_banner .png *
-PNG, JPEG, WebP, GIF
+PNG, JPEG, WebP, AVIF, GIF
 User Banner
 banners/ user_id / user_banner .png *
-PNG, JPEG, WebP, GIF
+PNG, JPEG, WebP, AVIF, GIF
 Default User Avatar
 embed/avatars/ index .png ** ***
 PNG
 User Avatar
 avatars/ user_id / user_avatar .png *
-PNG, JPEG, WebP, GIF
+PNG, JPEG, WebP, AVIF, GIF
 Guild Member Avatar
 guilds/ guild_id /users/ user_id /avatars/ member_avatar .png *
-PNG, JPEG, WebP, GIF
+PNG, JPEG, WebP, AVIF, GIF
 Avatar Decoration
 avatar-decoration-presets/ avatar_decoration_data_asset .png
 PNG
 Application Icon
 app-icons/ application_id / icon .png
-PNG, JPEG, WebP
+PNG, JPEG, WebP, AVIF
 Application Cover
 app-icons/ application_id / cover_image .png
-PNG, JPEG, WebP
+PNG, JPEG, WebP, AVIF
 Application Asset
 app-assets/ application_id / asset_id .png
-PNG, JPEG, WebP
+PNG, JPEG, WebP, AVIF
 Achievement Icon
 app-assets/ application_id /achievements/ achievement_id /icons/ icon_hash .png
-PNG, JPEG, WebP
+PNG, JPEG, WebP, AVIF
 Store Page Asset
 app-assets/ application_id /store/asset_id
-PNG, JPEG, WebP
+PNG, JPEG, WebP, AVIF
 Sticker Pack Banner
 app-assets/710982414301790216/store/ sticker_pack_banner_asset_id .png
-PNG, JPEG, WebP
+PNG, JPEG, WebP, AVIF
 Team Icon
 team-icons/ team_id / team_icon .png
-PNG, JPEG, WebP
+PNG, JPEG, WebP, AVIF
 Sticker
 stickers/ sticker_id .png *** ****
 PNG, Lottie, GIF
 Role Icon
 role-icons/ role_id / role_icon .png
-PNG, JPEG, WebP
+PNG, JPEG, WebP, AVIF
 Guild Scheduled Event Cover
 guild-events/ scheduled_event_id / scheduled_event_cover_image .png
-PNG, JPEG, WebP
+PNG, JPEG, WebP, AVIF
 Guild Member Banner
 guilds/ guild_id /users/ user_id /banners/ member_banner .png *
-PNG, JPEG, WebP, GIF
+PNG, JPEG, WebP, AVIF, GIF
 Guild Tag Badge
 guild-tag-badges/ guild_id / badge_hash .png
-PNG, JPEG, WebP
-* In the case of endpoints that support GIFs, the hash will begin with a_ if it is available in an animated format (example: a_1269e74af4df7417b13759eae50c83dc ). These images can be retrieved as animated WebP using the .webp file extension and ?animated=true querystring parameter.
+PNG, JPEG, WebP, AVIF
+* In the case of endpoints that support GIFs, the hash will begin with a_ if it is available in an animated format (example: a_1269e74af4df7417b13759eae50c83dc ). These images can be retrieved as animated WebP or AVIF using the .webp or .avif file extension and ?animated=true querystring parameter.
 ** In the case of the Default User Avatar endpoint, the value for index depends on whether the user is migrated to the new username system . For users on the new username system, index will be (user_id >> 22) % 6 . For users on the legacy username system, index will be discriminator % 5 .
 *** In the case of the Default User Avatar and Sticker endpoints, the size of images returned is constant with the “size” querystring parameter being ignored.
 **** In the case of the Sticker endpoint, the sticker will be available as PNG if its format_type is PNG or APNG , GIF if its format_type is GIF , and as Lottie if its format_type is LOTTIE .
-***** For Custom Emoji, we highly recommend requesting emojis as WebP for maximum performance and compatibility. Emojis can be uploaded as JPEG, PNG, GIF, WebP, and AVIF formats. Animated WebP and AVIF emojis should be requested as WebP, since they don’t convert cleanly to GIF. The Discord client uses WebP for all emojis displayed in-app. See the Emoji Resource page for more details.
+***** For Custom Emoji, we highly recommend requesting emojis as WebP for maximum performance and compatibility. Emojis can be uploaded as JPEG, PNG, GIF, WebP, and AVIF formats. Animated WebP and AVIF emojis should be requested as WebP or AVIF, since they don’t convert cleanly to GIF. The Discord client uses WebP for all emojis displayed in-app. See the Emoji Resource page for more details.
 Sticker GIFs do not use the CDN base URL, and can be accessed at https://media.discordapp.net/stickers/<sticker_id>.gif .
 Image Data
 Image data is a Data URI scheme that supports JPG, GIF, and PNG formats. An example Data URI format is:

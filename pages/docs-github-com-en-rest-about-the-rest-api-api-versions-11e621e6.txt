@@ -252,6 +252,7 @@ In this article
 API Versions
 Learn how to specify which REST API version to use whenever you make a request to the REST API.
 Copy markdown
+Copy markdown Use with any LLM View as Markdown (opens in new tab) Open page in another tab Ask Copilot (opens in new tab) Open directly in Copilot Chat
 In this article
 About API versioning
 Specifying an API version

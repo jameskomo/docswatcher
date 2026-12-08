@@ -29,7 +29,7 @@ CRM Object Properties API (1)
 Integrations (2)
 Upcoming (4)
 Latest Posts
-Announced Upcoming ( 4 )
+Announced Upcoming ( 5 )
 Deleting sunset CRM object properties from the API
 Announced: Dec 3, 2026
 HubSpot is deleting CRM object properties that were previously sunset, deprecated, or never launched. Until now, these properties stayed available in the API. After deletion, they no longer appear in API responses, and requests that reference ...
