@@ -6,6 +6,7 @@ MANAGE APPS
 Slack developer changelog
 🏷️ View all tags
 2026
+Introducing Slackbot feedback and traces API methods
 Release: Slack CLI v4.15.0
 Manage a user's to-dos with the new to-dos API methods
 Manage bookmark folders with the bookmarks API

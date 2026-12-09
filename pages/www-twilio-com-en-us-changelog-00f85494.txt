@@ -489,6 +489,24 @@ WhatsApp Business API
 Clear all filters
 See results
 Clear all filters
+Dec 09, 2026
+Beta
+New Connectors and Webhook Security Enhancements in Twilio Data Destinations
+Learn more
+Dec 08, 2026
+Programmable Messaging API
+Messaging
+Rich Communication Services
+RCS View Location, Share Location, and Request Location suggestions are now available in Content Templates
+Twilio now supports new interactive action buttons for RCS: View Location , Request Location , and Calendar Event. These new actions make it easier to share store pins, collect user coordinates for deliveries, and let customers save appointments straight to their device calendars in a single tap. For setup details and payload specifications, see the our documentation .
+Learn more
+Dec 08, 2026
+Programmable Messaging API
+Messaging
+WhatsApp Business API
+Boletos, Payment Links, and Pix features are now fully supported on WhatsApp
+Twilio now supports expanded payment capabilities for WhatsApp, adding Boletos and Payment Links to twilio/pay alongside new Pix , Payment Link , and Boleto interactive actions in whatsapp/card. These updates give businesses flexible ways to request payments, share checkout links, and let customers complete transactions seamlessly within a WhatsApp conversation. For setup details and payload specifications, see the Twilio Pay and WhatsApp Card documentation.
+Learn more
 Dec 04, 2026
 Programmable Messaging API
 WhatsApp Business API
@@ -540,29 +558,6 @@ Europe, Middle East, and Africa
 Data Residency for RCS Text (EU) is now in Private Beta
 Private Beta participants can now send and receive RCS text messages with personal data processed and stored in the Twilio Ireland (IE1) region, keeping personal data in Europe.
 Access is limited. Contact your account representative or submit this form to request access.
-Learn more
-Nov 19, 2026
-Serverless
-EMEA
-Studio
-TaskRouter
-GA
-Data residency for TaskRouter, Studio, and Functions and Assets is now generally available in Ireland (IE1)
-TaskRouter, Studio, and Functions and Assets are now generally available (GA) in Twilio’s Ireland (IE1) Region, so you can build and run workflows, application logic, and contact center routing on a single platform, with EU data residency and control over where your data is processed.
-Learn more
-Nov 18, 2026
-GA
-Conversation Relay
-Voice API
-Turn Detection for Conversation Relay: New Tuning Controls
-Choose the balance between fast responses and accurate turn reports in your AI voice agent. Turn Detection for Conversation Relay now includes turnMinSilence, a new TwiML attribute that sets how long Conversation Relay waits for silence before it reports that a caller has finished speaking.
-Learn more
-Nov 18, 2026
-GA
-Conversation Relay
-Voice API
-Conversation Relay now supports speech-to-text and text-to-speech provider failover
-You can now add backup speech-to-text (STT) and text-to-speech (TTS) providers to Conversation Relay. If a provider fails, the call switches to its backup and stays connected.
 Learn more
 Loading
 Error: Unable to load changelog

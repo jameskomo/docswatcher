@@ -188,7 +188,7 @@ Unity
 C++
 14.2.0
 Admin Node.js
-14.5.1
+14.6.0
 Admin Java
 9.12.0
 Admin Python
@@ -203,6 +203,13 @@ Firebase CLI
 15.38.1
 Firebase Studio
 See notes
+December 08, 2026
+SDK Releases
+The Firebase Admin Node.js SDK
+(v14.6.0) is now available.
+This release adds test-token handling options to Firebase Phone Number Verification .
+To install this SDK, see
+Add the Firebase Admin SDK to your server .
 December 03, 2026
 Cloud Functions
 Version 0.7.0 of the Cloud Functions Python SDK ( firebase-functions )

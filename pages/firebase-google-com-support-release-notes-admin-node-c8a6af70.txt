@@ -165,6 +165,18 @@ Save and categorize content based on your preferences.
 To review release notes for the Firebase console and for other Firebase
 platforms and related SDKs, refer to the
 Firebase Release Notes .
+Version 14.6.0 - December 08, 2026
+Firebase Phone Number Verification
+Added the PhoneNumberVerificationTokenOptions interface and an
+optional options parameter to PhoneNumberVerification.verifyToken() . Set
+acceptTestTokens to true to accept test-mode tokens during development
+and testing.
+Added the testNumber property to
+PhoneNumberVerificationToken , which indicates whether the token was issued
+in test mode.
+verifyToken() now rejects test-mode tokens by default with the
+phone-number-verification/test-token-rejected error code
+( PhoneNumberVerificationErrorCode.TEST_TOKEN_REJECTED ).
 Version 14.5.1 - 11 November 2026
 Prevented prototype pollution in the internal deepExtend()
 utility when merging nested objects.

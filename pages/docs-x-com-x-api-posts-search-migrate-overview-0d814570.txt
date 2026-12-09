@@ -87,6 +87,8 @@ DEL
 Delete a Community Note
 POST
 Evaluate a Community Note
+GET
+Get Community Notes Quota
 Trends
 Trend Locations
 Personalized Trends

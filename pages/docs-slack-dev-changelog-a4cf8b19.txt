@@ -6,6 +6,7 @@ MANAGE APPS
 Slack developer changelog
 🏷️ View all tags
 2026
+Introducing Slackbot feedback and traces API methods
 Release: Slack CLI v4.15.0
 Manage a user's to-dos with the new to-dos API methods
 Manage bookmark folders with the bookmarks API
@@ -273,6 +274,16 @@ Subscribe to the changelog!
 Get real-time notifications about new features, improvements, and bug fixes directly in your preferred feed reader.
 RSS (opens in new tab)
 Atom (opens in new tab)
+Introducing Slackbot feedback and traces API methods
+December 9, 2026
+You can now pull Slackbot feedback and activity for your Enterprise organization with the Web API, and load it into your own analytics and observability tools.
+The slackbot.traces.list API method returns Slackbot traces as OTLP JSON, which you can send straight to an OpenTelemetry collector.
+The slackbot.feedback.list API method returns the ratings, reasons, and comments people gave Slackbot.
+Both methods require the new slackbot.metrics:read scope, an app installed on the entire org by an org owner, and an org admin to turn on API access in the Slackbot admin settings.
+To learn how admins turn on access, read Set up Slackbot feedback and traces APIs in the Slack Help Center.
+Tags:
+Announcement
+New Feature
 Release: Slack CLI v4.15.0
 December 7, 2026
 You can now join the Slack Developer Program from the CLI, create a project in the current directory, and more:
