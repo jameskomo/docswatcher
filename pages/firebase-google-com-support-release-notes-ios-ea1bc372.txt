@@ -165,6 +165,141 @@ Save and categorize content based on your preferences.
 To review release notes for the Firebase console and for other Firebase
 platforms and related SDKs, refer to the
 Firebase Release Notes .
+Version 13.3.0 - December 9, 2026
+Fixed a rare crash when several threads used the same
+FirebaseOptions ( FIROptions ) instance at the same time before its
+Analytics settings had been read, for example by comparing it with ==
+( isEqual: ). ( #17150 )
+Firebase AI Logic
+GeminiLanguageModel now sends image attachment labels to the
+model, so tools that take an ImageReference , such as Vision's
+BarcodeReaderTool and OCRTool , can refer to labeled images.
+( #16919 )
+Authentication
+In SwiftUI apps that call FirebaseApp.configure() in their App
+initializer, Auth.setAPNSToken(_:type:) , Auth.apnsToken , and
+Auth.canHandleNotification(_:) no longer crash, and phone number auth works
+when the app forwards the APNs token and notifications to Auth . Phone number
+auth that relies on App Delegate swizzling in these apps also needs a
+GoogleUtilities update (google/GoogleUtilities#261).
+( #10417 )
+Auth now logs a warning when a sign-in, link, or reauthentication
+request for an identity provider credential contains an empty ID token, access
+token, nonce, or other value, which the server can reject. With debug logging
+enabled, Auth also logs which of these values a failed request sent, without
+the values themselves.
+( #15571 )
+TOTPSecret ( FIRTOTPSecret ) now has the hashingAlgorithm ,
+codeLength , codeIntervalSeconds , and enrollmentCompletionDeadline
+properties that the Android and JavaScript SDKs provide. Apps can use them to
+show the settings for entering the secret into an authenticator app by hand,
+and a countdown to the enrollment deadline.
+( #17032 )
+Fixed MultiFactorInfo.enrollmentDate being the current time
+instead of the enrollment time when the server's timestamp has no fractional
+seconds, and being in the wrong year on devices set to a non-Gregorian
+calendar, such as Buddhist or Japanese.
+( #17039 )
+Fixed a data race that could crash an app when Auth signs out the
+user after a token refresh fails, for example because the account was
+disabled, while the app calls signOut() or another refresh fails at the same
+time. ( #17085 )
+Fixed Sign in with Apple and other OAuth sign-ins failing with an
+invalid credential error when Objective-C or Objective-C++ code passed nil
+as the accessToken or rawNonce to OAuthProvider ( FIROAuthProvider )
+credentialWithProviderID:IDToken:rawNonce:accessToken: or
+credentialWithProviderID:IDToken:rawNonce: , a regression in 11.0.0.
+( #15571 )
+Crashlytics
+Crash reports include the message of a system abort() or
+assert() again on iOS 26, macOS 26 and later, where system libraries write
+it in a version 7 crash info record.
+( #17123 )
+Fixed two Swift concurrency warnings in Firebase Sessions when
+building for watchOS with Xcode 27.
+( #17119 )
+Realtime Database
+Fixed a crash in FSyncTree when observing .info locations, such
+as .info/connected . Completing a .info listen ran on the callback queue
+instead of the worker queue, racing with other changes to the .info data.
+( #17069 )
+Cloud Firestore
+Window functions in Pipelines are now Generally Available (GA).
+Fixed a Clang linker error ( undefined symbol: ...
+AppendBytes<false> ) when building Firestore's C++ core on Linux.
+( #17105 )
+On Linux, Firestore now verifies gRPC TLS server certificates
+against the system CA store and honors distro distrust lists instead of an
+embedded root certificate bundle. SSL_CERT_FILE / SSL_CERT_DIR override the
+system store, and if no CA certificates are found, RPCs fail with
+UNAVAILABLE rather than falling back to an embedded bundle.
+On Apple platforms, Firestore now verifies gRPC TLS server
+certificates using Security.framework ( SecTrust ) instead of an embedded
+root certificate bundle, enabling automatic OS root store, enterprise MDM, and
+Over-The-Air ( trustd ) CA revocation updates while reducing binary size.
+Certificates are evaluated asynchronously so verification never blocks gRPC
+threads, and missing intermediate certificates are never fetched over the
+network on behalf of the server.
+On Windows, Firestore now verifies gRPC TLS server certificates
+with CryptoAPI, honoring the Windows certificate stores (including enterprise
+roots and the Disallowed store), instead of an embedded root certificate
+bundle. Missing intermediate certificates are never fetched over the network
+on behalf of the server.
+Removed the embedded gRPC root certificate bundle ( roots.pem )
+from all platforms, reducing binary size.
+Fixed MSVC build errors when building Firestore with CMake on
+Windows.
+On all platforms, a custom host that is an IP address must be
+written in canonical form (for IPv6, as RFC 5952 and inet_ntop print it),
+and internationalized host names must be Punycode-encoded.
+Security Update: Removed untrusted eMudhra root certificate ( emSign
+Root CA - G1 ) from embedded trust store.
+Installations
+When a stored installation can't be used and a new Firebase
+installation ID is created, the reason is now logged: a missing user defaults
+marker or keychain item (debug level), or a keychain read or decoding error
+(warning level).
+( #17107 )
+Cloud Messaging
+Fixed a potential crash when
+Messaging.serviceExtension().exportDeliveryMetricsToBigQuery(withMessageInfo:)
+( exportDeliveryMetricsToBigQueryWithMessageInfo: ) receives a push payload
+containing fields of an unexpected type.
+( #17170 )
+Fixed a potential crash caused by concurrent access to the in-memory
+cache of FCM tokens and checkin data.
+( #17160 )
+In SwiftUI apps that use UIApplicationDelegateAdaptor , the app's
+delegate now receives
+application(_:didRegisterForRemoteNotificationsWithDeviceToken:) and the
+other remote notification callbacks when Messaging's method swizzling is
+enabled. Firebase now requires GoogleUtilities 8.1.5 or later, which includes
+this fix. ( #13566 )
+Fixed potential crashes when nil completion handlers are passed to
+token APIs or when FirebaseMessaging is torn down while topic updates or
+token deletions are in flight.
+( #17122 )
+Serialized RMQ SQLite database operations across instances to
+prevent database is locked assertions when FirebaseApp is deleted and
+reconfigured rapidly.
+( #17126 )
+Fixed a potential crash when an incoming push payload contains a
+non-string gcm.message_id . Non-string message IDs are now ignored when
+handling messages, and local-time notifications fall back to a generated UUID
+identifier when gcm.message_id is empty or not a string.
+( #17095 )
+Fixed a potential crash when a contextual (local time) message
+payload contains fields of an unexpected type. Messages whose local start or
+end time can't be parsed are now dropped instead of being scheduled.
+( #16520 )
+Fixed a crash when a message's link ( gcm.app_link ) is not an
+http or https URL. NSUserActivity.webpageURL only accepts web URLs, so
+such links are now ignored and a warning is logged.
+( #17061 )
+Remote Config
+Fixed an issue where Remote Config returns empty data after device
+restore if the app was opened with an SDK version older than 12.6.0 before
+upgrading. ( #15764 )
 Release notes for 2016-2023 are in the
 release notes archive .
 Version 13.2.0 - November 16, 2026
@@ -2395,7 +2530,7 @@ SDK Version 3.4.0 - August 1, 2016
 SDK Version 3.3.0 - June 29, 2016
 Send feedback
 Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License , and code samples are licensed under the Apache 2.0 License . For details, see the Google Developers Site Policies . Java is a registered trademark of Oracle and/or its affiliates.
-Last updated 2026-12-08 UTC.
+Last updated 2026-12-09 UTC.
 Learn
 Developer guides
 SDK & API reference

@@ -201,7 +201,7 @@ continues to evolve and change. We'll continue to launch new features and
 updates across Firebase products, and are committed to helping
 you excel in your app development journeys.
 What do I need to know?
-On August 25th, 2025, Firebase Dynamic Links will shut down. All links served by
+On January 11th, 2027, Firebase Dynamic Links will shut down. All links served by
 Firebase Dynamic Links (both hosted on custom domains and page.link subdomains)
 will stop working and you will no longer be able to create new links.
 To help you decide how to migrate from Firebase Dynamic Links, we will continue
@@ -209,20 +209,20 @@ to update this FAQ document with additional information for you to consider, as
 well as provide migration guides for different migration scenarios that might
 match the way you use Firebase Dynamic Links today.
 We will also continue to update this guide with more FAQs as the deprecation
-moves forward towards the August 25th, 2025 sunset date and we discover any
+moves forward towards the January 11th, 2027 sunset date and we discover any
 additional issues as we help support you in your migration efforts.
 See the FAQs below to help answer some of your most important questions.
 To start your migration, please take a look at "How should I migrate
 from the service" FAQ further below.
 When will Firebase Dynamic Links stop working?
-On August 25th, 2025, Firebase Dynamic Links will shut down. All links served
+On January 11th, 2027, Firebase Dynamic Links will shut down. All links served
 by Firebase Dynamic Links (both those hosted on custom domains and on page.link
 subdomains) will stop working.
 How much time will I have to migrate?
-You have until August 25th, 2025 to complete your migration.
+You have until January 11th, 2027 to complete your migration.
 Will new and existing links continue to work?
 Yes, your new and existing links will continue to work until the Dynamic Links
-service is shut down on August 25th, 2025.
+service is shut down on January 11th, 2027.
 Will I be able to keep or transfer the automatically provisioned .page.link domains used for links?
 No, once the Firebase Dynamic Links service is shut down any .page.link domains
 will no longer be available. We recommend looking through this question list to
@@ -230,7 +230,7 @@ evaluate how to best migrate from the service ,
 and if full-feature parity is needed, following this guidance
 on exporting your metadata and migrating to another deep linking service
 provider using a new domain.
-What will happen to my links and in my app(s) when Firebase Dynamic Links is sunset (on August 25th, 2025)?
+What will happen to my links and in my app(s) when Firebase Dynamic Links is sunset (on January 11th, 2027)?
 When Firebase Dynamic Links is sunsetted, you can expect that:
 All links clicked will return a HTTP 404 status response to end users.
 All HTTP requests to:
@@ -238,7 +238,8 @@ https://firebasedynamiclinks.googleapis.com/v1/shortLinks (Short Links API)
 https://firebasedynamiclinks.googleapis.com/v1/SHORT_DYNAMIC_LINK/linkStats
 (Link Stats API)
 will return a 400/403 HTTP Status response.
-The error responses above will begin gradually on August 25, 2025 until
+The error responses above will begin gradually on January 11th, 2027,
+until
 eventually reaching 100% error response rates after the sunset date has passed.
 The following behavior based on which SDK platform version and API call made
 in your app:
@@ -349,7 +350,7 @@ Reviewing your existing Firebase Dynamic Links following the guide on exporting 
 users and app will not be impacted once the links are no longer being served.
 Deleting your Firebase Dynamic Links URL prefixes in the
 Firebase console . Note: URL prefix domains will automatically be deleted
-after August 25th, 2025.
+after January 11th, 2027.
 Removing the Firebase Dynamic Links SDK from your apps.
 If you see a migration scenario that doesn't cover your own needs, please reach out to let us know
 What should I do after I complete my migration?
@@ -374,7 +375,7 @@ your URL domain prefixes.
 Will I still be able to use the Firebase Dynamic Links APIs?
 The Firebase Dynamic Links APIs for
 Short Links and Analytics
-will remain available until the sunset date on August 25th, 2025.
+will remain available until the sunset date on January 11th, 2027.
 After that date these APIs will no longer be available for use, and
 the service will be
 shut down .
@@ -397,8 +398,8 @@ export your data for a subset of link analytics data, including App Updates
 events which are unique to Google Analytics.
 If you require a higher request rate to help with your migration, please contact
 us at Firebase Support .
-What will happen to existing links metadata after the sunset date (August 25th, 2025)?
-Your domain and link metadata will be marked for deletion on August 25th, 2025
+What will happen to existing links metadata after the sunset date (January 11th, 2027)?
+Your domain and link metadata will be marked for deletion on January 11th, 2027
 and purged in accordance with
 our data retention policy .
 Firebase Dynamic Links impacts on Firebase Authentication flows
@@ -415,8 +416,8 @@ How are the following Authentication features impacted: email link authenticatio
 Email link authentication and your out of band email actions with Firebase will
 continue to work, however you will need to upgrade to the latest
 Firebase Authentication SDKs and migrate to the new solution in order to continue
-using these actions after the Firebase Dynamic Links service is shut down on August
-25, 2025.
+using these actions after the Firebase Dynamic Links service is shut down on January
+11th, 2027.
 You can follow the guides linked below for instructions on how to complete the
 migration:
 iOS guide
@@ -444,7 +445,7 @@ migration scenarios and provides migration guides for various alternatives
 available.
 Send feedback
 Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License , and code samples are licensed under the Apache 2.0 License . For details, see the Google Developers Site Policies . Java is a registered trademark of Oracle and/or its affiliates.
-Last updated 2026-12-08 UTC.
+Last updated 2026-12-10 UTC.
 Learn
 Developer guides
 SDK & API reference

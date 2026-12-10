@@ -80,6 +80,12 @@ Get Cheermotes
 Gets a list of Cheermotes that users can use to cheer Bits.
 Get Custom Power-up
 Gets a list of Custom Power-ups that the specified broadcaster created.
+Create Custom Power-up
+Beta Creates a Custom Power-up in the broadcaster's channel.
+Update Custom Power-up
+Beta Updates a Custom Power-up.
+Delete Custom Power-up
+Beta Deletes a Custom Power-up that the broadcaster created.
 Get Bits Leaderboard
 Gets the Bits leaderboard for the authenticated broadcaster.
 Get Extension Transactions

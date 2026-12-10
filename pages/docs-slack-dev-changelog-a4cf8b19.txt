@@ -6,6 +6,7 @@ MANAGE APPS
 Slack developer changelog
 🏷️ View all tags
 2026
+A more specific error for the admin.conversations.setTeams API method during channel conversions
 Introducing Slackbot feedback and traces API methods
 Release: Slack CLI v4.15.0
 Manage a user's to-dos with the new to-dos API methods
@@ -274,6 +275,13 @@ Subscribe to the changelog!
 Get real-time notifications about new features, improvements, and bug fixes directly in your preferred feed reader.
 RSS (opens in new tab)
 Atom (opens in new tab)
+A more specific error for the admin.conversations.setTeams API method during channel conversions
+December 9, 2026
+The admin.conversations.setTeams API method can't change a channel's workspaces while the channel has a conversion in progress, such as an earlier workspace change that Slack is still processing. Until now, the method returned the catch-all could_not_set_teams_for_channel error for that case, so apps couldn't tell the case apart from other failures.
+We've updated the admin.conversations.setTeams API method to return the channel_conversion_in_progress error for that case instead.
+Tags:
+Announcement
+Read more
 Introducing Slackbot feedback and traces API methods
 December 9, 2026
 You can now pull Slackbot feedback and activity for your Enterprise organization with the Web API, and load it into your own analytics and observability tools.

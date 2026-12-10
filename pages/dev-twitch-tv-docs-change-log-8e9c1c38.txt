@@ -23,6 +23,14 @@ Provide feedback for this page
 2026
 Date
 Documentation Changes
+2026‑12‑10
+The following API endpoints are now available in open beta for managing a broadcaster's Custom Power-ups.
+Create Custom Power-up
+Update Custom Power-up
+Delete Custom Power-up
+channel:manage:power_ups has been added to the Twitch API and EventSub scopes .
+The Get Custom Power-up API endpoint has been updated to accept an app access token and the channel:manage:power_ups scope, and has a new optional only_manageable_rewards parameter to return only the Custom Power-ups your app can manage.
+The channel.custom_power_up_redemption.add EventSub subscription type has been updated to accept the channel:manage:power_ups scope.
 2026‑11‑25
 Updated Twitch's Game Engine Plugins and their documentation. Updated plugins are available on the overview page.
 Changes include:

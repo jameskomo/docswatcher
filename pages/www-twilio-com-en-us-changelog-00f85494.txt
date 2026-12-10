@@ -492,6 +492,8 @@ Clear all filters
 Dec 09, 2026
 Beta
 New Connectors and Webhook Security Enhancements in Twilio Data Destinations
+We’re excited to share the latest updates to the Twilio Data Destinations Private Beta , giving you more ways to connect your communications data and stronger security for your webhook integrations.
+With this release, you can stream real-time events across your Twilio products into 5 additional out-of-the-box third party connectors, bringing our total catalog to 23 native connectors .. We’ve also upgraded our Webhook destination to support shared key signature validation using SHA-1 and SHA-256. You can now verify the authenticity of incoming payloads and ensure your event streams are protected with standard cryptographic checks.
 Learn more
 Dec 08, 2026
 Programmable Messaging API

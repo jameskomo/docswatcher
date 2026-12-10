@@ -302,6 +302,11 @@ until further notice.
 * Shutdown date
 * Recommended replacement
 ---
+* `gemini-transcribe-live-1`
+* December 10, 2026
+* No shutdown date announced
+*
+---
 * `gemini-4-live`
 * December 2, 2026
 * No shutdown date announced
@@ -325,7 +330,7 @@ until further notice.
 * `gemini-3.5-transcribe-live`
 * August 2026
 * No shutdown date announced
-*
+* `gemini-transcribe-live-1`
 {% /table %}
 ### Preview models {% id="live-api-preview-models" %}
 {% table %}
@@ -373,10 +378,15 @@ until further notice.
 * Shutdown date
 * Recommended replacement
 ---
+* `gemini-transcribe-1`
+* December 10, 2026
+* No shutdown date announced
+*
+---
 * `gemini-3.5-transcribe`
 * August 2026
 * No shutdown date announced
-*
+* `gemini-transcribe-1`
 {% /table %}
 ### Preview models {% id="audio-preview-models" %}
 {% table %}
@@ -610,13 +620,6 @@ until further notice.
 * November 5, 2026
 * No shutdown date announced
 *
----
-* `gemini-omni-1.1-flash`
-* August 27, 2026
-* December 3, 2026
-* `gemini-omni-1.2-flash` (Effective December 3, 2026, the endpoint is
-automatically routing API requests to
-`gemini-omni-1.2-flash`)
 {% /table %}
 ### Deprecated models {% id="gemini-omni-flash-deprecated-models" %}
 {% table %}
@@ -624,6 +627,13 @@ automatically routing API requests to
 * Release date
 * Shutdown date
 * Recommended replacement
+---
+* `gemini-omni-1.1-flash`
+* August 27, 2026
+* December 10, 2026
+* `gemini-omni-1.2-flash` (`gemini-omni-1.1-flash` is no longer available in
+Google AI Studio. Effective December 10, 2026, API requests to
+`gemini-omni-1.1-flash` route to `gemini-omni-1.2-flash`.)
 ---
 * `gemini-omni-flash-preview`
 * June 30, 2026

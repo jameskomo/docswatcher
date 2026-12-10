@@ -173,9 +173,9 @@ link in the following table:
 SDK or tool
 Latest version
 Apple platforms (iOS+)
-13.2.0
+13.3.0
 Android
-Firebase BoM : 35.2.0
+Firebase BoM : 35.3.0
 google-services plugin : 4.6.0
 See notes for individual library versions
 JavaScript
@@ -200,10 +200,110 @@ Admin .NET
 Admin Dart (experimental)
 0.5.0
 Firebase CLI
-15.38.1
+15.39.0
 Firebase Studio
 See notes
+December 10, 2026
+Firebase CLI (v15.39.0)
+The latest
+Firebase CLI (v15.39.0) is now
+available. This version makes Firebase AI Logic CLI commands and the
+ailogic deploy target publicly available by default, adds Developer
+Knowledge and Crashlytics commands, deprecates Java versions below 25 for
+running emulators, updates the Firebase SQL Connect local toolkit to
+v3.4.30, and includes security dependency updates and bug fixes for
+Cloud Functions , App Hosting , and Firebase MCP tools.
+To use the Firebase CLI in your development environment,
+set up or update the CLI .
+December 09, 2026
+SDK Releases
+The
+Firebase Apple SDK (v13.3.0)
+is now available. For more details, see the
+Firebase Apple SDK release notes .
+To install this SDK, see Add Firebase to your app .
+The Firebase Android SDKs for
+Firebase AI Logic , App Check , Cloud Firestore ,
+Cloud Functions (client), Cloud Messaging , Cloud Storage ,
+Crashlytics , Crashlytics NDK, In‑App Messaging ,
+Firebase installations, Performance Monitoring , Realtime Database , and Remote Config
+have been updated.
+For more details, check out the latest
+Android Release Notes .
+To get started with Firebase in Android, see
+Add Firebase to your Android Project .
+The Firebase Android BoM ( Bill of Materials )
+has been updated to v35.3.0. Learn how to
+add SDKs to your app using the Firebase BoM .
 December 08, 2026
+Firebase AI Logic
+Firebase AI Logic supports the latest stable image-generating
+( Gemini Nano Banana ) model gemini-nano-banana-3 . You can use this
+model to
+generate and edit images via Firebase AI Logic
+using either the Gemini Developer API or the
+Agent Platform Gemini API (formerly Vertex AI) .
+Billing : Accessing gemini-nano-banana-3 requires the
+pay-as-you-go Blaze pricing plan regardless of your Gemini API provider.
+Short-term availability : For the Agent Platform Gemini API (formerly Vertex AI) ,
+gemini-nano-banana-3 is a
+short-term availability model .
+To avoid service disruptions when models are updated, we strongly recommend
+using
+Firebase Remote Config
+or
+server prompt templates
+to dynamically manage the model name in your app.
+If you're upgrading from previous Gemini Nano Banana models, note
+the following for this new model:
+Remove maxOutputTokens and unsupported sampling parameters :
+Remove maxOutputTokens from your GenerationConfig , which isn't
+supported and can cause requests to fail with a 400
+INVALID_ARGUMENT error. Use thinkingLevel and imageSize
+instead.
+Remove sampling parameters ( temperature , topP , topK ), which
+aren't supported and can cause the request to fail with a 400
+INVALID_ARGUMENT error.
+Default aspect ratio is now 16:9 instead of 1:1 :
+The default aspect ratio is now 16:9 (or inferred from your
+prompt on text-to-image requests). If your app expects a fixed
+1:1 ratio, then explicitly set aspectRatio in imageConfig .
+Handle JPEG output by default :
+The default MIME type of returned images is now image/jpeg
+(instead of image/png ). Also, configuring the output image format
+(such as requesting PNG) isn't currently supported by the
+Firebase AI Logic SDKs. Make sure that your image
+decoding, MIME type filtering, and file-saving code handles JPEG
+responses (or inspects the returned MIME type).
+Thinking behavior ( includeThoughts defaults to false ) :
+Supported
+thinking levels
+are MINIMAL , MEDIUM (default), and HIGH . The LOW level is
+not supported.
+Unlike earlier Gemini Nano Banana models (which returned
+intermediate thoughts by default), includeThoughts defaults to
+false , and when enabled, gemini-nano-banana-3 returns text
+thought summaries only (no intermediate thought images).
+Multi-turn chat sessions :
+Thought signatures from gemini-nano-banana-3 aren't compatible
+with earlier Gemini Nano Banana models. Keep all turns of a
+chat session on the same model and start a fresh session when
+upgrading.
+Expanded output token limit :
+Output token limit increases from 32,768 to 65,536 tokens
+(input token limit remains 131,072 tokens).
+Capabilities not yet supported in Firebase AI Logic :
+When using the Firebase AI Logic SDKs with gemini-nano-banana-3 ,
+the following model capabilities are not yet supported:
+8K resolution and custom dimensions — 1K , 2K , and 4K are
+supported via imageConfig
+Configuring the output image format (such as requesting PNG)
+Direct upsampling ( UPSCALE )
+Binary mask editing
+Native RGBA transparency and layer decomposition
+Editable layered SVGs ( SVG_LAYERING )
+Grounding with Google Image Search (Grounding with
+Google Search web search is supported)
 SDK Releases
 The Firebase Admin Node.js SDK
 (v14.6.0) is now available.
@@ -7749,7 +7849,7 @@ May 24, 2016
 May 18, 2016
 Send feedback
 Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License , and code samples are licensed under the Apache 2.0 License . For details, see the Google Developers Site Policies . Java is a registered trademark of Oracle and/or its affiliates.
-Last updated 2026-12-08 UTC.
+Last updated 2026-12-10 UTC.
 Learn
 Developer guides
 SDK & API reference
