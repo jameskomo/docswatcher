@@ -6,6 +6,8 @@ MANAGE APPS
 Slack developer changelog
 🏷️ View all tags
 2026
+Bring your organization's agents into Slack with Add to Slack
+Channel analytics API methods are here
 A more specific error for the admin.conversations.setTeams API method during channel conversions
 Introducing Slackbot feedback and traces API methods
 Release: Slack CLI v4.15.0
@@ -275,6 +277,21 @@ Subscribe to the changelog!
 Get real-time notifications about new features, improvements, and bug fixes directly in your preferred feed reader.
 RSS (opens in new tab)
 Atom (opens in new tab)
+Bring your organization's agents into Slack with Add to Slack
+December 11, 2026
+Companies that run their own agent platforms can now bring their agents into Slack with Add to Slack. This feature allows you to provision agents automatically at scale using a manager app that creates, installs, and manages a Slack app for each agent.
+To get started, read the Add to Slack overview and the Add to Slack getting started guide .
+Tags:
+Announcement
+New Feature
+Channel analytics API methods are here
+December 11, 2026
+Enterprise admins can now retrieve the data behind the channel analytics dashboard as JSON with two new Web API methods, both using the admin.analytics:read scope:
+The admin.analytics.channels.activity API method returns each channel's messages, reactions, viewers, and huddles for a single day. Call it once per day to build a history, or once for each past day to backfill.
+The admin.analytics.channels.metadata API method returns each channel's name, topic, purpose, creation date, sharing, and member counts, with optional search by channel name.
+To combine the two, join on the channel_id response field, or pass a page of channel IDs from the admin.analytics.channels.metadata API method to the admin.analytics.channels.activity API method as the channel_ids parameter.
+Tags:
+New feature
 A more specific error for the admin.conversations.setTeams API method during channel conversions
 December 9, 2026
 The admin.conversations.setTeams API method can't change a channel's workspaces while the channel has a conversion in progress, such as an earlier workspace change that Slack is still processing. Until now, the method returned the catch-all could_not_set_teams_for_channel error for that case, so apps couldn't tell the case apart from other failures.

@@ -154,6 +154,9 @@ Home
 Blogs
 Editions
 AWS Developer Tools Blog
+Announcing default socket timeouts for AWS SDKs and Tools
+by Abhinav Goyal on 11 DEC 2026 in AWS SDK for .NET , AWS SDK for Go , AWS SDK for Java , AWS SDK for JavaScript in Node.js , AWS SDK for PHP , AWS Tools for PowerShell , Developer Tools Permalink Share
+When your application calls an AWS service, the AWS SDK opens a connection, sends the request, and waits for the response. Usually the response arrives within milliseconds. Sometimes a connection is established successfully but then stops delivering data, for example because a network device dropped the connection without notifying either side. Without a socket timeout, […]
 Announcing AWS Common Runtime (CRT) v1.0.0
 by Yadhukrishnan Pankajakshan on 19 NOV 2026 in Announcements , Developer Tools Permalink Share
 We are happy to announce that AWS Common Runtime (CRT) v1.0.0 is generally available (GA). The CRT is a family of open source libraries written in C. It implements building blocks that AWS SDKs and Tools share, giving you a production-ready foundation for fast HTTP, Amazon Simple Storage Service (Amazon S3) and MQTT clients in […]
@@ -181,9 +184,6 @@ Until now, the AWS SDK for Java 2.x could generate presigned URLs through S3Pres
 AWS IoT Device SDK MQTT 3.1.1 and V1 Service Clients Entering Maintenance Mode
 by Vera Xia and Steve Kim on 15 OCT 2026 in Announcements , AWS IoT Core , Developer Tools , Internet of Things Permalink Share
 In alignment with our AWS SDKs and Tools maintenance policy, the AWS IoT Device SDKs MQTT 3.1.1 and V1 service clients will enter maintenance mode in April 2027. There is no planned end-of-support date, and we will announce any change to that separately. We recommend that you adopt the MQTT 5 client and V2 service […]
-Introducing SDK Client Warm-Up feature in the AWS SDK for Java 2.x
-by John Viegas on 25 SEP 2026 in AWS Java Development , AWS Lambda , AWS SDK for Java , Java , Technical How-to Permalink Share
-The first service call from an application that uses the AWS SDK for Java 2.x takes longer than subsequent calls. This problem is known as cold start. The new SDK client warm-up feature reduces cold-start latency. One call to SdkWarmUp.warmUp() during application startup exercises the SDK request path before your first service call. With AWS […]
 ← Older posts
 Create an AWS account
 Learn

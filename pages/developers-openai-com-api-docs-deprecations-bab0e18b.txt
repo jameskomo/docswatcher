@@ -2,10 +2,11 @@
 > For the complete documentation index, see [llms.txt](/llms.txt). Markdown versions of documentation pages are available by appending `.md` to the page URL.
 ## Overview
 As we launch safer and more capable models, we regularly retire older models. Software relying on OpenAI models may need occasional updates to keep working. Impacted customers will always be notified by email and in our documentation.
-Each model has one of three lifecycle states.
+These lifecycle states describe a model's availability through the OpenAI API. A retirement notice that covers only ChatGPT or Codex doesn't set an API shutdown date.
 - **Active.** You can use the model through the API. OpenAI hasn't announced its retirement.
 - **Deprecated.** OpenAI has announced the model's retirement. You can still use it until its shutdown date.
 - **Shutdown.** The model no longer accepts requests through the standard API.
+In [Upcoming deprecations](#upcoming-deprecations), look for your model ID in the **Affected model** column. For a fine-tuned model, use its base model ID. If you find a match, check the **Shutdown date** in that row.
 For deprecation notice periods and help migrating to a replacement model, see the [deprecation policy](#model-deprecation-notice-periods) and [migration guidance](#migration-guidance) below.
 See [feature and endpoint deprecations](#feature-and-endpoint-deprecations) for other upcoming API shutdowns.
 ## Upcoming deprecations
@@ -48,9 +49,9 @@ Fine-tuned versions of the models listed above follow the same shutdown schedule
 For speech migrations, see the [Realtime API guide](https://developers.openai.com/api/docs/guides/realtime.md), the [GPT-Live guide](https://developers.openai.com/api/docs/guides/live.md), and the [transcription guide](https://developers.openai.com/api/docs/guides/transcription.md).
 ## Feature and endpoint deprecations
 | Shutdown date | Affected feature or endpoint | Status | Recommended replacement | Notice date |
-| ---------------- | ------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
+| ---------------- | ------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
 | **Dec 15, 2026** | Self-serve fine-tuning API and dashboard | Restricted access | See the [fine-tuning timeline](#update-to-openais-self-serve-fine-tuning). | May 7, 2026 |
-| **Jan 11, 2027** | GPT-5.2, GPT-5.4, and GPT-5.4 mini with EU data residency and `service_tier: fast` or `priority` | Deprecated | The same models with EU data residency and Standard processing (`service_tier: default`), or the [GPT-6.2 model family](https://developers.openai.com/api/docs/guides/latest-model.md). | Nov 18, 2026 |
+| **Jan 11, 2027** | GPT-5.2, GPT-5.4, and GPT-5.4 mini with EU data residency and `service_tier: fast` or `priority` | Deprecated | The same models with EU data residency and Standard processing (`service_tier: default`), or the [GPT-6.2 model family](https://developers.openai.com/api/docs/guides/latest-model/gpt-6.2-astra.md). | Nov 18, 2026 |
 | **Feb 26, 2027** | `/v1/audio/translations` | Deprecated | [`/v1/realtime/translations`](https://developers.openai.com/api/docs/guides/realtime-translation.md) | Aug 26, 2026 |
 ## Model deprecation notice periods
 We provide advance notice before retiring models so customers have time to plan and migrate. When we announce a model deprecation, we notify customers who are actively using the model by email and document the deprecation on this page.
@@ -69,6 +70,11 @@ These notice periods give customers time to evaluate recommended replacement mod
 ## Update to OpenAI’s self-serve fine-tuning
 On **December 15, 2026**, OpenAI will stop accepting new self-serve fine-tuning jobs and remove the **Fine-tuning** tab from the Platform dashboard. This moves the cutoff for new jobs up from January 6, 2027.
 **Before December 15**, submit any new jobs and save any job details, training events, or checkpoint metrics you’ll need. After the shutdown, you won’t be able to check job status or history in the dashboard or through the API.
+Save the job and file IDs together so you know which files each job used or produced.
+1. [List your jobs](https://developers.openai.com/api/reference/resources/fine_tuning/subresources/jobs/methods/list). While `has_more` is `true`, pass the last job's `id` as `after` to get the next page. If you only need one job and know its ID, [retrieve that job](https://developers.openai.com/api/reference/resources/fine_tuning/subresources/jobs/methods/retrieve) instead.
+2. Save one record per job with `id`, `model` (the base model), `fine_tuned_model`, `training_file`, `validation_file`, and the full `result_files` array. The `fine_tuned_model` and `validation_file` fields can be `null`, and `result_files` can be empty.
+3. If you use checkpoint models, [list the job's checkpoints](https://developers.openai.com/api/reference/resources/fine_tuning/subresources/jobs/subresources/checkpoints/methods/list) and save each `fine_tuned_model_checkpoint` with the job's `id`. To get the next page, pass the last checkpoint's `id` as `after`.
+4. Use the training, validation, and result file IDs to [download any available files](https://developers.openai.com/api/reference/resources/files/methods/content) you need and are allowed to keep.
 The following endpoints under `/v1/fine_tuning` will shut down on December 15.
 | Endpoint | What changes |
 | ------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |

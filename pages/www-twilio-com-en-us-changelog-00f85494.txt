@@ -489,6 +489,13 @@ WhatsApp Business API
 Clear all filters
 See results
 Clear all filters
+Dec 10, 2026
+GA
+Elastic SIP trunking
+Voice API
+Programmable Voice and Elastic SIP Trunking Calls Per Second (CPS) Changes
+Calls Per Second (CPS) self-service limit via Twilio console has been incresed from 5 to 15 CPS.
+Learn more
 Dec 09, 2026
 Beta
 New Connectors and Webhook Security Enhancements in Twilio Data Destinations
@@ -552,14 +559,6 @@ Developer Insights
 Agent Connect
 Updated error logging in Twilio Agent Connect SDKs to limit logged request details
 Twilio released versions 2.7.0 of the Twilio Agent Connect (TAC) SDKs for TypeScript and Python on December 3, 2026. These releases fix how the SDKs log failed requests. Every application using an earlier version should be upgraded.
-Learn more
-Nov 19, 2026
-Messaging
-Programmable Messaging API
-Europe, Middle East, and Africa
-Data Residency for RCS Text (EU) is now in Private Beta
-Private Beta participants can now send and receive RCS text messages with personal data processed and stored in the Twilio Ireland (IE1) region, keeping personal data in Europe.
-Access is limited. Contact your account representative or submit this form to request access.
 Learn more
 Loading
 Error: Unable to load changelog

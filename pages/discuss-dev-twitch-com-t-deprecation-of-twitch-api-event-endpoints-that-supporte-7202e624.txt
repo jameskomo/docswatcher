@@ -43,12 +43,12 @@ December 21, 2017
 Get events when moderators or broadcasters ban users
 API
 2
-582
+583
 November 7, 2020
 Follows endpoints and EventSub subscription type are now available in open beta
 Announcements
 16
-261022
+261023
 October 14, 2023
 Home
 Categories
