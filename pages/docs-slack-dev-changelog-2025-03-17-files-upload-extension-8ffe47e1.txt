@@ -8,6 +8,7 @@ Slack developer changelog
 2026
 Bring your organization's agents into Slack with Add to Slack
 Channel analytics API methods are here
+Release: Slack Skills Plugin v1.9.1
 A more specific error for the admin.conversations.setTeams API method during channel conversions
 Introducing Slackbot feedback and traces API methods
 Release: Slack CLI v4.15.0

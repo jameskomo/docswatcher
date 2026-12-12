@@ -23,6 +23,13 @@ Provide feedback for this page
 2026
 Date
 Documentation Changes
+2026‑12‑11
+Added the is_free_trial field so you can tell a free trial subscription from a paid one:
+Get Broadcaster Subscriptions and Check User Subscription : true while the subscription is in a free trial.
+Channel Subscribe (channel.subscribe): true when the notification is for the start of a free trial.
+Channel Subscription End (channel.subscription.end): true when the subscription that ended was a free trial the user never paid for.
+Channel Chat Notification (channel.chat.notification): true in the sub and resub objects when the notice is for the start of a free trial.
+IRC USERNOTICE : the msg-param-is-free-trial tag is set to true on sub and resub notices for the start of a free trial.
 2026‑12‑10
 The following API endpoints are now available in open beta for managing a broadcaster's Custom Power-ups.
 Create Custom Power-up
