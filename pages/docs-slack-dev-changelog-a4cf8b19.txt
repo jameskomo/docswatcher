@@ -6,6 +6,7 @@ MANAGE APPS
 Slack developer changelog
 🏷️ View all tags
 2026
+Release: Slack CLI v4.16.0
 Bring your organization's agents into Slack with Add to Slack
 Channel analytics API methods are here
 Release: Slack Skills Plugin v1.9.1
@@ -278,6 +279,39 @@ Subscribe to the changelog!
 Get real-time notifications about new features, improvements, and bug fixes directly in your preferred feed reader.
 RSS (opens in new tab)
 Atom (opens in new tab)
+Release: Slack CLI v4.16.0
+December 14, 2026
+You can now resolve manifest differences when creating triggers, keep streaming activity logs after your login token expires, and more:
+We've updated the slack create command so that, when it's given the path of the current directory, such as slack create "$(pwd)" , and that directory is empty, it creates the project there instead of in another directory beside it.
+We've updated the slack delete command so that it suggests running slack uninstall first when an app can't be deleted because it's still installed.
+We've updated the slack trigger commands:
+We've added the --manifest-source flag to the slack trigger create command, which slack app install , slack run , and slack deploy already have, so manifest differences found while it installs the app can be resolved without a prompt.
+The slack trigger access command now suggests the --include-app-collaborators flag when it can't ask whether to include app collaborators in a non-interactive terminal.
+We fixed an issue where the slack trigger list command repeated the triggers from earlier pages each time you chose to show more triggers.
+We fixed issues where commands failed with a token_expired error after the login token expired:
+The slack run and slack activity --tail commands now keep showing activity logs instead of exiting.
+The slack run command now reinstalls the app after manifest changes, and removes it on exit with the --cleanup flag, instead of failing.
+We fixed issues with the project's .slack/apps.json and .slack/apps.dev.json files:
+Saving these files no longer leaves them empty for a moment, so a command stopped partway through keeps its saved apps.
+Commands stopped with Ctrl+C or a SIGTERM , such as slack activity --tail , no longer risk removing the deployed apps saved in the .slack/apps.json file.
+We fixed issues with commands that read the app manifest from the project:
+Installing an app no longer crashes when its manifest has oauth_config with redirect_urls but no scopes .
+Commands that create, update, or validate an app no longer drop the features.assistant_view.actions , features.code_channels.suppress_mention_ephemeral , oauth_config.is_enterprise_managed_auth_supported , or features.search.slackbot_metadata properties, or the description and icon_emoji of each mcp_servers entry.
+Commands that create, update, or validate an app no longer send the features.search.enable_ai_answers property, which the app manifest reference doesn't include.
+Commands now accept workflows suggested trigger inputs written as objects, like { "value": "..." } , instead of failing to parse the manifest.
+We've updated how the CLI updates itself:
+We fixed an issue where an interrupted update from slack upgrade or the update prompt, such as one stopped by a SIGTERM or a shutdown, could leave the CLI missing on macOS and Linux.
+Updating the CLI now keeps a working slack binary in place when the current binary can't be hard linked into the backup, and restores the previous version when placing the update fails on Windows.
+We fixed an issue where commands run without an interactive terminal, such as by a coding agent, exited with a prompt_error when an update check found a new version. The update notice still prints, without the auto-update prompt.
+An update that fails and then can't restore the previous version now shows why the restore failed, alongside why the update failed.
+We've updated the slack feedback command:
+The --force flag now skips prompts and prints every feedback option, and the feedback options have clearer names.
+The command and the failed_datastore_operation , feedback_not_sent , internal_error , and invalid_s3_key errors now point to the Slack help form instead of the retired feedback@slack.com address.
+We've updated errors from the team.info , conversations.info , and users.info Slack API methods so they name the method that returned them.
+We fixed an issue where the CLI hung at startup on Windows when it ran without a console window and with redirected input or output.
+Tags:
+Release
+Slack CLI
 Bring your organization's agents into Slack with Add to Slack
 December 11, 2026
 Companies that run their own agent platforms can now bring their agents into Slack with Add to Slack. This feature allows you to provision agents automatically at scale using a manager app that creates, installs, and manages a Slack app for each agent.

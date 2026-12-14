@@ -55,12 +55,12 @@ December 23, 2020
 Get all users that contributed to a Hype Train
 API
 3
-171
+172
 February 2, 2025
 Twitch Hype Train
 API
 9
-2403
+2406
 March 28, 2022
 Home
 Categories

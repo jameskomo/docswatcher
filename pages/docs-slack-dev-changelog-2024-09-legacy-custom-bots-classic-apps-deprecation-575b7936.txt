@@ -6,6 +6,7 @@ MANAGE APPS
 Slack developer changelog
 🏷️ View all tags
 2026
+Release: Slack CLI v4.16.0
 Bring your organization's agents into Slack with Add to Slack
 Channel analytics API methods are here
 Release: Slack Skills Plugin v1.9.1

@@ -73,6 +73,12 @@ Latest 2026-10
 Release candidate 2027-01
 December 2026
 Surface
+12.14
+Resolved market metafields on Localization in API version 2027-01
+Checkout UI
+12.12
+Manage merchant tax registrations with the Tax Registration API and webhook
+API
 12.11
 Polaris 2.1-r.c available to test
 Polaris
@@ -374,12 +380,6 @@ Catalog
 10.27
 Search brands that don't sell on Shopify in the Catalog API (beta)
 Catalog
-10.23
-Analytics queryable capability is configurable in shopify.app.toml for metaobject definitions
-API
-10.23
-Unlink a customer's identity provider subject with the GraphQL Admin API
-GraphQL Admin API
 Load more
 Updates
 Developer changelog

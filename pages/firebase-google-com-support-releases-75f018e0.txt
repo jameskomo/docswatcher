@@ -179,9 +179,9 @@ Firebase BoM : 35.3.0
 google-services plugin : 4.6.0
 See notes for individual library versions
 JavaScript
-13.4.0
+13.5.0
 Flutter
-Flutter BoM : 5.2.0
+Flutter BoM : 5.3.0
 See notes for individual plugin versions
 Unity
 14.2.0
@@ -203,6 +203,12 @@ Firebase CLI
 15.39.0
 Firebase Studio
 See notes
+December 14, 2026
+SDK Releases
+The Firebase SDK for Flutter
+(v5.3.0) is now available.
+This release includes changes in several products, and bug fixes in
+several products.
 December 10, 2026
 Firebase CLI (v15.39.0)
 The latest
@@ -235,6 +241,11 @@ Add Firebase to your Android Project .
 The Firebase Android BoM ( Bill of Materials )
 has been updated to v35.3.0. Learn how to
 add SDKs to your app using the Firebase BoM .
+The
+Firebase JavaScript SDK (v13.5.0)
+is now available. For more details, see the
+Firebase JavaScript SDK release notes .
+To install the SDK, see Add Firebase to your JavaScript Project .
 December 08, 2026
 Firebase AI Logic
 Firebase AI Logic supports the latest stable image-generating
@@ -7849,7 +7860,7 @@ May 24, 2016
 May 18, 2016
 Send feedback
 Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License , and code samples are licensed under the Apache 2.0 License . For details, see the Google Developers Site Policies . Java is a registered trademark of Oracle and/or its affiliates.
-Last updated 2026-12-10 UTC.
+Last updated 2026-12-14 UTC.
 Learn
 Developer guides
 SDK & API reference
