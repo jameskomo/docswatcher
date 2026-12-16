@@ -3,7 +3,7 @@
   "lastRun": "2026-12-16",
   "urls": {
     "https://ai.google.dev/gemini-api/docs/deprecations": {
-      "hash": "22e3ba67ddb869858ff24c52a1f4586abf5bbaff44e04a8c1489005766fb0db5",
+      "hash": "4f846888e7015715de56624bd5cb3157d2b8569f09337f6a72a3eade4fca35d6",
       "fetched": "2026-12-16",
       "status": 200,
       "failures": 0,
@@ -67,17 +67,17 @@
       "unreadableReported": false
     },
     "https://devcommunity.x.com/t/deprecating-the-v1-1-media-upload-endpoints/238196": {
-      "failures": 83,
+      "failures": 84,
       "lastError": "HTTP 403",
       "lastTried": "2026-12-16"
     },
     "https://devcommunity.x.com/t/deprecation-of-account-activity-replay-endpoint/260354": {
-      "failures": 83,
+      "failures": 84,
       "lastError": "HTTP 403",
       "lastTried": "2026-12-16"
     },
     "https://devcommunity.x.com/t/media-upload-endpoints-update-and-extended-migration-deadline/241818": {
-      "failures": 83,
+      "failures": 84,
       "lastError": "HTTP 403",
       "lastTried": "2026-12-16"
     },
@@ -386,7 +386,7 @@
       "unreadableReported": false
     },
     "https://discuss.dev.twitch.com/t/legacy-badges-endpoint-shutdown-details-and-timeline-june-2023/44621": {
-      "hash": "096773d36aa6ca03f71166b0b5c2e06c1cf2a6e44f50ef9ac0120e039fe7152c",
+      "hash": "088d501ad8e59c146683b2480104052f5fa135869257a0b733d2bfa15611fd60",
       "fetched": "2026-12-16",
       "status": 200,
       "failures": 0,
@@ -394,7 +394,7 @@
       "unreadableReported": false
     },
     "https://discuss.dev.twitch.com/t/legacy-chatters-endpoint-shutdown-details-and-timeline-april-2023/43161": {
-      "hash": "f4c6b978eaed467dc523476e86f57a29e8b40068107e0c110404a86d2fd075df",
+      "hash": "1aac3c6b935375e80f997a04bdc2a89937a65deba2f8cee3a66325fd8dc41aa4",
       "fetched": "2026-12-16",
       "status": 200,
       "failures": 0,
@@ -418,7 +418,7 @@
       "unreadableReported": false
     },
     "https://discuss.dev.twitch.com/t/legacy-pubsub-deprecation-and-shutdown-timeline/58043": {
-      "hash": "1d464bf3a267543c46a559f4faed1174c7ddcf908a458b15bddaa319c397762f",
+      "hash": "becfa0301ea57e0f3e090881f451fd68657fb3cdb1ed4d22b61282deb7cf54bc",
       "fetched": "2026-12-16",
       "status": 200,
       "failures": 0,
@@ -506,7 +506,7 @@
       "unreadableReported": false
     },
     "https://docs.mistral.ai/inference/model-lifecycle": {
-      "hash": "7002ab01db43b976063d73d627c35df1a86ad405f4eb5af8b477b95a428d6276",
+      "hash": "637107c52a5c5b35ab9644e69d91a6b70aa273dc4109939063f825e50ddd4192",
       "fetched": "2026-12-16",
       "status": 200,
       "failures": 0,
@@ -514,7 +514,7 @@
       "unreadableReported": false
     },
     "https://docs.mistral.ai/models": {
-      "hash": "49e3921f055f6fcc7361d11981dd0d6ac2ad504f95411c17e877221ce84ea0fa",
+      "hash": "b1cd8622e68cfe9dd33c10b69a8b963eda0d30d8e567b5217bea1582cbc4ab8a",
       "fetched": "2026-12-16",
       "status": 200,
       "failures": 0,
@@ -530,7 +530,7 @@
       "unreadableReported": false
     },
     "https://docs.mistral.ai/resources/changelogs": {
-      "hash": "70ceb30d1238ad797dcbfd27a04c68894e4dbf503e2aaf9103324a6ced4b290b",
+      "hash": "2074631665e2262553517fc5ebe0e2dfc730f92eed560d9515517ee4a0b2ba87",
       "fetched": "2026-12-16",
       "status": 200,
       "failures": 0,
@@ -674,7 +674,7 @@
       "unreadableReported": false
     },
     "https://github.com/Azure/azure-sdk-for-java/tree/main/sdk/openai/azure-ai-openai": {
-      "hash": "9b84398a9040e05cd26af7b6c597b7ff655a9c995c6b5d5d7102aeab8950233a",
+      "hash": "71e5dbbbde9c00ccbf2297afc7f937a040a95ec8fbb4beb766e416ba3a9c9b56",
       "fetched": "2026-12-16",
       "status": 200,
       "failures": 0,
@@ -698,7 +698,7 @@
       "unreadableReported": false
     },
     "https://groups.google.com/g/firebase-talk/c/LgY3wx6ehS4": {
-      "hash": "66f234aa7f1a866a079b59e5c513a4d55185d935372bd0ad88eb808088de2c1a",
+      "hash": "5d558b281def7e21f85c1f7f9e1801d7d69364c5c6054a34253c852d7803cb56",
       "fetched": "2026-12-16",
       "status": 200,
       "failures": 0,
@@ -738,7 +738,7 @@
       "unreadableReported": false
     },
     "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/retired-models": {
-      "hash": "275401ef522aa9f08f3bb935e919113662702fc805a9d3ea2749fd17d0c7de25",
+      "hash": "e6db0aec7258dc6eaa63e6646a77d56e8b3c3328d3010ea9c211e75ee71e7e61",
       "fetched": "2026-12-16",
       "status": 200,
       "failures": 0,
@@ -746,7 +746,7 @@
       "unreadableReported": false
     },
     "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/realtime-audio-preview-api-migration-guide": {
-      "hash": "88cfa1298e581bf4c8cadda53885be51ee2b18b517ff27800665a39088726f02",
+      "hash": "65e6ef60b18f957b74db31af55d96ebef754f70d0d4244b82b88aad0b04cb4a6",
       "fetched": "2026-12-16",
       "status": 200,
       "failures": 0,
@@ -754,7 +754,7 @@
       "unreadableReported": false
     },
     "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/archived-recent-changes/2023/marketing-api-changes": {
-      "hash": "fc553f379897bbac09b391c0f77a1dfe8a708c52e35ca3a9a8bc07fad3d93d53",
+      "hash": "d066c9952ad184eb7799110a9993e0868205a1c9c1c336400c764672fad435bc",
       "fetched": "2026-12-16",
       "status": 200,
       "failures": 0,
@@ -778,7 +778,7 @@
       "unreadableReported": false
     },
     "https://learn.microsoft.com/en-us/linkedin/marketing/lead-sync/lead-sync-api-migration-guide": {
-      "hash": "fbd4310776d964b82326ab41dab70696b6633ecbc1e1496437794be95c46589f",
+      "hash": "ae4a7d8fb2546a1de928258eca420505330d200df32a7fe5d806168816937552",
       "fetched": "2026-12-16",
       "status": 200,
       "failures": 0,
@@ -810,7 +810,7 @@
       "unreadableReported": false
     },
     "https://paystack.com/docs/changelog/api": {
-      "failures": 83,
+      "failures": 84,
       "lastError": "HTTP 403",
       "lastTried": "2026-12-16"
     },
@@ -887,7 +887,7 @@
       "unreadableReported": false
     },
     "https://shopify.dev/changelog/setting-includerestofworld-to-true-returns-an-error-in-api-version-2027-01": {
-      "failures": 86,
+      "failures": 87,
       "lastError": "HTTP 404",
       "lastTried": "2026-12-16"
     },
@@ -903,7 +903,7 @@
       "hash": "92aa702ce0156d2e147e83d5016fb0c004426eacb6ef77140feee0a1837348ff",
       "fetched": "2026-12-08",
       "status": 200,
-      "failures": 7,
+      "failures": 8,
       "readable": true,
       "unreadableReported": false,
       "lastError": "HTTP 429",
@@ -913,7 +913,7 @@
       "hash": "e81002b8333e8e1f973291fd6d399c73fbb0eba991f3eb927eec8834d46c7951",
       "fetched": "2026-12-08",
       "status": 200,
-      "failures": 7,
+      "failures": 8,
       "readable": true,
       "unreadableReported": false,
       "lastError": "HTTP 429",
@@ -923,7 +923,7 @@
       "hash": "95de2665d00b27aa57316d344bfb3f33415fe0f8b66a4292e5cca1edbbc5eef7",
       "fetched": "2026-12-08",
       "status": 200,
-      "failures": 7,
+      "failures": 8,
       "readable": true,
       "unreadableReported": false,
       "lastError": "HTTP 429",
@@ -933,7 +933,7 @@
       "hash": "c7c6125bf77f14dda9be47c94a3d839adfab095016bdf5e74a1428c50a50d65b",
       "fetched": "2026-12-08",
       "status": 200,
-      "failures": 7,
+      "failures": 8,
       "readable": true,
       "unreadableReported": false,
       "lastError": "HTTP 429",
@@ -943,7 +943,7 @@
       "hash": "86acfa38842d13def8ba620ba3561ca5b7941f63dc0b638c4f59254320fcc7a7",
       "fetched": "2026-12-08",
       "status": 200,
-      "failures": 7,
+      "failures": 8,
       "readable": true,
       "unreadableReported": false,
       "lastError": "HTTP 429",
@@ -953,7 +953,7 @@
       "hash": "89c6b390628b426aed70422a974d9fa9430d9fabde0411bdc805157bf9997c83",
       "fetched": "2026-12-08",
       "status": 200,
-      "failures": 7,
+      "failures": 8,
       "readable": true,
       "unreadableReported": false,
       "lastError": "HTTP 429",
@@ -963,7 +963,7 @@
       "hash": "3cc8ad8b1b43bf5fdced659ce1f252722eab8b0f46f0cd2fe0e1e9f96aab5fe1",
       "fetched": "2026-12-08",
       "status": 200,
-      "failures": 7,
+      "failures": 8,
       "readable": true,
       "unreadableReported": false,
       "lastError": "HTTP 429",

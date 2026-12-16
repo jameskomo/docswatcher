@@ -181,6 +181,7 @@ AI Solutions
 Partners
 Research
 Documentation
+FAQ
 Ambassadors
 Cookbooks
 Build

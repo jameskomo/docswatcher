@@ -21,6 +21,15 @@ Migration guides
 Updates
 Release notes
 Knowledge base
+FAQ
+Troubleshooting
+General
+Agents
+Workflows and deployments
+Audio and OCR
+Evaluations and traces
+Vibe
+Admin Panel
 Glossary
 Error glossary
 Known limitations
@@ -524,7 +533,7 @@ On this page
 2024
 Migration guides
 Previous
-Glossary
+FAQ
 Next
 Why Mistral
 About us
@@ -536,6 +545,7 @@ AI Solutions
 Partners
 Research
 Documentation
+FAQ
 Ambassadors
 Cookbooks
 Build
