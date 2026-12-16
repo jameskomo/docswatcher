@@ -27,7 +27,7 @@ December 3, 2021
 EventSub WebSockets are now available in open beta
 Announcements
 17
-3735
+3736
 June 14, 2023
 Legacy PubSub deprecation and shutdown timeline
 Announcements

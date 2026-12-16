@@ -179,16 +179,16 @@ Firebase BoM : 35.3.0
 google-services plugin : 4.6.0
 See notes for individual library versions
 JavaScript
-13.5.0
+13.5.1
 Flutter
 Flutter BoM : 5.3.0
 See notes for individual plugin versions
 Unity
 14.2.0
 C++
-14.2.0
+14.3.0
 Admin Node.js
-14.6.0
+14.7.0
 Admin Java
 9.12.0
 Admin Python
@@ -200,11 +200,37 @@ Admin .NET
 Admin Dart (experimental)
 0.5.0
 Firebase CLI
-15.39.0
+15.40.0
 Firebase Studio
 See notes
-December 14, 2026
+December 15, 2026
 SDK Releases
+The Firebase Admin Node.js SDK
+(v14.7.0) is now available.
+This release adds the auth/too-many-requests error code to
+Authentication for rate-limited requests.
+To install this SDK, see
+Add the Firebase Admin SDK to your server .
+The Firebase SDK for C++
+(v14.3.0) is now available.
+This release includes new features in Realtime Database , bug fixes in several
+products, and other changes and fixes.
+December 14, 2026
+Firebase CLI (v15.40.0)
+The latest
+Firebase CLI (v15.40.0) is now
+available. This version makes App Check CLI commands publicly
+available by default, updates Crashlytics MCP and CLI behavior,
+updates the Firebase SQL Connect local toolkit to v3.4.31, and
+includes bug fixes for emulators and Cloud Functions .
+To use the Firebase CLI in your development environment,
+set up or update the CLI .
+SDK Releases
+The
+Firebase JavaScript SDK (v13.5.1)
+is now available. For more details, see the
+Firebase JavaScript SDK release notes .
+To install the SDK, see Add Firebase to your JavaScript Project .
 The Firebase SDK for Flutter
 (v5.3.0) is now available.
 This release includes changes in several products, and bug fixes in
@@ -7860,7 +7886,7 @@ May 24, 2016
 May 18, 2016
 Send feedback
 Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License , and code samples are licensed under the Apache 2.0 License . For details, see the Google Developers Site Policies . Java is a registered trademark of Oracle and/or its affiliates.
-Last updated 2026-12-14 UTC.
+Last updated 2026-12-15 UTC.
 Learn
 Developer guides
 SDK & API reference

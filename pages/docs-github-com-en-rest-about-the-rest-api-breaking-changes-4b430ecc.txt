@@ -203,6 +203,7 @@ Projects
 Project views
 Pull requests
 Agent Merge
+Artifacts
 Review comments
 Copilot code review
 Pull requests

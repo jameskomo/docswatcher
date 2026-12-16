@@ -155,6 +155,9 @@ Home
 Blogs
 Editions
 AWS Developer Tools Blog
+Improving credential refresh resilience in AWS SDKs and Tools
+by Alessandra Romero on 14 DEC 2026 in Announcements , Developer Tools Permalink Share
+AWS SDKs and Tools have updated credential refresh behavior to improve resilience to temporary refresh failures. With this update, supported credential providers keep using cached credentials when a refresh attempt fails, retry the refresh with a delay, and apply consistent refresh timing. Your SDK also automatically attempts recovery when a service reports that credentials have […]
 Announcing default socket timeouts for AWS SDKs and Tools
 by Abhinav Goyal on 11 DEC 2026 in AWS SDK for .NET , AWS SDK for Go , AWS SDK for Java , AWS SDK for JavaScript in Node.js , AWS SDK for PHP , AWS Tools for PowerShell , Developer Tools Permalink Share
 When your application calls an AWS service, the AWS SDK opens a connection, sends the request, and waits for the response. Usually the response arrives within milliseconds. Sometimes a connection is established successfully but then stops delivering data, for example because a network device dropped the connection without notifying either side. Without a socket timeout, […]
@@ -182,9 +185,6 @@ In May 2026, we announced an opt-in for updated retry behavior for the AWS SDKs,
 Introducing presigned URL downloads in the AWS SDK for Java 2.x
 by Jency Joseph on 05 NOV 2026 in Amazon Simple Storage Service (S3) , AWS SDK for Java , Intermediate (200) , Technical How-to Permalink Share
 Until now, the AWS SDK for Java 2.x could generate presigned URLs through S3Presigner but could not consume one to download an object. Developers had to fall back to a low-level HTTP client, forgoing the SDK’s built-in retries, metrics, and checksum validation. Starting with version 2.48.0, you can download Amazon Simple Storage Service (Amazon S3) […]
-AWS IoT Device SDK MQTT 3.1.1 and V1 Service Clients Entering Maintenance Mode
-by Vera Xia and Steve Kim on 15 OCT 2026 in Announcements , AWS IoT Core , Developer Tools , Internet of Things Permalink Share
-In alignment with our AWS SDKs and Tools maintenance policy, the AWS IoT Device SDKs MQTT 3.1.1 and V1 service clients will enter maintenance mode in April 2027. There is no planned end-of-support date, and we will announce any change to that separately. We recommend that you adopt the MQTT 5 client and V2 service […]
 ← Older posts
 Create an AWS account
 Learn

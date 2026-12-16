@@ -6,6 +6,7 @@ MANAGE APPS
 Slack developer changelog
 🏷️ View all tags
 2026
+New Slack MCP server tools for pinned messages
 Release: Slack CLI v4.16.0
 Bring your organization's agents into Slack with Add to Slack
 Channel analytics API methods are here

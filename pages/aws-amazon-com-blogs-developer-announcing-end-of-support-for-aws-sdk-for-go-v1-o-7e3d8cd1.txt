@@ -1,5 +1,6 @@
 Skip to Main Content
 Filter: All
+AWS sites
 English
 Contact us
 AWS Marketplace
@@ -16,18 +17,18 @@ Filter: All
 Sign in to console
 Create account
 Explore topics
-AWS re:Invent Livestream
-Go beyond watching with guided labs and live Q&A
-Build & Deploy AI Agents
-88% of agent pilots stall. Learn what the rest do differently
-Get started
-Sign up free, connect your coding agent, and start building
-Data for agentic AI
-The 7 essential data capabilities to scale agentic AI
-Analyst Report
-AWS named a Leader in the 2026 Gartner Magic Quadrant for SCPS
-AI for Small Businesses
-Solutions designed for your business. Delivered by AWS Partners
+2026 re:Invent launches
+Every new service and feature from re:Invent 2026
+Build with Amazon Ergo
+Fast, low cost frontier open weight model for agentic work
+Best of AWS re:Invent
+Register free for 60+ top sessions and live Q&A on December 15
+Automated reasoning
+AWS Greenlight keeps agents within bounds and on task
+Shared knowledge for agents
+Let agents understand how your business works with AWS Context
+Missed re:Invent?
+Stream keynotes and sessions on demand from re:Invent 2026
 News & announcements
 AWS blog
 About AWS
@@ -75,15 +76,15 @@ Get started with one of these featured services or browse all
 Browse all products
 AWS Quick
 The AI assistant built only for work
-Transform
+AWS Transform
 Eliminate tech debt with agentic AI to modernize legacy systems and code
-Aurora
+Amazon Aurora
 Serverless relational database service for PostgreSQL, MySQL, and DSQL
 Amazon Bedrock
 The trusted platform to run inference and build agents at scale
-Amazon Connect Customer
-AI-native solution for delivering exceptional experiences across customer interactions
-EC2
+Amazon Ergo
+A fast, cost-effective frontier open weight model for software engineering and agentic workflows
+Amazon EC2
 Secure and resizable compute capacity for virtually any workload
 What’s new
 Explore new capabilities and the latest technologies

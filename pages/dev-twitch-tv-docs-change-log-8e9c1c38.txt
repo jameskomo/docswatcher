@@ -23,6 +23,9 @@ Provide feedback for this page
 2026
 Date
 Documentation Changes
+2026‑12‑14
+Broadcasters can now activate up to three Component Extensions , up from two.
+The component dictionary in Get User Active Extensions now always contains the keys 1, 2, and 3.
 2026‑12‑11
 Added the is_free_trial field so you can tell a free trial subscription from a paid one:
 Get Broadcaster Subscriptions and Check User Subscription : true while the subscription is in a free trial.

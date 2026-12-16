@@ -200,7 +200,7 @@ com.google.gms:google-services
 4.6.0
 AdMob
 com.google.android.gms:play-services-ads
-25.5.0
+25.6.0
 Firebase AI Logic
 1
 com.google.firebase:firebase-ai

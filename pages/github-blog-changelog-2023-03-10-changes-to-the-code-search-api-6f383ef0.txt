@@ -24,6 +24,15 @@ Ecosystem and Accessibility
 Share Copied
 Back to changelog
 Related Posts
+DEC.15 Release
+Pull request artifacts are now in public preview
+Collaboration Tools
+DEC.15 Release
+GitHub Noodles is in technical preview
+×
+Collaboration Tools
+Copilot
+… +1
 DEC.3 Improvement
 Pull request Overview updates for comments and reviews
 Collaboration Tools
@@ -48,16 +57,6 @@ Ecosystem and Accessibility
 NOV.10 Improvement
 A more informative GitHub dashboard
 Collaboration Tools
-NOV.5 Release
-New pull request overview page in public preview
-Collaboration Tools
-OCT.28 Release
-Introducing Replica, an open-source AI prototyping tool
-×
-Collaboration Tools
-Community Engagement
-Universe ‘26
-… +2
 Subscribe to our developer newsletter
 Discover tips, technical guides, and best practices in our biweekly newsletter just for devs.
 Enter your email * Subscribe

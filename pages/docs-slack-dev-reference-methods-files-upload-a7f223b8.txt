@@ -76,9 +76,12 @@ files.upload
 Copy as markdown
 On this page
 files.upload method
+Deprecated
 Docs Call generator
-The files.upload API method has been deprecated. It will stop functioning and be officially sunset on November 12, 2025.
-Existing apps and integrations should migrate away from files.upload and instead leverage a combination of two API methods: files.getUploadURLExternal and files.completeUploadExternal . See Uploading files for more details on the process, and read more about the change in this changelog article .
+This method was deprecated in April 2024
+It was scheduled to be sunset on November 12, 2025. See Uploading files for the current process.
+Use files.getUploadURLExternal and files.completeUploadExternal instead.
+Read the changelog for more information.
 Facts ​
 Description Uploads or creates a file.
 Method Access

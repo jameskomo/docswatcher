@@ -666,7 +666,7 @@ What's next
 For the full set of components, sessions, and configuration options, review the PayPal Web SDK v6 reference .
 For the server-side order creation, capture, and authorization endpoints this migration depends on, review the Orders v2 API reference .
 Upgrade from v5 to v6
-Upgrade your existing PayPal JavaScript SDK v5 integration to v6.
+Upgrade your existing JavaScript SDK v5 integration to v6.
 Overview
 Next Page
 On this page

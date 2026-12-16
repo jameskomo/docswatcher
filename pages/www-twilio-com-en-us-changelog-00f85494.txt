@@ -489,6 +489,24 @@ WhatsApp Business API
 Clear all filters
 See results
 Clear all filters
+Dec 15, 2026
+Twilio Platform
+Industry Insights
+Twilio REST API certificates moving to AWS Certificate Manager (ACM) starting March 31, 2027
+We're transitioning TLS certificate management for Twilio's classic HTTP REST APIs from manually managed DigiCert certificates to AWS Certificate Manager (ACM). This change prepares Twilio for industry-wide changes that will reduce maximum certificate lifespans to 47 days by 2029.
+Learn more
+Dec 15, 2026
+Voice API
+Conversation Orchestrator
+Redaction configuration now generally available for Twilio Conversations and Voice Recordings
+Learn more
+Dec 14, 2026
+Beta
+Elastic SIP trunking
+Voice API
+Elastic SIP Trunking and Programmable Voice SIP now support HD audio (AMR-WB) in Public Beta
+Elastic SIP Trunking and Programmable Voice SIP now support HD audio (AMR-WB) in Public Beta, delivering higher-quality audio for Voice AI use cases.
+Learn more
 Dec 10, 2026
 GA
 Elastic SIP trunking
@@ -542,23 +560,6 @@ Profile lookup in Studio. Add Studio’s Resolve Profile widget before Send to F
 Channel support. Voice, SMS, WhatsApp, email, and Webchat.
 Flexible data sources. Load profiles by CSV upload, the Profile API, CRM, data warehouse or a one-way sync of traits from Segment CDP. A Conversation Memory store is required although Conversation Orchestrator is optional.
 To learn more about setup, please see the setup guide .
-Learn more
-Dec 03, 2026
-GA
-Voice API
-Media Streams now supports sending DTMF tones to a call
-Your WebSocket server can now send DTMF tones into a call over a bidirectional Media Stream. This enables you to programmatically navigate phone menus (IVRs).
-Learn more
-Dec 03, 2026
-Voice API
-Voice JavaScript SDK 2.19.1 fixes a security vulnerability in the edge option
-Twilio released version 2.19.1 of the Voice JavaScript SDK (@twilio/voice-sdk) on December 3, 2026. This release fixes a security vulnerability in how the SDK handles the edge option.
-Learn more
-Dec 03, 2026
-Developer Insights
-Agent Connect
-Updated error logging in Twilio Agent Connect SDKs to limit logged request details
-Twilio released versions 2.7.0 of the Twilio Agent Connect (TAC) SDKs for TypeScript and Python on December 3, 2026. These releases fix how the SDKs log failed requests. Every application using an earlier version should be upgraded.
 Learn more
 Loading
 Error: Unable to load changelog

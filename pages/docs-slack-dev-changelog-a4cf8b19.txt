@@ -6,6 +6,7 @@ MANAGE APPS
 Slack developer changelog
 🏷️ View all tags
 2026
+New Slack MCP server tools for pinned messages
 Release: Slack CLI v4.16.0
 Bring your organization's agents into Slack with Add to Slack
 Channel analytics API methods are here
@@ -279,6 +280,16 @@ Subscribe to the changelog!
 Get real-time notifications about new features, improvements, and bug fixes directly in your preferred feed reader.
 RSS (opens in new tab)
 Atom (opens in new tab)
+New Slack MCP server tools for pinned messages
+December 15, 2026
+We've added the following tools to the Slack MCP server:
+Pin a message to a channel on behalf of the authenticated user.
+Unpin a message from a channel on behalf of the authenticated user.
+List pins to retrieve the messages pinned to a channel.
+Pinning and unpinning messages aren't available in Slack Connect channels.
+Read all about the Slack MCP server in our Slack MCP server guide .
+Tags:
+New Feature
 Release: Slack CLI v4.16.0
 December 14, 2026
 You can now resolve manifest differences when creating triggers, keep streaming activity logs after your login token expires, and more:
