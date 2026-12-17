@@ -56,10 +56,14 @@ What's new
 Improvement
 Security
 Deprecation
-all (109)
+all (110)
 type
 tag
 December 2026
+December 17, 2026
+Studio
+Workflows General Availability
+Learn more
 December 3, 2026
 Vibe Work
 Vibe Slides: generate, refine and deliver PowerPoint decks in Vibe Work

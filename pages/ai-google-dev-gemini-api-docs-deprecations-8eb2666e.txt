@@ -74,11 +74,11 @@ No shutdown date announced
 `gemini-3.8-live`
 September 15, 2026
 No shutdown date announced
-`gemini-4-live`
+`gemini-live-1`
 `gemini-3.8-live-extended-thinking`
 September 15, 2026
 No shutdown date announced
-`gemini-4-live`
+`gemini-live-1`
 `gemini-3.8-flash`
 September 2, 2026
 No shutdown date announced
@@ -239,6 +239,12 @@ Model
 Release date
 Shutdown date
 Recommended replacement
+`gemini-live-1`
+December 16, 2026
+No shutdown date announced
+`gemini-live-duplex-1` (`v1beta`)
+December 16, 2026
+No shutdown date announced
 `gemini-transcribe-live-1`
 December 10, 2026
 No shutdown date announced
@@ -251,16 +257,16 @@ No shutdown date announced
 `gemini-3.8-live`
 September 15, 2026
 No shutdown date announced
-`gemini-4-live`
+`gemini-live-1`
 `gemini-3.8-live-extended-thinking`
 September 15, 2026
 No shutdown date announced
-`gemini-4-live`
+`gemini-live-1`
 `gemini-3.5-transcribe-live`
 August 2026
 No shutdown date announced
 `gemini-transcribe-live-1`
-### Preview models {#live-api-preview-models}
+### Preview and experimental models {#live-api-preview-models}
 Model
 Release date
 Shutdown date
@@ -272,11 +278,11 @@ No shutdown date announced
 `gemini-3.1-flash-live-preview`
 March 11, 2026
 No shutdown date announced
-`gemini-4-live`
+`gemini-live-1`
 `gemini-2.5-flash-native-audio-preview-12-2025`
 December 12, 2025
 March 31, 2027
-`gemini-4-live`
+`gemini-live-1`
 ### Deprecated models {#live-api-deprecated-models}
 Model
 Release date

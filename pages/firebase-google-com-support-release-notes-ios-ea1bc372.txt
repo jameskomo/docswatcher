@@ -159,12 +159,17 @@ Stories
 Firebase
 Support
 Send feedback
-Firebase Apple SDK Release Notes
+Release notes: Firebase Apple SDK
 Stay organized with collections
 Save and categorize content based on your preferences.
-To review release notes for the Firebase console and for other Firebase
-platforms and related SDKs, refer to the
-Firebase Release Notes .
+This page is the changelog of releases for the Firebase SDK for Apple platforms.
+Learn how to install this SDK in your app:
+Add Firebase to your Apple project .
+See the
+archived 2016–2023 Firebase Apple SDK release notes .
+Note: To review release notes for other supported platform SDKs or for general
+release notes about Firebase services and Firebase tooling (like the
+Firebase console), see the Firebase release notes .
 Version 13.3.0 - December 9, 2026
 Fixed a rare crash when several threads used the same
 FirebaseOptions ( FIROptions ) instance at the same time before its
@@ -300,8 +305,6 @@ Remote Config
 Fixed an issue where Remote Config returns empty data after device
 restore if the app was opened with an SDK version older than 12.6.0 before
 upgrading. ( #15764 )
-Release notes for 2016-2023 are in the
-release notes archive .
 Version 13.2.0 - November 16, 2026
 Firebase AI Logic
 GeminiLanguageModel now supports image input (the vision
@@ -2530,7 +2533,7 @@ SDK Version 3.4.0 - August 1, 2016
 SDK Version 3.3.0 - June 29, 2016
 Send feedback
 Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License , and code samples are licensed under the Apache 2.0 License . For details, see the Google Developers Site Policies . Java is a registered trademark of Oracle and/or its affiliates.
-Last updated 2026-12-14 UTC.
+Last updated 2026-12-16 UTC.
 Learn
 Developer guides
 SDK & API reference

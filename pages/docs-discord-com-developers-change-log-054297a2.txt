@@ -72,7 +72,7 @@ A new Age-Restricted Status field on the same page shows whether your app is age
 3. You can appeal an age restriction set by Discord
 If Discord has age-restricted your app, you’ll see a link to submit an appeal in the status field. You can still add or edit your own labels while Discord’s restriction is in place, but they won’t remove Discord’s restriction.
 4. The Activities age-gate toggle is being retired
-Age-restricted labels apply to your whole app, including its Activity, so the separate age-gate toggle in your Activity settings is being retired. As part of this change, we are running a one-time migration: every app that had the age-gate toggle turned on now has the Other Adult Content label applied, so its Activity stays age-restricted. Review the labels and select all that apply to your app.
+Age-restricted labels apply to your whole app, including its Activity, so the separate age-gate toggle in your Activity settings is being retired. As part of this change, we ran a one-time migration: every app that had the age-gate toggle turned on now has the Other Adult Content label applied, so its Activity stays age-restricted. Review the labels and select all that apply to your app.
 What Happens When Your App Is Age-Restricted?
 Age-restricted apps and games:
 Don’t appear in discovery surfaces such as the App Directory and App Launcher
@@ -86,6 +86,7 @@ If you think Discord age-restricted your app in error , use the appeal link next
 FAQs
 If I have an age-restricted command in my app, does this change make my app and all of my other commands now age-restricted? No, it does not automatically label your entire app as age-restricted, but developers should review their app against the Developer Policy and label it accordingly if applicable.
 Developer Resources
+Age-Restricted Labels for Apps
 Discord Developer Policy
 Claim Your Game
 December 4, 2026

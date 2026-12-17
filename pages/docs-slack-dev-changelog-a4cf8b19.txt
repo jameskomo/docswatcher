@@ -6,6 +6,8 @@ MANAGE APPS
 Slack developer changelog
 🏷️ View all tags
 2026
+Block Kit reference docs refresh
+Static select menus: new show_search_input field, and the default changes in January 2027
 New Slack MCP server tools for pinned messages
 Release: Slack CLI v4.16.0
 Bring your organization's agents into Slack with Add to Slack
@@ -280,6 +282,56 @@ Subscribe to the changelog!
 Get real-time notifications about new features, improvements, and bug fixes directly in your preferred feed reader.
 RSS (opens in new tab)
 Atom (opens in new tab)
+Block Kit reference docs refresh
+December 16, 2026
+The Block Kit reference docs got a glow up!
+All of the reference pages for blocks, block elements, and composition objects now share one layout, including:
+Live previews: every example is drawn right on the page, in light or dark mode, so you can see how it looks without needing to sign in to Block Kit Builder.
+Try it : edit an example’s JSON on the page. The preview updates as you type, and the blocks.validate API method checks it with Slack and shows any errors with where to look to correct them.
+Open in Block Kit Builder : take what you’re editing to Builder to keep working on it there.
+Cleaner fields overview: each field’s type and whether it’s required, its limits, and allowed values at a glance, in place of wide tables.
+The landing page has also been consolidated, and has a new Start from an example gallery : six popular examples, including an agent’s task progress, a chart, and an alert. Click one to see it full size, edit it, or open it in Builder, just like the updated reference pages.
+The reference pages are friendlier to agents, too: their markdown versions now label each field’s type and requirements, and each SDK tab.
+Head to the Block Kit reference docs to check it out!
+Tags:
+Announcement
+Static select menus: new show_search_input field, and the default changes in January 2027
+December 16, 2026
+We're changing how select menus of static options look and behave, to make them more accessible to people who use a keyboard or a screen reader.
+What's changing ​
+Starting January 13, 2027, and reaching all workspaces by January 20, 2027, a static_select element that doesn't set show_search_input opens as a standard list of options instead of a menu with a search input. Users can still start typing to jump to an option that begins with what they type, but the menu no longer shows a search input.
+The following aren't affected:
+Messages and views that were already sent before the change reaches a workspace, unless your app updates them without setting show_search_input
+Menus that set show_search_input
+Other select menus: multi_static_select , external_select , users_select , conversations_select , and channels_select
+The Slack mobile apps, which don't use show_search_input and keep their current select menus
+What you can do ​
+If your users search long lists of static options, set the new show_search_input field to true . The field is available now, so you can add it before the change reaches your users.
+{
+"type" : "static_select" ,
+"action_id" : "office_select" ,
+"show_search_input" : true ,
+"placeholder" : {
+"type" : "plain_text" ,
+"text" : "Search for an office"
+} ,
+"options" : [
+{
+"text" : {
+"type" : "plain_text" ,
+"text" : "Amsterdam"
+} ,
+"value" : "ams"
+}
+]
+}
+Once the change reaches a workspace, any message or view you send or update there uses the updated default unless it sets show_search_input . This includes messages you update with the chat.update method or a response_url , replies to slash commands, responses to interactions, and views you update with the views.update or views.publish methods.
+Before the change starts rolling out, blocks that your app reads from Slack will include show_search_input: true on static select menus sent before the change. This applies to messages from conversations.history and conversations.replies , Events API payloads, block_actions and view_submission payloads, and App Home views. If your app sends those blocks back unchanged, those menus keep their search input.
+For lists that change often or have more than 100 options, consider a select menu of external data source .
+For more details, check out the select menu element reference.
+Tags:
+Announcement
+Block Kit
 New Slack MCP server tools for pinned messages
 December 15, 2026
 We've added the following tools to the Slack MCP server:

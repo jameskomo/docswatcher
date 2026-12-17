@@ -9,7 +9,12 @@ Skip to navigation
 This page is for Release Notes.
 Changelog
 Subscribe via RSS
-All Transactional Marketing API
+All Marketing API Transactional
+Dec 10, 2026
+Request body size limit of 16 MB
+The Marketing API accepts request bodies up to 16 MB (16,777,216 bytes). A request with a larger body returns a 413 Payload Too Large error, and the API won’t process it.
+If you send large requests to the Batch endpoint , split the operations array across multiple batch requests so that each request body is under 16 MB. Requests under the limit are unaffected.
+Marketing API
 Aug 19, 2025
 Mailchimp Transactional status added to server status page
 We’ve added live status tracking for Mailchimp Transactional API’s servers to the Mailchimp Server Status page. The page shows the current status and a history of recent service outages and their resolutions to help you troubleshoot your API calls and responses.
@@ -112,11 +117,6 @@ messages/sendRaw
 messages/sentTemplate
 messages/reschedule
 Transactional
-Sep 1, 2022
-IP validation now enforced on Add or Update List Member
-We’re now checking the fields ip_signup and ip_opt for valid IPv4 and IPv6 addresses when you’re using the Add or Update List Member endpoint.
-We added IP validation to the contact importer and we are updating the API to maintain feature parity.
-Marketing API
 Built with
 Release Notes
 Changelog

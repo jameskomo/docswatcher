@@ -159,17 +159,16 @@ Stories
 Firebase
 Support
 Send feedback
-Release Notes
+Release notes
 Stay organized with collections
 Save and categorize content based on your preferences.
-This page provides a changelog that lists new SDK releases and describes updates
-to the Firebase console and Firebase services. To learn about specific
-releases, click the links in the changelog below.
-Release notes for 2016-2023 are in the
-release notes archive .
+This page is the general changelog for Firebase SDKs, the Firebase CLI,
+the Firebase console, and Firebase services.
+See the
+archived 2016–2023 Firebase release notes .
 Latest versions of Firebase SDKs and versioned tooling
-To see detailed release notes for a specific SDK or tool, visit the associated
-link in the following table:
+For detailed release notes about a specific Firebase SDK or the
+Firebase CLI, click the links in the following table:
 SDK or tool
 Latest version
 Apple platforms (iOS+)
@@ -184,7 +183,7 @@ Flutter
 Flutter BoM : 5.3.0
 See notes for individual plugin versions
 Unity
-14.2.0
+14.3.0
 C++
 14.3.0
 Admin Node.js
@@ -203,6 +202,21 @@ Firebase CLI
 15.40.0
 Firebase Studio
 See notes
+December 16, 2026
+Cloud Firestore
+The maximum document size for Cloud Firestore Enterprise
+edition databases has been increased to 16 MiB.
+Cloud Firestore Enterprise edition databases can now enable
+both the Cloud Firestore API and the MongoDB compatibility API. For more
+information, see
+Update database configuration .
+Cloud Firestore databases using the Cloud Firestore API
+can now enable or disable real-time updates. For more information,
+see Enable or disable real-time updates .
+SDK Releases
+The Firebase SDK for Unity
+(v14.3.0) is now available. This
+release includes a bug fix in Cloud Messaging , and other changes.
 December 15, 2026
 SDK Releases
 The Firebase Admin Node.js SDK
@@ -418,6 +432,22 @@ v15.38.0 release.
 To use the Firebase CLI in your development environment,
 set up or update the CLI .
 December 02, 2026
+Firebase AI Logic
+Firebase AI Logic supports the latest stable
+Gemini Live API model gemini-4-live for
+real-time bidirectional audio and video streaming
+via the Gemini Developer API (free tier).
+Low-latency default mode : gemini-4-live runs in its fast default
+voice mode (cutting Time to First Audio by over 3x compared to
+gemini-3.8-live ) while preserving the same turnComplete lifecycle and
+voice activity signal behavior.
+Voices and languages : Choose from
+30 core prebuilt voices
+or over 2,000 preset voices from the
+Extended Voice Library .
+Provider support : gemini-4-live is currently supported on the
+Gemini Developer API only. For the Agent Platform Gemini API (formerly Vertex AI) ,
+continue using gemini-3.8-live .
 Firebase CLI (v15.38.0)
 The latest
 Firebase CLI (v15.38.0) is now
@@ -7886,7 +7916,7 @@ May 24, 2016
 May 18, 2016
 Send feedback
 Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License , and code samples are licensed under the Apache 2.0 License . For details, see the Google Developers Site Policies . Java is a registered trademark of Oracle and/or its affiliates.
-Last updated 2026-12-15 UTC.
+Last updated 2026-12-16 UTC.
 Learn
 Developer guides
 SDK & API reference

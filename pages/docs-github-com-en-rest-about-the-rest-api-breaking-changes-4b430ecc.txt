@@ -125,6 +125,7 @@ Alerts
 Repository access
 Runner settings
 Secrets
+Updates
 Dependency graph
 Dependency review
 Dependency submission
