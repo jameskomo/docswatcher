@@ -202,6 +202,82 @@ Firebase CLI
 15.40.0
 Firebase Studio
 See notes
+December 17, 2026
+Cloud Functions
+Version 4.0.0 of the Cloud Functions Test SDK ( firebase-functions-test )
+contains breaking changes as well as dependency updates and bug fixes.
+Review these release notes carefully before upgrading. For more information
+about unit testing functions, see
+Unit testing of Cloud Functions .
+Breaking changes
+The minimum Node.js version is now 22. Support for Node.js 21 and
+earlier has been removed.
+Impact: Projects running on Node.js 21 or earlier are no longer
+supported by firebase-functions-test v4.0.0.
+Action required: Upgrade your local and CI Node.js environments to
+Node.js 22 or later before upgrading to v4.0.0.
+mockConfig() now throws a migration error when
+firebase-functions v7.0.0 or later is installed, because
+functions.config() was removed in firebase-functions v7.0.0.
+Impact: Existing tests that call mockConfig() fail with a migration
+error when running against firebase-functions v7.0.0 or later.
+Action required: Remove leftover mockConfig() calls from your tests or
+migrate to firebase-functions/params . See Migrate from runtime
+configuration .
+Dropped firebase-admin v8 and v9 ( ^8 and ^9 ) from the
+peerDependencies range.
+Impact: Using firebase-functions-test v4.0.0 with firebase-admin v8
+or v9 causes a peer dependency mismatch and fails at runtime because
+v4.0.0 imports the modular firebase-admin/app and
+firebase-admin/firestore entry points.
+Action required: Upgrade firebase-admin to a supported version
+(including v14, which is now supported).
+makeDocumentSnapshot is now typed to return
+QueryDocumentSnapshot when passed data and DocumentSnapshot when passed
+{} (an empty object), instead of any .
+Impact: TypeScript projects that relied on the previous any return
+type may encounter type-checking errors.
+Action required: Update TypeScript test assertions and type annotations
+to expect QueryDocumentSnapshot when providing document data and
+DocumentSnapshot when passing {} .
+WrappedV2CallableFunction now accepts both the callable's
+request data type and return type ( WrappedV2CallableFunction<T, Return> ),
+and wrapped 2nd gen callables validate the request against the callable's
+data type.
+Impact: TypeScript code that specifies a single type argument
+( WrappedV2CallableFunction<Return> ) still compiles because both type
+parameters default to any ( <T = any, Return = any> ), binding that
+argument to request data T instead of Return and silently mistyping
+the callable. Passing mismatched request data types to wrapped 2nd gen
+callables produces type errors.
+Action required: Update references to
+WrappedV2CallableFunction<Return> to pass both type arguments
+( WrappedV2CallableFunction<T, Return> ).
+Added support for firebase-admin v14 by migrating to the
+modular firebase-admin/app and firebase-admin/firestore entry points.
+Marked jest as an optional peer dependency so that it is no
+longer installed in projects that don't use Jest.
+Updated the lodash dependency to ^4.18.1 to include security
+fixes for GHSA-r5fr-rjxr-66jc and GHSA-f23m-r3pf-42rh .
+Fixed wrap() for 2nd gen callable functions on
+firebase-functions v7 by routing them through wrapV2 based on
+trigger/platform metadata instead of function arity.
+Fixed makeDocumentSnapshot to honor options.firebaseApp instead
+of checking options.app .
+Fixed DocumentReference field serialization in
+objectToValueProto to use the Firestore instance's project ID, database ID,
+and documents path segment.
+Fixed context.resource.service population in 1st gen mocked
+events by returning the matched provider in serviceFromEventType .
+Cloud Functions
+Updated the Cloud Functions for Firebase documentation to clarify
+how dependencies affect cold starts. Splitting functions across multiple files
+or groups doesn't prevent imported dependencies from loading at cold start; to
+isolate heavy dependencies from latency-sensitive functions, use codebase
+isolation
+in firebase.json or lazy-load modules inside handlers with dynamic
+import() . For details and Node.js/TypeScript examples, see
+lazy-load dependencies .
 December 16, 2026
 Cloud Firestore
 The maximum document size for Cloud Firestore Enterprise
@@ -2409,7 +2485,7 @@ To install the SDK, see Add Firebase to your JavaScript Project .
 April 17, 2026
 Cloud Firestore
 You can now use the Firebase CLI to configure data access and realtime updates when creating a Cloud Firestore Enterprise database. When using the firebase firestore:databases:create command, use the --edition enterprise flag along with the optional --firestore-data-access , --mongodb-compatible-data-access , and --realtime-updates flags.
-To learn more, see the guide to manage databases and the Firebase CLI reference .
+To learn more, see the guide to manage databases and the Firebase CLI overview .
 You can now view query insights for your Cloud Firestore database in the Google Cloud console. Use the Query insights dashboard to find your top queries by latency and read operations. To learn more, see Query insights .
 Firestore with MongoDB compatibility now supports Username and password (SCRAM) authentication on the Firebase console. To learn more, see Connect with Username and password (SCRAM) .
 April 16, 2026
@@ -7916,7 +7992,7 @@ May 24, 2016
 May 18, 2016
 Send feedback
 Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License , and code samples are licensed under the Apache 2.0 License . For details, see the Google Developers Site Policies . Java is a registered trademark of Oracle and/or its affiliates.
-Last updated 2026-12-16 UTC.
+Last updated 2026-12-18 UTC.
 Learn
 Developer guides
 SDK & API reference

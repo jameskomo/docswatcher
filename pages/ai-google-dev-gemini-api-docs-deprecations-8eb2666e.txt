@@ -107,7 +107,7 @@ Shutdown date
 Recommended replacement
 `gemini-3.1-flash-tts-preview`
 February 26, 2026
-December 18, 2026
+January 30, 2027
 `gemini-3.8-flash-tts` or `gemini-3.8-flash-lite-tts`
 `gemini-3.1-pro-preview`
 February 19, 2026
@@ -315,11 +315,11 @@ Shutdown date
 Recommended replacement
 `gemini-2.5-flash-preview-tts`
 May 20, 2025
-December 18, 2026
+January 30, 2027
 `gemini-3.8-flash-tts` or `gemini-3.8-flash-lite-tts`
 `gemini-2.5-pro-preview-tts`
 May 20, 2025
-December 18, 2026
+January 30, 2027
 `gemini-3.8-flash-tts` or `gemini-3.8-flash-lite-tts`
 ## Embedding models {#embedding-models}
 Model

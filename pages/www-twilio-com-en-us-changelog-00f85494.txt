@@ -489,6 +489,38 @@ WhatsApp Business API
 Clear all filters
 See results
 Clear all filters
+Dec 17, 2026
+Lookup
+Lookup Sim Swap Public Beta is now available!
+As of December 18, 2026 the Lookup Sim Swap Public Beta is now available!
+Lookup SIM Swap, available as the sim_swap package in the Lookup v2 API, tells you whether the SIM card tied to a phone number has recently changed. A recent SIM change can signal account takeover, so you can check it before high-risk actions such as logins or payments.
+Additional Documentation on this feature can be found here .
+Learn more
+Dec 17, 2026
+Lookup Bulk Public Beta is now available!
+As of December 18, 2026 the Lookup Bulk Public Beta is now available!
+Lookup Bulk lets you run Lookup on a file of phone numbers in a single request instead of one number at a time. Upload your file as an asynchronous Job, and Twilio returns the Lookup results when the Job completes.
+Additional Documentation on this feature can be found here .
+Learn more
+Dec 17, 2026
+Twilio Platform
+Segment
+Global
+Redesigned Twilio Status Page with regional views is now available
+The redesigned Twilio Status Page is now live at status.twilio.com . You can now see which products and regions an incident affects at a glance.
+Learn more
+Dec 17, 2026
+GA
+Elastic SIP trunking
+Voice API
+Secure SIP (TLS) PCAPs are now available for download in Twilio Console
+Twilio SIP PCAPs for Voice calls using Secure Signaling (TLS) are now available for download in your Twilio Console.
+Learn more
+Dec 17, 2026
+Industry Insights
+IP Access Control Lists are now generally available with Twilio Security Edition and Enterprise Edition
+IP Access Control Lists (IP ACL) are now generally available as part of Twilio Security Edition and Enterprise Edition. IP ACL lets account owners limit API access to their Twilio account to a list of trusted IP addresses.
+Learn more
 Dec 15, 2026
 Twilio Platform
 Industry Insights
@@ -519,47 +551,6 @@ Beta
 New Connectors and Webhook Security Enhancements in Twilio Data Destinations
 We’re excited to share the latest updates to the Twilio Data Destinations Private Beta , giving you more ways to connect your communications data and stronger security for your webhook integrations.
 With this release, you can stream real-time events across your Twilio products into 5 additional out-of-the-box third party connectors, bringing our total catalog to 23 native connectors .. We’ve also upgraded our Webhook destination to support shared key signature validation using SHA-1 and SHA-256. You can now verify the authenticity of incoming payloads and ensure your event streams are protected with standard cryptographic checks.
-Learn more
-Dec 08, 2026
-Programmable Messaging API
-Messaging
-Rich Communication Services
-RCS View Location, Share Location, and Request Location suggestions are now available in Content Templates
-Twilio now supports new interactive action buttons for RCS: View Location , Request Location , and Calendar Event. These new actions make it easier to share store pins, collect user coordinates for deliveries, and let customers save appointments straight to their device calendars in a single tap. For setup details and payload specifications, see the our documentation .
-Learn more
-Dec 08, 2026
-Programmable Messaging API
-Messaging
-WhatsApp Business API
-Boletos, Payment Links, and Pix features are now fully supported on WhatsApp
-Twilio now supports expanded payment capabilities for WhatsApp, adding Boletos and Payment Links to twilio/pay alongside new Pix , Payment Link , and Boleto interactive actions in whatsapp/card. These updates give businesses flexible ways to request payments, share checkout links, and let customers complete transactions seamlessly within a WhatsApp conversation. For setup details and payload specifications, see the Twilio Pay and WhatsApp Card documentation.
-Learn more
-Dec 04, 2026
-Programmable Messaging API
-WhatsApp Business API
-Media is now available on WhatsApp Direct Send
-WhatsApp Utility Direct Send now supports media on Twilio! Send images, PDFs, and videos in transactional alerts without waiting for template approvals.
-To learn more about sending WhatsApp messages without requiring preapproval see Direct Send documentation here .
-Learn more
-Dec 04, 2026
-Studio
-Conversation Relay
-Conversation Orchestrator
-Studio's ConversationRelay widget now supports Application Reconnect and Conversation Orchestrator
-The Run ConversationRelay widget in Studio now supports Application Reconnect, Conversation Orchestrator, and Echo Prompt Filtering.
-Learn more
-Dec 03, 2026
-Beta
-Flex
-Conversation Memory
-Surface Customer Profile Traits from Twilio Conversation Memory directly in Twilio Flex
-We’re excited to announce that Profiles in Flex enabled by Conversation Memory is now available in public beta. Flex customers can bring the customer profile traits they keep in Twilio Conversation Memory into Flex for voice and messaging tasks.
-This release includes:
-Profile traits in Flex SDK and Flex UI. Flex UI 2.19.0 and later displays the traits of the profile attached to the task. Customers who build their own agent experience can read the same profile with the Flex SDK GetMemoryProfile action in Flex SDK 4.3.0
-Profile lookup in Studio. Add Studio’s Resolve Profile widget before Send to Flex. When Studio finds exactly one profile, Flex fetches that profile’s traits for the task.
-Channel support. Voice, SMS, WhatsApp, email, and Webchat.
-Flexible data sources. Load profiles by CSV upload, the Profile API, CRM, data warehouse or a one-way sync of traits from Segment CDP. A Conversation Memory store is required although Conversation Orchestrator is optional.
-To learn more about setup, please see the setup guide .
 Learn more
 Loading
 Error: Unable to load changelog

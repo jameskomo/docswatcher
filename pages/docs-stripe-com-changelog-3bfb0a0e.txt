@@ -79,6 +79,92 @@ Generally available
 Public preview
 Endive
 Learn what's changing in Endive
+2026-12-16.endive
+Payments
+Change
+Products
+Adds Arabic and Hebrew locales to hosted Checkout
+Checkout
+Makes us_bank_account.token parameter generally available
+Financial Connections + 1 more
+Adds appeal method to the Dispute object
+Payments
+Adds the Klarna dispute ID to the Dispute object
+Payments
+Adds documented bank transfer types
+Payments
+Adds the Link card funding source group to the Charge, PaymentAttemptRecord, and PaymentRecord objects
+Payments
+Adds Wero payment capability to the Accounts v2 API
+Payments
+Adds support for Wero, a pan-European payment method
+Payments + 2 more
+Connect
+Change
+Products
+Adds settlement currency management to the Balance Settings API
+Affects all products
+Adds reject and unreject methods to Accounts v2
+Connect
+Adds support for proof of registration when creating v1 Accounts
+Connect
+Adds support for non-controlled connected accounts in the Accounts v2 API
+Connect
+Makes the Signals API generally available
+Radar + 1 more
+Billing
+Change
+Products
+Adds an error code for invalid billing cycle anchor timestamp
+Billing
+Adds subscription collection details
+Billing
+Elements
+Change
+Products
+Adds BLIK support for deferred payments in the Payment Element
+Elements + 1 more
+Adds phone number collection to the Address Element in Checkout Sessions
+Elements + 1 more
+Adds error results to Elements updates
+Elements
+Payouts and Treasury
+Change
+Products
+Adds SEPA Instant network support for Global Payouts
+Treasury
+Adds a specific failure reason for transaction limit errors on Payout Intents
+Payouts
+Makes card Payout Method creation using Outbound Setup Intents generally available
+Payouts + 1 more
+Terminal
+Change
+Products
+Adds a seconds-based timestamp for when a Terminal reader last reported to Stripe
+Terminal
+Makes Terminal app deployment by API generally available
+Terminal
+Additional updates
+Change
+Products
+Adds browser binding to Customer Portal Configurations
+Billing
+Adds support for creating disabled event destinations
+Affects all products
+Adds Australia Post as an Issuing card shipping carrier
+Issuing
+Adds semantic events
+Billing + 13 more
+Adds a Radar free trial indicator to Payment Intents and Setup Intents
+Radar + 1 more
+Adds a read-only collection threshold property to reserve plans
+Affects all products
+Add name_verification outcome to Payment Evaluations
+Radar
+Adds card testing and bot signals to the Payment Evaluations API
+Radar
+Makes Pix bank transaction and QR code properties generally available
+Payments
 2026-11-18.endive
 Payments
 Change

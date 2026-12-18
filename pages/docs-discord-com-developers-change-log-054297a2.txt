@@ -28,6 +28,17 @@ Change Log
 Copy page Copy page
 Discover the latest updates, new features, and bug fixes on the Discord Developer Platform. To join in on the conversation, join the Discord Developers Server .
 Copy page Copy page
+December 17, 2026
+Interactions Components
+Overflow Menus, Collapsibles, Color Pickers, and Thumbnail Sizes
+We’re introducing new components for messages and modals, along with a new way to size Thumbnails.
+The New Components
+Overflow Menu : A button that opens a menu of up to 8 grouped Menu Action Items . Overflow Menus can be placed in Action Rows alongside Buttons or as a Section accessory.
+Collapsible : A layout component with items that users can expand to show or collapse to hide the components inside them.
+Color Picker : A modal component for choosing a color, returned to your app as an RGB integer. Color Pickers must be placed inside a Label .
+Overflow Menus and Collapsibles require the IS_COMPONENTS_V2 message flag .
+Thumbnail Sizes
+Thumbnails have a new size field to control how large they display. The default size is responsive and displays smaller on narrower layouts, such as on mobile.
 December 14, 2026
 Discord Social SDK
 Discord Social SDK hotfixes: 1.11.25595, 1.10.25569, 1.9.25582
