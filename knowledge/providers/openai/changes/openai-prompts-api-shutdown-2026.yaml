@@ -27,4 +27,4 @@ migration:
     Export stored prompts and inline them in code or a config file under
     version control.
 
-status: active
+status: expired
