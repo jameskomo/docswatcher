@@ -489,6 +489,23 @@ WhatsApp Business API
 Clear all filters
 See results
 Clear all filters
+Dec 18, 2026
+Flex
+Conversation Intelligence
+Conversation Orchestrator
+Agent Connect
+Industry Insights
+Conversation Relay
+Conversation Memory
+Twilio Conversations, Redaction Configuration, Video Media SDK, and Salesforce Service Cloud Voice are now HIPAA Eligible
+The following Twilio products are now eligible for use in applications that handle protected health information (PHI) under the Health Insurance Portability and Accountability Act (HIPAA).
+Learn more
+Dec 18, 2026
+GA
+Video API
+Twilio Video Media SDK for Node.js is now GA
+The Twilio Video Media SDK for Node.js is now Generally Available and is a HIPAA Eligible Service . Your server-side app can join a Video Group Room as a participant and work with decoded audio and video frames, so you can run AI and media processing such as transcription, computer vision, or compliance monitoring on your own infrastructure, without the overhead of a headless browser.
+Learn more
 Dec 17, 2026
 Lookup
 Lookup Sim Swap Public Beta is now available!
@@ -538,19 +555,6 @@ Elastic SIP trunking
 Voice API
 Elastic SIP Trunking and Programmable Voice SIP now support HD audio (AMR-WB) in Public Beta
 Elastic SIP Trunking and Programmable Voice SIP now support HD audio (AMR-WB) in Public Beta, delivering higher-quality audio for Voice AI use cases.
-Learn more
-Dec 10, 2026
-GA
-Elastic SIP trunking
-Voice API
-Programmable Voice and Elastic SIP Trunking Calls Per Second (CPS) Changes
-Calls Per Second (CPS) self-service limit via Twilio console has been incresed from 5 to 15 CPS.
-Learn more
-Dec 09, 2026
-Beta
-New Connectors and Webhook Security Enhancements in Twilio Data Destinations
-We’re excited to share the latest updates to the Twilio Data Destinations Private Beta , giving you more ways to connect your communications data and stronger security for your webhook integrations.
-With this release, you can stream real-time events across your Twilio products into 5 additional out-of-the-box third party connectors, bringing our total catalog to 23 native connectors .. We’ve also upgraded our Webhook destination to support shared key signature validation using SHA-1 and SHA-256. You can now verify the authenticity of incoming payloads and ensure your event streams are protected with standard cryptographic checks.
 Learn more
 Loading
 Error: Unable to load changelog

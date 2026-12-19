@@ -199,10 +199,78 @@ Admin .NET
 Admin Dart (experimental)
 0.5.0
 Firebase CLI
-15.40.0
+16.0.1
 Firebase Studio
 See notes
+December 18, 2026
+Firebase AI Logic
+Firebase AI Logic supports the latest Gemini stable
+model gemini-helium , a refresh of gemini-4-hydrogen . You can
+directly access this model in your mobile or web app
+via either the Gemini Developer API (free tier) or the
+Agent Platform Gemini API (formerly Vertex AI) .
+Short-term availability : For the Agent Platform Gemini API (formerly Vertex AI) ,
+gemini-helium is a
+short-term availability model .
+To avoid service disruptions when models are updated, we strongly recommend
+using
+Firebase Remote Config
+or
+server prompt templates
+to dynamically manage the model name in your app.
+Regional availability ( Agent Platform Gemini API (formerly Vertex AI) ) : Check
+supported locations for
+gemini-helium , as regional availability can differ from earlier models.
+Thinking levels
+( HIGH default, MINIMAL supported, thinkingBudget not supported) :
+Supported
+thinking levels for
+Firebase AI Logic are MINIMAL , LOW , MEDIUM , and HIGH
+(default). Note that MINIMAL is new compared to gemini-4-hydrogen ,
+and Firebase AI Logic does not currently support XHIGH for any
+model.
+Default thinking level is HIGH , which may increase latency and token
+usage. Instead, depending on your app's use case, consider explicitly
+setting thinkingLevel to LOW or MINIMAL .
+Like all the latest Gemini models, thinkingBudget is
+not supported. There's no backwards-compatibility; the request
+will fail with a 400 error.
+Context caching :
+Like all the latest Gemini models,
+implicit caching is
+supported, but explicit caching is not supported.
+Token limits & unsupported parameters :
+Input token limit ( 1,048,576 ) and single-segment output token limit
+( 65,536 for both streaming and non-streaming requests) match
+gemini-4-hydrogen . Firebase AI Logic does not yet support the
+"long decode" capability.
+Like all the latest Gemini models, sampling parameters
+( temperature , topP , topK ) are ignored, and frequencyPenalty ,
+presencePenalty , and candidateCount fail with a 400 error.
+Cloud Functions
+Version 7.4.1 of the Firebase SDK for Cloud Functions ( firebase-functions ) includes bug
+fixes.
+Removed the unsupported url property from HttpAction so HTTP
+lifecycle hooks only target functions declared in the same codebase
+( #2012 ).
+Fixed an issue where callable and task queue functions logged the
+request body when data was missing
+( #1991 ).
+Fixed an issue where malformed requests to callable, task queue,
+and Firebase Authentication blocking functions were logged at error severity
+( #1974 ).
+Fixed an issue where a function kept its secret bindings after the
+secrets option was removed and the function was redeployed
+( #1968 ).
 December 17, 2026
+Firebase CLI (v16.0.1)
+The latest
+Firebase CLI (v16.0.1) is now
+available. This version temporarily restores the crashlytics:connect
+Crashlytics MCP prompt and fixes Application Default Credentials
+authentication in the standalone binary.
+To use the Firebase CLI in your development environment,
+set up or update the CLI .
 Cloud Functions
 Version 4.0.0 of the Cloud Functions Test SDK ( firebase-functions-test )
 contains breaking changes as well as dependency updates and bug fixes.
@@ -279,6 +347,18 @@ in firebase.json or lazy-load modules inside handlers with dynamic
 import() . For details and Node.js/TypeScript examples, see
 lazy-load dependencies .
 December 16, 2026
+Firebase CLI (v16.0.0)
+Breaking changes: The latest
+Firebase CLI (v16.0.0) is now
+available. This major release removes support for Node.js 20 and Java
+versions prior to 25 for running emulators, removes Extensions from
+firebase init and deprecates ext commands, removes canned MCP prompts in
+favor of agent skills, updates the Cloud Firestore and
+Firebase SQL Connect emulators, and includes breaking changes and fixes
+for Cloud Functions , Firebase Hosting , Crashlytics , and
+Cloud Storage .
+To use the Firebase CLI in your development environment,
+set up or update the CLI .
 Cloud Firestore
 The maximum document size for Cloud Firestore Enterprise
 edition databases has been increased to 16 MiB.

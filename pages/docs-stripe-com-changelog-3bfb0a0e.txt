@@ -73,6 +73,7 @@ Set up agent
 Breaking changes Product
 Category
 All
+SDK
 Relevant changes only
 Sign in to see changes related to APIs your account uses.
 Generally available
@@ -157,6 +158,8 @@ Adds semantic events
 Billing + 13 more
 Adds a Radar free trial indicator to Payment Intents and Setup Intents
 Radar + 1 more
+Adds support for Serbian JMBG as an ID number type in the Accounts v2 and Persons v2 APIs
+Affects all products
 Adds a read-only collection threshold property to reserve plans
 Affects all products
 Add name_verification outcome to Payment Evaluations

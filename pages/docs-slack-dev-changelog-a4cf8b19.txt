@@ -6,6 +6,8 @@ MANAGE APPS
 Slack developer changelog
 🏷️ View all tags
 2026
+Release: Slack CLI v4.17.0
+Release: Slack Skills Plugin v1.9.2
 Block Kit reference docs refresh
 Static select menus: new show_search_input field, and the default changes in January 2027
 New Slack MCP server tools for pinned messages
@@ -282,6 +284,26 @@ Subscribe to the changelog!
 Get real-time notifications about new features, improvements, and bug fixes directly in your preferred feed reader.
 RSS (opens in new tab)
 Atom (opens in new tab)
+Release: Slack CLI v4.17.0
+December 18, 2026
+You can now send feedback straight to the Slack Platform team from the CLI, link an existing app without prompts, and more:
+We've updated the slack feedback command so it can send your feedback straight to the Slack Platform team. Write a message with --message , add a --type of comment , issue , idea , or praise , and add details with --field key=value , like slack feedback --message "The deploy error didn't say which manifest field was wrong" --type issue --field command=deploy . Or run slack feedback and choose "Send feedback through the Slack CLI". You can send up to 20 messages a day. The --name and --no-prompt flags are deprecated: use --force to skip prompts.
+We've updated how commands link an existing app:
+The slack init command no longer asks "Do you want to add an existing app?". Pass --app with an app ID, or --environment , to link an existing app while initializing, and add --team and --environment to skip the remaining prompts, like slack init --app A0123456789 --team T0123456789 --environment local . If the app can't be linked, the command exits with the error and suggests the slack app link command, since the project is already initialized.
+The slack app link , slack create --app , and slack init --app commands now use the --token flag to find the app's team instead of prompting you to select a team from saved logins, so linking works in CI without a login, and slack create --app updates manifest.json from app settings with that token. Passing a --team that doesn't match the token's team now errors.
+The slack create command now accepts the --environment flag in any case, like slack app link , and rejects deploy before creating the project, since only local and deployed can link an app.
+We fixed an issue where the get-hooks hook of a new Python project didn't run on Windows, where virtual environments don't include python3 . The slack create and slack init commands now add python -m slack_cli_hooks.hooks.get_hooks to a new Python project's .slack/hooks.json , and projects that already have a .slack/hooks.json keep their hooks.
+We fixed an issue where slack create --subdir / returned an error that the path must be relative on Windows. It now creates the project from the root of the template, like it does on macOS and Linux.
+We fixed an issue where the slack run command exited with a local_app_run_clean_exit error when the connection to Slack closed cleanly. It now exits successfully.
+Tags:
+Release
+Slack CLI
+Release: Slack Skills Plugin v1.9.2
+December 18, 2026
+Your agent no longer schedules a Slack message twice while it waits to post. The slack-messaging skill now tells your agent that a pending scheduled message doesn't show up in channel reads, thread reads, or search until it posts, so a reply that isn't there yet isn't taken as never sent. Your agent tells you what it scheduled and for when instead, and asks you to check Drafts & sent → Scheduled in Slack.
+Tags:
+Release
+Slack Skills Plugin
 Block Kit reference docs refresh
 December 16, 2026
 The Block Kit reference docs got a glow up!
@@ -306,7 +328,7 @@ Menus that set show_search_input
 Other select menus: multi_static_select , external_select , users_select , conversations_select , and channels_select
 The Slack mobile apps, which don't use show_search_input and keep their current select menus
 What you can do ​
-If your users search long lists of static options, set the new show_search_input field to true . The field is available now, so you can add it before the change reaches your users.
+If your users search long lists of static options, set the new show_search_input field to true . The field is available now, so you can add it before the change reaches your users. Support for the field starts with @slack/types@3.6.0 for the Node Slack SDK, Python Slack SDK v3.53.0 , and Java Slack SDK v1.61.0 .
 {
 "type" : "static_select" ,
 "action_id" : "office_select" ,
