@@ -110,7 +110,6 @@ Admin Python Release Notes
 Admin Go Release Notes
 Admin .NET Release Notes
 Admin Dart Release Notes
-Security Rules Release Notes
 Firebase CLI Release Notes
 Firebase Studio Release Notes
 Policies for changes and versioning
