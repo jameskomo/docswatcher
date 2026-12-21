@@ -50,7 +50,7 @@ June 6, 2021
 HypeTrain API pagination
 API
 2
-472
+473
 December 23, 2020
 Get all users that contributed to a Hype Train
 API
