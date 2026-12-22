@@ -146,6 +146,8 @@ You can continue to use the marketing calendar in HubSpot .
 Contact lists v1
 April 30, 2026
 Create and manage contact lists with the latest lists API . Learn more in the changelog announcement .
+Was this section helpful?
+Yes No
 Deprecated APIs
 The legacy endpoints listed below will not be getting a version update. These endpoints are functional and stable, but won’t be updated beyond their current version. HubSpot will continue to support them for the foreseeable future and will announce any future changes with ample notice on HubSpot’s Developer Changelog .
 API
@@ -157,6 +159,8 @@ GET /broadcast/v1/broadcasts
 GET /broadcast/v1/broadcasts/:broadcast_guid
 POST /broadcast/v1/broadcasts
 DELETE /broadcast/v1/broadcasts/:broadcast_guid
+Was this section helpful?
+Yes No
 Last modified on September 3, 2026
 Was this page helpful?
 Yes No

@@ -56,10 +56,14 @@ What's new
 Improvement
 Security
 Deprecation
-all (128)
+all (129)
 type
 tag
 December 2026
+December 21, 2026
+Major release Models API
+Voxtral 3.1 audio model family in Public Preview
+Learn more
 December 17, 2026
 Major release Models API
 Mistral 5 Nano and Mistral 5 Flash in Public Preview

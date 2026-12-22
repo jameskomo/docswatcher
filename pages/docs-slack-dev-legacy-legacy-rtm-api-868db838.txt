@@ -3,24 +3,45 @@ Skip to main content
 Guides Reference Samples Tools
 Changelog Dev Program
 MANAGE APPS
+Start here
 Quickstart
-Resources
-Slack platform concepts
-AI in Slack
-APIs
-App management
+Build with AI tools
+Slack MCP and Skills Plugin
+Prompt library
+Platform overview
+Plan
+Design
+Slack APIs
+Security best practices
+Set up
+Create an app
 App manifests
-Admin resources
+Receive events
 Authentication
-Block Kit
-Enterprise
-Enterprise Search for apps
-GovSlack
-Interactivity
-Messaging
-Slack Marketplace
-Surfaces
+Build with AI
+Slack agents
+Slack Code
+Slackbot skills
+MCP
+AI integrations
+Add features
+Messages
+Web API
+Interfaces
+Connect your service
 Workflows
+Deploy & share
+Hosting Slack apps
+App lifecycle & distribution
+Add to Slack
+Onboarding users to your app
+Slack Marketplace
+Administer
+Managing governance and trust
+Admin resources
+Enterprise
+GovSlack
+Resources
 Legacy
 Legacy classic app migration
 Legacy authentication

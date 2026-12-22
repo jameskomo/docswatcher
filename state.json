@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "lastRun": "2026-12-21",
+  "lastRun": "2026-12-22",
   "urls": {
     "https://ai.google.dev/gemini-api/docs/deprecations": {
       "hash": "3726e463c81c81cbd41bf5a7f7e9be452be811ac52d20337a44d2f5309d85640",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
       "unreadableReported": false
     },
     "https://aws.amazon.com/blogs/developer/": {
-      "hash": "e5357029c008ba3ad903d61b55af6ea634cc3036c6aafc9175c048d6d60c618c",
-      "fetched": "2026-12-21",
+      "hash": "da1440996d79462545edfd2aeafeb295a93bddf81143a80360f067131184d22e",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -20,7 +20,7 @@
     },
     "https://aws.amazon.com/blogs/developer/announcing-end-of-support-for-aws-sdk-for-go-v1-on-july-31-2025/": {
       "hash": "6f108031fdc38b5a68c1853db217442a0e84f873d511dc65aeb4a5d05e638ea1",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -28,7 +28,7 @@
     },
     "https://aws.amazon.com/blogs/developer/announcing-end-of-support-for-aws-sdk-for-java-v1-x-on-december-31-2025/": {
       "hash": "ef5db985d887acb102eed45a4a36e3684fda178f6136bfedfbc8333ce75660c2",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -36,7 +36,7 @@
     },
     "https://aws.amazon.com/blogs/developer/announcing-end-of-support-for-aws-sdk-for-javascript-v2/": {
       "hash": "e65cb0cf4b1a74faa9eb2956de739dfdb7ce8c42a1fce9495c43eba800757c57",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -44,7 +44,7 @@
     },
     "https://dev.twitch.tv/docs/api/reference/": {
       "hash": "c3be6883dcbe1dbffb9e4401377b7fc74b53ee164680b79c988922571a4a2561",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -52,7 +52,7 @@
     },
     "https://dev.twitch.tv/docs/change-log/": {
       "hash": "4005b4fd6516943e2548733bde4ca59a2bd9a4890e35d6a4df4a4b89965f38e7",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -60,30 +60,30 @@
     },
     "https://dev.twitch.tv/docs/change-log/product-lifecycle/": {
       "hash": "e3f82356e1fbff3cd6f32b779d91f9054ed181de63f54bff655eeae1995c9396",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
       "unreadableReported": false
     },
     "https://devcommunity.x.com/t/deprecating-the-v1-1-media-upload-endpoints/238196": {
-      "failures": 89,
+      "failures": 90,
       "lastError": "HTTP 403",
-      "lastTried": "2026-12-21"
+      "lastTried": "2026-12-22"
     },
     "https://devcommunity.x.com/t/deprecation-of-account-activity-replay-endpoint/260354": {
-      "failures": 89,
+      "failures": 90,
       "lastError": "HTTP 403",
-      "lastTried": "2026-12-21"
+      "lastTried": "2026-12-22"
     },
     "https://devcommunity.x.com/t/media-upload-endpoints-update-and-extended-migration-deadline/241818": {
-      "failures": 89,
+      "failures": 90,
       "lastError": "HTTP 403",
-      "lastTried": "2026-12-21"
+      "lastTried": "2026-12-22"
     },
     "https://developer.paypal.com/api/deprecated/invoicing/v1": {
       "hash": "c03e973db03d50338052f948b2214e60690f161c8c4e87f003eaa5195ff80da5",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -91,7 +91,7 @@
     },
     "https://developer.paypal.com/api/deprecated/partner-referrals/v1": {
       "hash": "48a12ab2f38d34de0f537ffd7466fdbd8cde568ffe419cad87e57f7db19d42ef",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -99,7 +99,7 @@
     },
     "https://developer.paypal.com/api/deprecated/payments.billing-agreements/v1": {
       "hash": "2b3e8c23682b492bb45fe9b7a77ec64816880f784a70b4bbc6d450167f618528",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -107,7 +107,7 @@
     },
     "https://developer.paypal.com/api/deprecated/payments.billing-plans/v1": {
       "hash": "f22411d404f598e1d135c788f5ab6f10062222f931d55a3ffb079b5692e81170",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -115,7 +115,7 @@
     },
     "https://developer.paypal.com/api/deprecated/payments/v1": {
       "hash": "c8aafb32c3fc2e6fedfe4c6c70413d1f7a00600b873e5a803c64abfeb3a3c625",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -123,7 +123,7 @@
     },
     "https://developer.paypal.com/api/rest/deprecated-resources/": {
       "hash": "a6c7110864e5e0ab3eaf235257e3d99f01c30deaf626627b2b8aa63abda925d9",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -131,7 +131,7 @@
     },
     "https://developer.paypal.com/community/blog/navigating-paypal-server-sdks/": {
       "hash": "c9976fa56e688b28f9bae17cab4dfe64f6382c138ffd8ec1ad775533cfffe501",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -139,7 +139,7 @@
     },
     "https://developer.paypal.com/v4-v6": {
       "hash": "9fc7977155f84dc1d26923f0a3af168e815f0c7090171eecb3ca4d899dfb6835",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -147,7 +147,7 @@
     },
     "https://developer.squareup.com/docs/changelog/connect": {
       "hash": "fa182724d1ae031a1f76e323e296716be638ad0348e5f3c307ff395d29b0f776",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -155,7 +155,7 @@
     },
     "https://developer.squareup.com/docs/changelog/connect-logs/2023-07-06": {
       "hash": "23066569f060e9cb8c8e5e5e27d0262da416df5f886647cdf261b5921bac3f3b",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -163,7 +163,7 @@
     },
     "https://developer.squareup.com/docs/changelog/connect-logs/2024-04-17": {
       "hash": "8ad743d35a4b6cf535d60570ba090f35b0bffbd9b0e9534f5c37be1f6a822920",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -171,7 +171,7 @@
     },
     "https://developer.squareup.com/docs/changelog/connect-logs/2025-05-21": {
       "hash": "03374f07d068b4666c792d79522e3f8971cfb728a51e057b78038bdf748b7d41",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -179,7 +179,7 @@
     },
     "https://developer.squareup.com/docs/changelog/connect-logs/2026-09-16": {
       "hash": "8f6b96e7bb6cade21b64b4fbf8bbde5808a95ce8c8c294cf6d0261ee2ba1b5b2",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -187,7 +187,7 @@
     },
     "https://developer.squareup.com/docs/labor-api/what-it-does": {
       "hash": "870038e06eaedd14761029afab2ecca12512eb7129280ef2ba303aa01ff7ecaa",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -195,7 +195,7 @@
     },
     "https://developer.squareup.com/docs/migrate-from-v1": {
       "hash": "b0c9e7062568271caeea074e48dba5ae89ae1e121e987e10ccc5dd2328b22983",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -203,7 +203,7 @@
     },
     "https://developer.squareup.com/docs/migrate-from-v1/guides/v1-payments": {
       "hash": "3b08bbd09ed638e7ad40d9f08f1f233ac2e31422185799cb47ed4688e24db10a",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -211,7 +211,7 @@
     },
     "https://developer.squareup.com/docs/oauth-api/migrate-to-refresh-tokens": {
       "hash": "384ad4e23c965304954b773a36ffc21c4b9c375ccb62b2f064a9a76ab64169fd",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -219,7 +219,7 @@
     },
     "https://developer.squareup.com/docs/payments-api/migrate-from-transactions-api": {
       "hash": "a16028e6c6cd9fe384909b05323df02b53bbc78623d5abc5a644292c58364b16",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -227,7 +227,7 @@
     },
     "https://developers.facebook.com/docs/graph-api/changelog/version26.0": {
       "hash": "e36fd66d901d1d35fe03796de75126a1b566800e32ea55468ea3808b9304fb42",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -235,7 +235,7 @@
     },
     "https://developers.facebook.com/docs/graph-api/changelog/versions/": {
       "hash": "93df1f0ddec9259d442148838af6f2fecf1794d645ebf17f45ad1c1555d6d747",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -243,7 +243,7 @@
     },
     "https://developers.facebook.com/docs/graph-api/guides/versioning": {
       "hash": "17e7726d292656e85bcf26b0dd21f6001781512ab47173de2881f35fbbccc1b6",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -251,7 +251,7 @@
     },
     "https://developers.facebook.com/docs/marketing-api/marketing-api-changelog/versions": {
       "hash": "01c6dad18698339812e0f5bb9a72d20d88855c4a464d3b1a737633b7b1374630",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -259,7 +259,7 @@
     },
     "https://developers.google.com/gdata/docs/directory": {
       "hash": "579f95e9c04476af159324d29343eb52375bfdecda4f71bc8e61b528d347858d",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -267,7 +267,7 @@
     },
     "https://developers.google.com/maps/deprecations": {
       "hash": "1ac0b468170736b5718e74b102269aa872f3a92ffb0148458629865154fce5ff",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -275,7 +275,7 @@
     },
     "https://developers.google.com/maps/documentation/javascript/releases": {
       "hash": "152e4a3f33545446ef7b06f092fae77be820590a36e94af265d7425903a5dca5",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -283,15 +283,15 @@
     },
     "https://developers.google.com/maps/legacy": {
       "hash": "2645cedfecca2c2a264d182176c3b09c62c72e0edc10b0dbf53893b5233071b7",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
       "unreadableReported": false
     },
     "https://developers.google.com/youtube/v3/revision_history": {
-      "hash": "d4fa7e5a3834ad7163d191c8582bc6c45a81d40a4a7068e8e0eb0b2815476d8d",
-      "fetched": "2026-12-21",
+      "hash": "85df222799ca3ba077762ced9186863935ef287f9d0cd5d7b33981c3e277639b",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -299,7 +299,7 @@
     },
     "https://developers.hubspot.com/changelog": {
       "hash": "9093ddf4923270daf01461da776bc92b82afa9c27367cc06613608d1ed211e6a",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -307,7 +307,7 @@
     },
     "https://developers.hubspot.com/changelog/deprecating-support-for-hubspot-v4-apis": {
       "hash": "a57f6d4305160c3f76acb6fc484dd5435eb5506501cc3d0062289b5d76f1388d",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -315,7 +315,7 @@
     },
     "https://developers.hubspot.com/changelog/extension-contact-lists-api-v1-sunset-moved-to-april-30-2026": {
       "hash": "27d6d0106882da4d241629a991d706804189a793640e1a4b06068a4ecd3058c6",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -323,7 +323,7 @@
     },
     "https://developers.hubspot.com/changelog/legacy-apis-and-legacy-apps-whats-going-unsupported-and-when": {
       "hash": "1a1a178523cdd7ce8844e66d2da69c7afd2cf5b6408f44bd9d1e53eb2172f2af",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -331,23 +331,23 @@
     },
     "https://developers.hubspot.com/changelog/pipelines-api-v1-sunset": {
       "hash": "df64726d965afc092998fd0341ae36bdbfedab5286ed12e893eb11147b979e5a",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
       "unreadableReported": false
     },
     "https://developers.hubspot.com/docs/api-reference/deprecated-apis": {
-      "hash": "d1b810476d44e83da2be53fa5ab575329fd9c45623fcbdc8a29a337bc0195489",
-      "fetched": "2026-12-21",
+      "hash": "673bc855c61a7538e61dac4cff2328895b3148f4aa96bfd737175a06fb83c706",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
       "unreadableReported": false
     },
     "https://developers.openai.com/api/docs/deprecations": {
-      "hash": "0608b47de8d25fb3bcf8be6ec5de8a3b8599e9f275e3fee12c0e4be6a7d95a30",
-      "fetched": "2026-12-21",
+      "hash": "e0b3a0412cd1a4f5cd429f285540581159664f8c0d00856048a3a83c4fea4378",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -355,15 +355,15 @@
     },
     "https://discuss.dev.twitch.com/t/adding-customizable-tags-to-the-twitch-api/42921": {
       "hash": "ae139edd16eefdb0a5292304756528b5d4cbf5ace2d1bf7362e3dab9e871b040",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
       "unreadableReported": false
     },
     "https://discuss.dev.twitch.com/t/deprecation-of-twitch-api-event-endpoints-that-supported-websub-based-webhooks/35137": {
-      "hash": "411d4b2c2ec780a7a6163ccc4ea9ac6afecc7d23c77159ad2ac190b0a98a0393",
-      "fetched": "2026-12-21",
+      "hash": "7bee891d0824ca4f12b6b01cf33f5e4bddc2120c167e6dd1efa160334068677b",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -371,15 +371,15 @@
     },
     "https://discuss.dev.twitch.com/t/deprecation-of-websub-based-webhooks/32152": {
       "hash": "ff320bfae46c3b3abfb377eb933e83a764439bc58a89706ead2e8f31958be76e",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
       "unreadableReported": false
     },
     "https://discuss.dev.twitch.com/t/follows-endpoints-and-eventsub-subscription-type-are-now-available-in-open-beta/43322": {
-      "hash": "b46e7fe024c05687e93bf75f19cd007b1f57f17889926bc5e646283213ce6df9",
-      "fetched": "2026-12-21",
+      "hash": "572c97b7601256bf946059001a1e89aae28e59a0f65de1b83cfbc3ea10507fc2",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -387,23 +387,23 @@
     },
     "https://discuss.dev.twitch.com/t/legacy-badges-endpoint-shutdown-details-and-timeline-june-2023/44621": {
       "hash": "60583e9d6d7e94695ec6a3387aa49438c82aa82d3bd4e46fd8de0e47488df6da",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
       "unreadableReported": false
     },
     "https://discuss.dev.twitch.com/t/legacy-chatters-endpoint-shutdown-details-and-timeline-april-2023/43161": {
-      "hash": "75d1f07f2aca31ac61144e86c5c016670af17aa98bd61823c6788a4a49f165ec",
-      "fetched": "2026-12-21",
+      "hash": "69dbc577fc6af77e834d072fb1f96fdfea075b7fb918820e48ff9cb391ad8796",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
       "unreadableReported": false
     },
     "https://discuss.dev.twitch.com/t/legacy-follows-api-and-eventsub-shutdown-timeline-updated/46769": {
-      "hash": "ef33ca6ad37f149055ade16573dbba9857b46ee307feb65263811c27a2b5642f",
-      "fetched": "2026-12-21",
+      "hash": "60b33c8d7484aa59338ca256a6bccd77bef3e0f3fb6c66de95454f55bd3e9a4a",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -411,7 +411,7 @@
     },
     "https://discuss.dev.twitch.com/t/legacy-get-hype-train-events-api-and-eventsub-hype-train-v1-subscription-types-deprecation-and-withdrawal-timeline/64299": {
       "hash": "5de869a7c7da714d2b75b7b58234a8de422cd4f63066d7557157ad1135d22eb7",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -419,15 +419,15 @@
     },
     "https://discuss.dev.twitch.com/t/legacy-pubsub-deprecation-and-shutdown-timeline/58043": {
       "hash": "7147b85cfed684c5d3819596127d668d456b4379a44ff8fbd93a529f0b4a57c5",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
       "unreadableReported": false
     },
     "https://discuss.dev.twitch.com/t/legacy-twitch-api-v5-shutdown-details-and-timeline/32649": {
-      "hash": "13ef39cf7ef78f445945529e292eedfad4454de9c9ec567b4b7f5a1f175865f7",
-      "fetched": "2026-12-21",
+      "hash": "ef809b9d695379305ab9fdff96dde296c23a817659a9f8822e9abf085d7a5e7f",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -435,7 +435,7 @@
     },
     "https://discuss.dev.twitch.com/t/withdrawal-of-twitch-api-endpoints-for-soundtrack/46021": {
       "hash": "f1b8b38cadb4c9867b491007f1fb91a9d7d51fedbeb88b3bc9ee12fda9c29e1f",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -443,7 +443,7 @@
     },
     "https://docs-v2.paystack.com/docs/changelog/api/": {
       "hash": "2e7d46a44850eee3a1121be3b6d67426ba17cd0fc30b1c05692a2286979a11de",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -451,7 +451,7 @@
     },
     "https://docs.cohere.com/changelog/2025-09-15-major-command-deprecations": {
       "hash": "93a6aadc4fc8a1b3f7c3631b0531a6e8eb4b6f76cb65db7c81fcf8a020f6bccf",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -459,7 +459,7 @@
     },
     "https://docs.cohere.com/changelog/2026-04-04-embed-v2-aya-8b-retirement": {
       "hash": "fcc920432206b7db6ee345069d5054fb7ce0264e3b510160ef17c867bdb8ce67",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -467,23 +467,23 @@
     },
     "https://docs.cohere.com/docs/deprecations": {
       "hash": "b82202f936f5060b405f361a2d9188d51f90e60f5ffe80d9d78ba92a5c059acf",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
       "unreadableReported": false
     },
     "https://docs.discord.com/developers/change-log": {
-      "hash": "1e6aa06acb2cb063dfcacf6b5ee2de3d5acc6bd55b57b4c19e1c359a2ef8b710",
-      "fetched": "2026-12-21",
+      "hash": "d1c6913953f6a68a444f0dbc7b34c1db6fa4123ca894236cc1b4ccb02f6e656e",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
       "unreadableReported": false
     },
     "https://docs.discord.com/developers/reference": {
-      "hash": "c32687c4dcf90c9af2ad9ced3a221a722b604a8329a91c13ea9e5935d9a8f8d6",
-      "fetched": "2026-12-21",
+      "hash": "27271ab236c6fb3faa4e884f6a9444b5507b488733ea99983e64cc198f8d718e",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -491,7 +491,7 @@
     },
     "https://docs.github.com/en/rest/about-the-rest-api/api-versions": {
       "hash": "e0f4de5816772624b2a202ed65c0b462cd71771e056a9f4a2a16922c61fd15a6",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -499,23 +499,23 @@
     },
     "https://docs.github.com/en/rest/about-the-rest-api/breaking-changes": {
       "hash": "1ab06ec6bb4801afa70c666707f4a2f73115deea8a34746adee34bac9a2614c8",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
       "unreadableReported": false
     },
     "https://docs.mistral.ai/inference/model-lifecycle": {
-      "hash": "637107c52a5c5b35ab9644e69d91a6b70aa273dc4109939063f825e50ddd4192",
-      "fetched": "2026-12-21",
+      "hash": "22edc347986d0a2095d99ef44546555f63c284b35fc1584fd8a850bd091a3a48",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
       "unreadableReported": false
     },
     "https://docs.mistral.ai/models": {
-      "hash": "487dfee7764b5fa5fc612e313a2a74a95b3f403957944b36ddbf4d53d6f8a086",
-      "fetched": "2026-12-21",
+      "hash": "3d2f8699b03cb7348f9d1e9f6f5c25156fc0c9ef0b13861b3c8abea310c4eba3",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -523,47 +523,47 @@
     },
     "https://docs.mistral.ai/openapi.yaml": {
       "hash": "6cb320ba9db6f5e051fe401994d9178d17408a0977ecf794de09661c5cf65c9d",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
       "unreadableReported": false
     },
     "https://docs.mistral.ai/resources/changelogs": {
-      "hash": "f3ba3b368a2673cc272b8aaadb9893ef34e68db92790119e272ca88c59f9f13d",
-      "fetched": "2026-12-21",
+      "hash": "0b46991edb7189f600819b49985187364d96d95ea8b496ac73887e822a637bf2",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
       "unreadableReported": false
     },
     "https://docs.slack.dev/changelog": {
-      "hash": "196bb72af73c4c8259de90b7c947f78a3b1d7fcf62c0c9cd42ab636e1400eee9",
-      "fetched": "2026-12-21",
+      "hash": "0ec08b15dbd90c8df9b909f5d919fa827a69ba8aa45e283eee7e788338edaae9",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
       "unreadableReported": false
     },
     "https://docs.slack.dev/changelog/2024-09-legacy-custom-bots-classic-apps-deprecation/": {
-      "hash": "b8c7890793fea84c446d498cf50381f636a40ce4064abe2fe1112056c68f108c",
-      "fetched": "2026-12-21",
+      "hash": "2e7f23d2aab70ee06f7950b27c624ccc42130e2429564a08e6aaeb8beb5abcd6",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
       "unreadableReported": false
     },
     "https://docs.slack.dev/changelog/2025/03/17/files-upload-extension/": {
-      "hash": "cadab3eaedfa168666cc868fd6073d7df68a11d33834c1ad38525682fa9f0570",
-      "fetched": "2026-12-21",
+      "hash": "5b1ad07cf5a7ac8428a4f25b807145a4cfaf3f6f5e57a527ff88038f5e3e06d4",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
       "unreadableReported": false
     },
     "https://docs.slack.dev/legacy/legacy-rtm-api": {
-      "hash": "296d8f019dee99b92c83e546f9aefca6bbaa1ef0739931eb1d970e349fbfd5a6",
-      "fetched": "2026-12-21",
+      "hash": "19ca135d8efb0d2735ddf85d3d59ea941eaa4a105d546f9ca351458684c2b177",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -571,7 +571,7 @@
     },
     "https://docs.slack.dev/reference/methods/files.upload": {
       "hash": "f9bb4f76a529c9241f761be5fe18ef7274e15454d215f4ebeeec90eb69f53c4c",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -579,7 +579,7 @@
     },
     "https://docs.stripe.com/changelog": {
       "hash": "d8af47e9dfa3e19938c50bc8296723233762cb2851f8bfd497c7e30eeb612ae0",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -587,15 +587,15 @@
     },
     "https://docs.stripe.com/sources": {
       "hash": "490d1ae2441199cc0f7da13d425b873d1577a10d22fa334273dcf5edb935acc4",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
       "unreadableReported": false
     },
     "https://docs.x.com/changelog": {
-      "hash": "1a00daaa3d2b9946085de58247284493acc8756a09a29c1a2285b66f831fbddd",
-      "fetched": "2026-12-21",
+      "hash": "66938a02083fde9c1f621ac4b0de12ac24008d2d032881d512e1ae3814a5ce94",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -603,7 +603,7 @@
     },
     "https://docs.x.com/x-api/migrate/x-api-endpoint-map": {
       "hash": "a29d9f46a7fbc726e93dba31da92fccad2b3148f701151527a52e452279a233a",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -611,7 +611,7 @@
     },
     "https://docs.x.com/x-api/posts/search/migrate/overview": {
       "hash": "909e9e8a90ca9b634c843fdbc01412dafff8cb66672bc2ea2e4f5d1891f425a9",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -619,7 +619,7 @@
     },
     "https://firebase.google.com/support/dynamic-links-faq": {
       "hash": "5f8a35e302b4903fdbd9c029e7fdccc08944200a9a49c75900d2f92b0376bdf8",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -627,7 +627,7 @@
     },
     "https://firebase.google.com/support/release-notes/admin/node": {
       "hash": "c688a930ba8fa62c0f8df5462e97b0495154bfd0ff4c35edc214abbcf32b4cf1",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -635,7 +635,7 @@
     },
     "https://firebase.google.com/support/release-notes/admin/python": {
       "hash": "6441b34eed8d8de0da05528746ccd6e2111619123081e0e03bf08e51194b8365",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -643,7 +643,7 @@
     },
     "https://firebase.google.com/support/release-notes/android": {
       "hash": "4e01f817a6f0e1a510325eb2f89ade389dd6b45eb4d3dc6ee9d33fbdf8b88dd4",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -651,7 +651,7 @@
     },
     "https://firebase.google.com/support/release-notes/ios": {
       "hash": "83533c5fb8dc1aa6ebb8bc73225f9e050957a5b49aea8c87b38e8dddc6ea83b7",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -659,7 +659,7 @@
     },
     "https://firebase.google.com/support/releases": {
       "hash": "68c922088bdbbeb4a4c76205e02890128eef978a7cb7812e884e968f731ca44c",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -667,15 +667,15 @@
     },
     "https://github.blog/changelog/2023-03-10-changes-to-the-code-search-api/": {
       "hash": "766b3dcb2cd39c318f56a3a9af2f8c613659361f0072a52077da1d2e2b6fc20a",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
       "unreadableReported": false
     },
     "https://github.com/Azure/azure-sdk-for-java/tree/main/sdk/openai/azure-ai-openai": {
-      "hash": "ee5673a09b00ce99062f65d1d6d318fbb0f06c5fe53c26106c13894f38fe0cb5",
-      "fetched": "2026-12-21",
+      "hash": "bcd3e10ff7f20418b1f16bb04ecddffe4d711580d9631e0b32c17dd02327b892",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -683,7 +683,7 @@
     },
     "https://github.com/PaystackHQ/openapi/blob/main/main/resources/transaction/check-authorization.yaml": {
       "hash": "7c54b1b766c7981b151a24b65f90beaf7640690b90cdf7511257d2c32d525162",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -691,15 +691,15 @@
     },
     "https://github.com/square/connect-api-specification/blob/dda6f5bbbaebe9e1c9b851bdd28114de62390209/api.json": {
       "hash": "ee12d217deaa492702295c7bf72df52ff97815adb88c246e0ab95f49d70f8a3c",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
       "unreadableReported": false
     },
     "https://groups.google.com/g/firebase-talk/c/LgY3wx6ehS4": {
-      "hash": "8820ada6bf54b67fef3aa7a4107c71b631cc8d265b2a80772fc1495064a94dc5",
-      "fetched": "2026-12-21",
+      "hash": "4b9119742b949295f53a0dc2ff8a440dcb6487d5e479562a6a4b4b4233783709",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -707,7 +707,7 @@
     },
     "https://help.salesforce.com/s/articleView?id=000389618&language=en_US&type=1": {
       "hash": "c0734e1393e96923cca27077b376667590d190c449324d63625c17bc8d8b5937",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": false,
@@ -715,7 +715,7 @@
     },
     "https://help.salesforce.com/s/articleView?id=005132110&language=en_US&type=1": {
       "hash": "c0734e1393e96923cca27077b376667590d190c449324d63625c17bc8d8b5937",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": false,
@@ -723,7 +723,7 @@
     },
     "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule": {
       "hash": "f833c445333ab9da31bab889e1c6e2238c5e0042d4eee28deb35345de1b98873",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -731,7 +731,7 @@
     },
     "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirements": {
       "hash": "3a12c178d8cac6c8181c870e3c0b02b106bf2926c8c00a7d6c0a1f25ff6a4d47",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -739,7 +739,7 @@
     },
     "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/retired-models": {
       "hash": "e6db0aec7258dc6eaa63e6646a77d56e8b3c3328d3010ea9c211e75ee71e7e61",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -747,7 +747,7 @@
     },
     "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/realtime-audio-preview-api-migration-guide": {
       "hash": "65e6ef60b18f957b74db31af55d96ebef754f70d0d4244b82b88aad0b04cb4a6",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -755,7 +755,7 @@
     },
     "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/archived-recent-changes/2023/marketing-api-changes": {
       "hash": "d066c9952ad184eb7799110a9993e0868205a1c9c1c336400c764672fad435bc",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -763,7 +763,7 @@
     },
     "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations": {
       "hash": "5e6a19f2819cfe1e423d8470fdd3d201211548991913c972f69b34d25c1f4505",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -771,7 +771,7 @@
     },
     "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/recent-changes": {
       "hash": "591a3c453b3ff3d819f524aa00f1177e68dab4e63217961d4cef707c110a1e9b",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -779,7 +779,7 @@
     },
     "https://learn.microsoft.com/en-us/linkedin/marketing/lead-sync/lead-sync-api-migration-guide": {
       "hash": "ae4a7d8fb2546a1de928258eca420505330d200df32a7fe5d806168816937552",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -787,7 +787,7 @@
     },
     "https://learn.microsoft.com/en-us/linkedin/marketing/versioning": {
       "hash": "d7eed6f2687982055901f9f0e3cc890d3f526d2c9ee247040044362b1f28d767",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -795,7 +795,7 @@
     },
     "https://learn.microsoft.com/en-us/previous-versions/azure/foundry-classic/openai/how-to/assistant": {
       "hash": "2e060e943e0e0219bbbb18eb931c474ca9aaf93f4d4d336b7383266043dd53e9",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -803,20 +803,20 @@
     },
     "https://mailchimp.com/developer/release-notes/": {
       "hash": "2301e43e9e331b185a4eac05c4bb600a252f11017387aa4afcabbf8fc13a90a4",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
       "unreadableReported": false
     },
     "https://paystack.com/docs/changelog/api": {
-      "failures": 89,
+      "failures": 90,
       "lastError": "HTTP 403",
-      "lastTried": "2026-12-21"
+      "lastTried": "2026-12-22"
     },
     "https://platform.claude.com/docs/en/about-claude/model-deprecations": {
-      "hash": "85fdc0362c71322880e1e1e67c9a23816c1a551282d2a885e3668655d8a40ccc",
-      "fetched": "2026-12-21",
+      "hash": "698a19b83b4bd4e5348990afce81c3428f0a52c34af6524d5af0ca17ff02d9b1",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -824,15 +824,15 @@
     },
     "https://registry.npmjs.org/@paypal/checkout-server-sdk": {
       "hash": "3deae544fdef572013dd13f64a5411dc25364cf1787d846f0093c0436fa21e63",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
       "unreadableReported": false
     },
     "https://shopify.dev/changelog": {
-      "hash": "bc0d3b32352bfdbb0b6afb2300a258f984987ff6e1e2ad01f839eedde0032d3d",
-      "fetched": "2026-12-21",
+      "hash": "7d4a4d8111ca361b7c31a87cd24d7c87cbc4c912b9d51adc13b87aff708be442",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -840,7 +840,7 @@
     },
     "https://shopify.dev/changelog/automaticdiscounts-query-is-removed-in-api-version-2027-01": {
       "hash": "e06ae6ebd5a00b6329600b2fb5b4d24c114f610dcd1c361339f82901c9977665",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -848,7 +848,7 @@
     },
     "https://shopify.dev/changelog/metafieldinteger-collection-condition-removed-in-api-version-2027-01": {
       "hash": "c17bbe971ba05beb8d7075d05ab444a469a628e723fa5c185c7976a7f521bfa3",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -856,7 +856,7 @@
     },
     "https://shopify.dev/changelog/online-store-script-tags-deprecation": {
       "hash": "579a91833daab9bb7c65334f640b1eb3a98e920f5c1ea99863ff911a085eeca0",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -864,7 +864,7 @@
     },
     "https://shopify.dev/changelog/password-protected-shop-dev-flows-on-shopify-theme-cli-v3-83-x-and-older-to-be-deprecated": {
       "hash": "621a08cf056349337fafbf29d8e1f08dc3d7850730f8e0a758d9af1cedd2768b",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -872,7 +872,7 @@
     },
     "https://shopify.dev/changelog/removed-session-currentsession-staffmemberid-from-pos-ui-extensions-2026-10": {
       "hash": "42595e21a87f1b6685291f3ce2f0d538f3ba217f93754dfd4997d705ea7255d8",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -880,20 +880,20 @@
     },
     "https://shopify.dev/changelog/removing-marketcurrencysettingsupdate-mutation": {
       "hash": "847a6beb672fd9c63a24556591f552e4d73d553feb05ca668a6aed6ca5cc71ef",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
       "unreadableReported": false
     },
     "https://shopify.dev/changelog/setting-includerestofworld-to-true-returns-an-error-in-api-version-2027-01": {
-      "failures": 92,
+      "failures": 93,
       "lastError": "HTTP 404",
-      "lastTried": "2026-12-21"
+      "lastTried": "2026-12-22"
     },
     "https://shopify.dev/docs/api/usage/versioning": {
       "hash": "1e9b5bb5e3d48cce8ab5e51bfb8181f7e8f5e26397bd317dbaecc5d543ae6949",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -903,75 +903,75 @@
       "hash": "92aa702ce0156d2e147e83d5016fb0c004426eacb6ef77140feee0a1837348ff",
       "fetched": "2026-12-08",
       "status": 200,
-      "failures": 13,
+      "failures": 14,
       "readable": true,
       "unreadableReported": false,
       "lastError": "HTTP 429",
-      "lastTried": "2026-12-21"
+      "lastTried": "2026-12-22"
     },
     "https://web.archive.org/web/20260313044925/https://developers.hubspot.com/changelog/upcoming-sunset-v1-lists-api": {
       "hash": "e81002b8333e8e1f973291fd6d399c73fbb0eba991f3eb927eec8834d46c7951",
       "fetched": "2026-12-08",
       "status": 200,
-      "failures": 13,
+      "failures": 14,
       "readable": true,
       "unreadableReported": false,
       "lastError": "HTTP 429",
-      "lastTried": "2026-12-21"
+      "lastTried": "2026-12-22"
     },
     "https://web.archive.org/web/20260313164639/https://mailchimp.com/developer/release-notes/export-api-1-0-and-api-2-0-no-longer-supported/": {
       "hash": "95de2665d00b27aa57316d344bfb3f33415fe0f8b66a4292e5cca1edbbc5eef7",
       "fetched": "2026-12-08",
       "status": 200,
-      "failures": 13,
+      "failures": 14,
       "readable": true,
       "unreadableReported": false,
       "lastError": "HTTP 429",
-      "lastTried": "2026-12-21"
+      "lastTried": "2026-12-22"
     },
     "https://web.archive.org/web/20260328113202/https://learn.microsoft.com/en-us/azure/foundry-classic/openai/how-to/assistant": {
       "hash": "c7c6125bf77f14dda9be47c94a3d839adfab095016bdf5e74a1428c50a50d65b",
       "fetched": "2026-12-08",
       "status": 200,
-      "failures": 13,
+      "failures": 14,
       "readable": true,
       "unreadableReported": false,
       "lastError": "HTTP 429",
-      "lastTried": "2026-12-21"
+      "lastTried": "2026-12-22"
     },
     "https://web.archive.org/web/20260513061138/https://developers.hubspot.com/changelog/final-reminder-sunset-of-v2-owners-api": {
       "hash": "86acfa38842d13def8ba620ba3561ca5b7941f63dc0b638c4f59254320fcc7a7",
       "fetched": "2026-12-08",
       "status": 200,
-      "failures": 13,
+      "failures": 14,
       "readable": true,
       "unreadableReported": false,
       "lastError": "HTTP 429",
-      "lastTried": "2026-12-21"
+      "lastTried": "2026-12-22"
     },
     "https://web.archive.org/web/20260513073931/https://developers.hubspot.com/changelog/upcoming-sunset-hubdb-v1-api-hubdb-v2-api-and-hubdb-javascript-client": {
       "hash": "89c6b390628b426aed70422a974d9fa9430d9fabde0411bdc805157bf9997c83",
       "fetched": "2026-12-08",
       "status": 200,
-      "failures": 13,
+      "failures": 14,
       "readable": true,
       "unreadableReported": false,
       "lastError": "HTTP 429",
-      "lastTried": "2026-12-21"
+      "lastTried": "2026-12-22"
     },
     "https://web.archive.org/web/20261003153319/https://mailchimp.com/developer/marketing/docs/fundamentals/": {
       "hash": "3cc8ad8b1b43bf5fdced659ce1f252722eab8b0f46f0cd2fe0e1e9f96aab5fe1",
       "fetched": "2026-12-08",
       "status": 200,
-      "failures": 13,
+      "failures": 14,
       "readable": true,
       "unreadableReported": false,
       "lastError": "HTTP 429",
-      "lastTried": "2026-12-21"
+      "lastTried": "2026-12-22"
     },
     "https://www.twilio.com/docs/notify/api": {
       "hash": "f69f53a56783643172162d698404110b14ce13fd33e6203df6d8ff2cba293b01",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -979,7 +979,7 @@
     },
     "https://www.twilio.com/docs/sendgrid/for-developers/sending-email/migrating-from-v2-to-v3-mail-send": {
       "hash": "870ca1c2c004c7dcde1e37bd29e036b668c826b26937585eecfc0c10245dd0ad",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -987,7 +987,7 @@
     },
     "https://www.twilio.com/docs/sendgrid/v2-api/mail": {
       "hash": "4952fcb7d3d607f8e93682d78628c3ef30a6ceb72da8b067281a7f33b053d502",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -995,7 +995,7 @@
     },
     "https://www.twilio.com/en-us/changelog": {
       "hash": "8fce607ad841c3de9ce7f0358c7bea1a76bc24535c8607f500a907385145756b",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -1003,7 +1003,7 @@
     },
     "https://www.twilio.com/en-us/changelog/notify-api-end-of-life-further-extension-notice": {
       "hash": "09286f49622ecc3abbdd208b8a711927789db27e319ab59293af527e81b73aa0",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -1011,7 +1011,7 @@
     },
     "https://www.twilio.com/en-us/changelog/programmable-chat-in-flex-reaching-end-of-life-on-june-1--2026": {
       "hash": "822f8235fdf9266f89c7ce9f7a42f1b72c4b72adfa598914883eabc1007871c9",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,
@@ -1019,7 +1019,7 @@
     },
     "https://www.twilio.com/en-us/changelog/segmentation-v1-api-deprecation": {
       "hash": "f07f70ea27807ee5d485a3d9af2411c4635293c913552085eda30b87dd3885e8",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "status": 200,
       "failures": 0,
       "readable": true,

@@ -29,6 +29,14 @@ Copy page Copy page
 Discover the latest updates, new features, and bug fixes on the Discord Developer Platform. To join in on the conversation, join the Discord Developers Server .
 Copy page Copy page
 December 17, 2026
+Discord Social SDK
+Discord Social SDK hotfixes: 1.11.25943, 1.10.25942, 1.9.25944
+New hotfix builds are out for the three latest minor versions. Download them from the Social SDK page in the Developer Portal. Supported console platform SDK versions (GDK, PS4, PS5) are the same as each version’s previous release.
+1.11.25943, 1.10.25942, 1.9.25944
+Windows: fixed a startup crash caused by libuv calling RtlGetVersion without initializing the structure size
+Stability: fixed a possible crash when destroying an SDK client; its event loop now shuts down cleanly on every platform
+Full details are available in the release notes.
+December 17, 2026
 Interactions Components
 Overflow Menus, Collapsibles, Color Pickers, and Thumbnail Sizes
 We’re introducing new components for messages and modals, along with a new way to size Thumbnails.
@@ -1570,18 +1578,18 @@ We are slowly rolling out the message forwarding feature to users. This feature 
 "id" : "1255957733279273083" ,
 "message_reference" : {
 "type" : 1 , // Forward
-...
-}
+// ...
+},
 "message_snapshots" : [
 {
 "message" : {
 "content" : "original message" ,
-"embeds" : [ ... ],
-"attachments" : [ ... ],
-...
+"embeds" : [ /* ... */ ],
+"attachments" : [ /* ... */ ],
+// ...
 }
 ],
-...
+// ...
 }
 We have applied stricter rate limits for this feature based on the following:
 number of forwards sent by the user

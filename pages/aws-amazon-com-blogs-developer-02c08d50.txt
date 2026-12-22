@@ -155,6 +155,9 @@ Home
 Blogs
 Editions
 AWS Developer Tools Blog
+Announcing the developer preview of the AWS SDK for PHP v4
+by Sean O'Brien on 21 DEC 2026 in Announcements , AWS PHP Development , AWS SDK for PHP , Developer Tools , Open Source , PHP Permalink Share
+The AWS SDK for PHP v4 is now available in developer preview. With typed requests, results, and configuration, your editor can autocomplete properties and a static analyzer can catch mistakes before you run your code. You install only the services that you use, and you can run calls concurrently. The v4 SDK provides typed clients […]
 Patch PowerShell functions with customer-managed runtimes on AWS Lambda
 by Jonathan Nunn on 16 DEC 2026 in Advanced (300) , AWS Lambda , Technical How-to Permalink Share
 If you run many PowerShell functions on AWS Lambda without a customer-managed runtime, one PowerShell security patch means redeploying each of them. Customer-managed runtimes are a new Lambda feature that lets your functions share one runtime that you publish. With AWS.ToolExtras.LambdaPSRuntime, you create a PowerShell runtime and patch it with one command. This new open […]
@@ -182,9 +185,6 @@ Today, we are excited to announce Smithy IDL 2.1. With Smithy 2.1, you can use t
 Announcing AWS SDK for .NET 4.1
 by Norm Johanson on 11 NOV 2026 in .NET , Announcements , AWS .NET Development , AWS SDK for .NET , Developer Tools Permalink Share
 In July 2026, we announced our annual minor release cycle for updating the AWS SDK for .NET build targets. Today we’re releasing 4.1, the first release on this schedule. Along with the build target changes, we made dependency changes that improve performance and make the SDK easier to use. If your project targets a version […]
-Updated default retry behavior for AWS SDKs and tools
-by Matthew Miller on 10 NOV 2026 in Announcements , Best Practices , Developer Tools Permalink Share
-In May 2026, we announced an opt-in for updated retry behavior for the AWS SDKs, AWS Command Line Interface (AWS CLI), and AWS Tools for PowerShell. Starting November 10, 2026, the updated behavior is the default, and we have removed the opt-in. Availability varies by SDK and tool. See the SDK availability and GitHub issues […]
 ← Older posts
 Create an AWS account
 Learn
