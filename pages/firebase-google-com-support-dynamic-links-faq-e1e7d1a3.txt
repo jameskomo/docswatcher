@@ -35,9 +35,9 @@ Docs
 Overview
 Fundamentals
 AI
-Build
-Run
-Reference
+Products – Build your app
+Products – Run your app
+API Reference
 Samples
 Community
 Learn
@@ -163,9 +163,9 @@ Test Lab
 Overview
 Fundamentals
 AI
-Build
-Run
-Reference
+Products – Build your app
+Products – Run your app
+API Reference
 Samples
 Learn
 Stories

@@ -824,7 +824,6 @@ GA
 claude-sonnet-4-6
 1
 GA
-2027-02-10
 —
 claude-sonnet-4-5
 1
@@ -834,7 +833,6 @@ claude-sonnet-5-5
 claude-opus-5-5-fast
 2
 GA
-2027-01-15
 —
 claude-opus-5
 2
@@ -864,7 +862,6 @@ GA
 claude-opus-4-6
 1
 GA
-2027-02-02
 —
 claude-opus-4-5
 1
@@ -874,13 +871,11 @@ claude-opus-5-5
 claude-haiku-4-5
 1
 GA
-2027-02-22
-claude-haiku-5-5
+—
 claude-haiku-4-5
 2
 GA
-2027-02-22
-claude-haiku-5-5
+—
 claude-fable-5-1
 1
 Preview
