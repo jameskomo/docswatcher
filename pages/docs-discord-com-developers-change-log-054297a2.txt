@@ -23,11 +23,21 @@ Developer Community
 Change Log
 close
 Filters Clear
-Discord Social SDK HTTP API Breaking Change Interactions Activities Gateway Embedded App SDK Premium Apps Components Voice Docs User Apps Documentation Platform RPC Events
+Discord Social SDK HTTP API Breaking Change Interactions Activities Components Gateway Embedded App SDK Premium Apps Docs Voice User Apps Documentation Platform RPC Events
 Change Log
 Copy page Copy page
 Discover the latest updates, new features, and bug fixes on the Discord Developer Platform. To join in on the conversation, join the Discord Developers Server .
 Copy page Copy page
+December 23, 2026
+Components
+Collapsibles and Overflow Menus in Component Embeds
+Component embeds now support Collapsibles and Overflow Menus . Like Buttons, Menu Action Items in a component embed must use the link style.
+December 22, 2026
+HTTP API Docs
+Documenting PKCE for the OAuth2 Authorization Code Grant
+The Discord OAuth2 authorization code grant supports Proof Key for Code Exchange (PKCE), following RFC 7636 . We’ve now documented it as part of our work to improve the OAuth2 docs. To use PKCE, add code_challenge and code_challenge_method to your authorization URL, then send the matching code_verifier when you exchange the code. Only the S256 method is supported. With PKCE, any app can exchange an authorization code without a client secret. To refresh tokens without a client secret, enable Public Client on your app’s OAuth2 page in the Developer Portal.
+Developer Resources
+Read the PKCE docs
 December 17, 2026
 Discord Social SDK
 Discord Social SDK hotfixes: 1.11.25943, 1.10.25942, 1.9.25944
@@ -1043,10 +1053,10 @@ Behavior: Requests that exceed this limit will receive a RATE_LIMITED event as a
 "op" : 0
 "t" : "RATE_LIMITED" ,
 "d" : {
-"opcode" : 8 ,
-"retry_after" : ... ,
+"opcode" : 8,
+"retry_after" : ...,
 "meta" : {
-"guild_id" : ... ,
+"guild_id" : ...,
 "nonce" : ...
 }
 For example, if you are connected to guilds 123 and 456, you can request members from both guilds within a 30-second period. However, you cannot make a second request to guild 123 within that same 30-second window.

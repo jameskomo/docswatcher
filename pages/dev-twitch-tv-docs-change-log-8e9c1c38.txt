@@ -23,6 +23,15 @@ Provide feedback for this page
 2026
 Date
 Documentation Changes
+2026‑12‑23
+The Extensions documentation has been updated and restructured.
+Extensions reference has been split into separate references for Extension JavaScript SDK , JWT Schema , and Client Query Parameters . All references were updated for clarity; It is recommended to check your Extension's behavior against any updates.
+Corrections were made to several Extensions API references, including:
+Send Extension PubSub Message — Whisper target has been clarified as whisper-<opaque_user_id>
+Create Extension Secret — Existing secrets keep working until 65 minutes after the new secret's active_at
+Set Extension Configuration Segment — Each request replaces the whole segment, and an omitted content is treated as an empty string
+Get Released Extensions — If extension_version is set, it must be the currently released version
+Response codes were updated for various endpoints
 2026‑12‑14
 Broadcasters can now activate up to three Component Extensions , up from two.
 The component dictionary in Get User Active Extensions now always contains the keys 1, 2, and 3.

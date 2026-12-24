@@ -6,7 +6,6 @@ MANAGE APPS
 Slack developer changelog
 🏷️ View all tags
 2026
-New Block Kit question block
 Search docs.slack.dev in plain language
 Release: Slack CLI v4.17.0
 Release: Slack Skills Plugin v1.9.2
@@ -286,14 +285,6 @@ Subscribe to the changelog!
 Get real-time notifications about new features, improvements, and bug fixes directly in your preferred feed reader.
 RSS (opens in new tab)
 Atom (opens in new tab)
-New Block Kit question block
-December 21, 2026
-The question block is now available for Block Kit use.
-The question block allows your app or agent to pause and ask the user one or more multiple-choice questions in a message before it continues. The user can answer each question in turn, skip a question, or enter their own answer, then submits them all at once.
-For more details about building with Block Kit, check out our Block Kit overview !
-Tags:
-New Feature
-Block Kit
 Search docs.slack.dev in plain language
 December 21, 2026
 You can now describe what you're trying to build in the search bar and get the most useful pages back. For example, the query "let users pick a date in a form" finds the date picker element first. Each result opens the page right at the section it matched.

@@ -6,7 +6,6 @@ MANAGE APPS
 Slack developer changelog
 🏷️ View all tags
 2026
-New Block Kit question block
 Search docs.slack.dev in plain language
 Release: Slack CLI v4.17.0
 Release: Slack Skills Plugin v1.9.2
