@@ -180,12 +180,12 @@ April 14, 2024
 Deprecation of WebSub-based Webhooks
 Announcements
 0
-2452
+2453
 June 16, 2021
 EventSub vs PubSub for subscription events
 API
 2
-2971
+2972
 January 6, 2021
 Subscriptions Beta Changes
 API
