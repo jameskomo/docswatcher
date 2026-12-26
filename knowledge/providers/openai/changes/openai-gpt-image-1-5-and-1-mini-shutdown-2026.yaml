@@ -33,4 +33,4 @@ migration:
     Replace the model ID string. Image style and token usage differ between model generations, so
     re-check prompts that depend on a particular look before switching production traffic.
 
-status: active
+status: expired
