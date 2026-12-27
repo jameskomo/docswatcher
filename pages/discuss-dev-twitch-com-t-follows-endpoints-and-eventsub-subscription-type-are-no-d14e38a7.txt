@@ -75,7 +75,7 @@ RealityRipple
 February 4, 2023, 9:37pm
 10
 Added as a comment to the existing IRC Request: Follow tag to filter out non follower messages , should anyone wish to vote for the idea.
-4 Likes
+5 Likes
 francois-egner
 February 18, 2023, 6:49pm
 11
@@ -150,7 +150,7 @@ Activity
 Channel followers
 API
 1
-831
+832
 September 15, 2023
 Legacy Follows API and EventSub Shutdown Timeline Updated
 Announcements
