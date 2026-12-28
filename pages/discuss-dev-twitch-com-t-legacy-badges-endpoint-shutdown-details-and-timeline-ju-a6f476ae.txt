@@ -58,7 +58,7 @@ Activity
 Badges.twitch.tv Down?
 API
 3
-1136
+1137
 June 9, 2023
 Legacy Chatters endpoint shutdown details and timeline - April 2023
 Announcements

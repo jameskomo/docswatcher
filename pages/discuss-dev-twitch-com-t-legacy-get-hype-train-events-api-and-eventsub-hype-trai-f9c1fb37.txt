@@ -45,7 +45,7 @@ March 29, 2022
 Get Hype Train Events via App Token
 API
 16
-1642
+1643
 June 6, 2021
 HypeTrain API pagination
 API
@@ -55,7 +55,7 @@ December 23, 2020
 Get all users that contributed to a Hype Train
 API
 3
-172
+173
 February 2, 2025
 Twitch Hype Train
 API
