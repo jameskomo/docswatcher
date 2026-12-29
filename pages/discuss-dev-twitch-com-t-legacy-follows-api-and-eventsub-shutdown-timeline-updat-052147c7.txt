@@ -37,12 +37,12 @@ October 14, 2023
 Get Channel Followers usernames
 API
 3
-506
+507
 October 29, 2023
 Issue with channel followers endpoint
 API
 4
-572
+573
 September 16, 2023
 Channel followers
 API
