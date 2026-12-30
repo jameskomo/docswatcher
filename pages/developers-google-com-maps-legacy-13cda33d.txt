@@ -318,7 +318,7 @@ This page lists Google Maps Platform products and features transitioning to Lega
 Legacy services are not available in new Cloud projects but remain fully supported for existing projects.
 While Legacy services will eventually be turned down, there's no set date, and a 12-month notice will be provided before decommissioning.
 Several services in Routes and Places product areas are scheduled to become Legacy on March 1, 2025, with migration guides and new service options available.
-This topic lists all Google Maps Platform products and features that are
+This document lists all Google Maps Platform products and features that are
 currently, or scheduled to be, in the
 Legacy stage.
 How Legacy status works
@@ -330,12 +330,19 @@ Legacy-marked services will retain full support.
 Existing projects already using Legacy services can continue to do so.
 While we envision that Legacy services will be turned down in the coming
 years, there is no date yet for when this will happen.
+On projects where they aren't already enabled, Directions API (Legacy),
+Distance Matrix API (Legacy), and Places API (Legacy) don't appear in
+Google Cloud console API Library or Marketplace searches. These services
+are hidden from search to guide new integrations to the
+Routes API and Places API (New) . For temporary
+access on a project where it isn't enabled, see
+LegacyApiNotActivatedMapError .
 Subject to the Google Maps Platform Terms of
 Service Deprecation
 Policy, we will provide at least a 12-month notice prior to the decommission of
 the services.
 Active services with Legacy status
-This section lists all products and features which are either Legacy or
+This section lists all products and features that are either Legacy or
 scheduled to be in Legacy.
 Product Area
 Legacy Service Name
@@ -377,8 +384,9 @@ Places SDK for iOS (New)
 Guide
 LegacyApiNotActivatedMapError
 Google throws this error when your application is querying a legacy API (the
-Places API (Legacy) , the Directions API (Legacy) , or the Distance Matrix API (Legacy) ) that isn't enabled on your project. In most cases, keep legacy APIs
-disabled on new projects.
+Places API (Legacy) , the Directions API (Legacy) , or the
+Distance Matrix API (Legacy) ) that isn't enabled on your project. In
+most cases, keep legacy APIs disabled on new projects.
 If you own the application that's throwing this error, use the equivalent new
 API instead (such as the Places API (New) or the Routes API ).
 Upgrading with an AI coding assistant: Many AI coding assistants generate
@@ -390,15 +398,30 @@ Migrate to the Routes API:
 Refactor this code to replace the legacy Google Maps Directions API or Distance Matrix API with the Routes API (computeRoutes or computeRouteMatrix). Fetch the latest official documentation from https://developers.google.com/maps/documentation/routes/migrate-routes before generating code, and include the required X-Goog-FieldMask header.
 If you don't own the application that's throwing this error, report this issue
 to your application provider by sharing this URL with them, and follow their
-instructions to upgrade to a new version. As a short-term solution while you
-migrate or wait for an update, you can activate the legacy API after completing
-a brief feedback form:
+instructions to upgrade to a new version.
+As a short-term bridge while you wait for a third-party update, or for a new
+staging, development, or separate project during migration, you can activate a
+legacy API after completing a brief feedback form:
 The Places API (Legacy)
 The Directions API (Legacy)
 The Distance Matrix API (Legacy)
+Update API key restrictions for legacy APIs
+After you activate a legacy API, add it under API restrictions on the
+Google Cloud console Google Maps Platform Credentials
+page for any restricted API key that calls it. Authorizing only the
+Routes API or Places API (New) on a key doesn't cover legacy
+endpoints. Omitting the legacy API causes REQUEST_DENIED ("This API key is not
+authorized to use this service or API") for web services or
+ApiTargetBlockedMapError in the Maps JavaScript API.
+For setup steps and Metrics explorer reports to verify which services a key
+calls, see Set API restrictions for an API key and
+Check your API key usage .
+After your app stops calling the legacy API, remove it from the key's API
+restrictions and disable it on the project. For more information, see
+Disable unused services .
 Send feedback
 Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License , and code samples are licensed under the Apache 2.0 License . For details, see the Google Developers Site Policies . Java is a registered trademark of Oracle and/or its affiliates.
-Last updated 2026-12-16 UTC.
+Last updated 2026-12-29 UTC.
 Platform Status
 Find out about platform incidents and outages.
 Support

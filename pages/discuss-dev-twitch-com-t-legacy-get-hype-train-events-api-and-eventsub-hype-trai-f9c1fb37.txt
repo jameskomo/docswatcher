@@ -32,6 +32,7 @@ May I ask why the “last_contribution” field was removed?
 I don’t really see a reason except that I as developer now ain’t able to get the information of who contributed to it most recently to show in an overlay or similar. It seems it was just removed cause it’s possible to remove.
 Best Regards
 ~ Felix // Skytro
+1 Like
 Related topics
 Topic
 Replies
@@ -55,7 +56,7 @@ December 23, 2020
 Get all users that contributed to a Hype Train
 API
 3
-173
+174
 February 2, 2025
 Twitch Hype Train
 API
