@@ -359,6 +359,15 @@ Places SDK for iOS .
 Active deprecations
 This section lists all products and features which are currently in a
 deprecation period.
+Region Lookup API (Deprecated as of December 29, 2026)
+The Region Lookup API, an Experimental (pre-GA) offering, is
+deprecated. Don't use this API or the @googlemaps/region-lookup library in new
+projects.
+To find place IDs for regions, use the Places API or the
+Geocoding API instead. For more information, see
+Use Places APIs and Geocoding with data-driven styling .
+The Region Lookup API continues to work, and no shutdown date has
+been set.
 gmp-place-content-config in the Maps JavaScript API Places UI Kit (Deprecated as of October 2026)
 The <gmp-place-content-config> element ( PlaceContentConfigElement ) is
 deprecated as of 3.66.11a. Instead, add content elements directly to the Place
@@ -762,7 +771,7 @@ The minimum version of the Places SDK for iOS with the
 replacement properties is v3.8.0 .
 Send feedback
 Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License , and code samples are licensed under the Apache 2.0 License . For details, see the Google Developers Site Policies . Java is a registered trademark of Oracle and/or its affiliates.
-Last updated 2026-12-16 UTC.
+Last updated 2026-12-30 UTC.
 Platform Status
 Find out about platform incidents and outages.
 Support
