@@ -82,7 +82,7 @@ azure-sdk-for-java
 Repository navigation
 Code
 Issues 333 ( 333 )
-Pull requests 192 ( 192 )
+Pull requests 187 ( 187 )
 Actions
 Projects
 Wiki
@@ -526,7 +526,7 @@ Commit your changes ( git commit -am 'Add some feature' )
 Push to the branch ( git push origin my-new-feature )
 Create new Pull Request
 Footer
-&copy; 2026 GitHub, Inc.
+&copy; 2027 GitHub, Inc.
 Footer navigation
 Terms
 Privacy

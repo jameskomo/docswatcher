@@ -119,7 +119,7 @@ Download raw file
 Open symbols panel
 Edit and raw actions
 Footer
-&copy; 2026 GitHub, Inc.
+&copy; 2027 GitHub, Inc.
 Footer navigation
 Terms
 Privacy

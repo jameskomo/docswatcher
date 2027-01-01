@@ -30,6 +30,10 @@ Integrations (2)
 Upcoming (4)
 Latest Posts
 Announced Upcoming ( 6 )
+December 2026 Rollup
+Announced: Dec 31, 2026
+Happy Holidays from HubSpot. December's developer and builder updates include a more accurate term length calculation on quotes, Breeze in the quote template editor, app actions for working with multiple CRM records at once, custom object and ...
+Read More
 Deleting sunset CRM object properties from the API
 Announced: Dec 3, 2026
 HubSpot is deleting CRM object properties that were previously sunset, deprecated, or never launched. Until now, these properties stayed available in the API. After deletion, they no longer appear in API responses, and requests that reference ...
@@ -65,9 +69,6 @@ Read More
 Fall 2026 Spotlight - Developer / Builder Updates
 Announced: Sep 15, 2026
 This changelog rounds up the developer and builder updates in HubSpot's Fall Spotlight 2026 release: what's now generally available on Developer Platform version 2026.09, the new and
-Read More
-August 2026 Rollup
-Live: Jul 31, 2026
 Read More
 1 2 3 4 5
 Next page

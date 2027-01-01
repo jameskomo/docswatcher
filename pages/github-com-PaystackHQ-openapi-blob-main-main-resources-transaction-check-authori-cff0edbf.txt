@@ -165,7 +165,7 @@ $ref: '../../responses/unauthorized.yaml'
 default:
 description: Server error
 Footer
-&copy; 2026 GitHub, Inc.
+&copy; 2027 GitHub, Inc.
 Footer navigation
 Terms
 Privacy
