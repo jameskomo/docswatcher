@@ -37,7 +37,7 @@ Use Stripe without code
 Migrate to Stripe
 Common use cases
 Overview Accept simple payments as a startup Sell subscriptions as a SaaS startup Accept payments in person Send invoices to collect payments
-United States
+Canada
 English (United States)
 Home /
 Get started /

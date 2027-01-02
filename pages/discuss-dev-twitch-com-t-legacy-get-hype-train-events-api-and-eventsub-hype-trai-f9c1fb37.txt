@@ -19,7 +19,7 @@ channel.hype_train.progress V2
 channel.hype_train.end V2
 Developers who are using the Get Hype Train Events Twitch API endpoint (i.e. /helix/hypetrain/events ) should migrate to Get Hype Train Status endpoint (i.e. /helix/hypetrain/status ) at their convenience prior to the decommission date above. After this date, developers can expect to receive a 410 HTTP response error for the former endpoint.
 As always, please use the comments below for any questions or join the TwitchDev Discord server for further discussion.
-1 Like
+2 Likes
 ccKep
 December 9, 2025, 1:15pm
 2
@@ -46,7 +46,7 @@ March 29, 2022
 Get Hype Train Events via App Token
 API
 16
-1645
+1646
 June 6, 2021
 HypeTrain API pagination
 API
@@ -61,7 +61,7 @@ February 2, 2025
 Twitch Hype Train
 API
 9
-2408
+2409
 March 28, 2022
 Home
 Categories
