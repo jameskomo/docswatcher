@@ -35,4 +35,4 @@ migration:
     the v1 pipeline and stage objects differ from the current ones, and
     update any code that reads stage metadata or display order.
 
-status: active
+status: expired
